@@ -1,5 +1,6 @@
 """Integrity checks on data/products.csv, data/dealers.csv and config/pricing.yaml."""
 import csv
+import hashlib
 import re
 
 import pytest
@@ -9,7 +10,12 @@ from app.gstin import is_valid_gstin, state_code
 from app.pricing.rules import load_rules
 
 S = get_settings()
-FORBIDDEN = re.compile(r"sintex|welspun", re.I)
+# SHA-256 of words that must never appear in the data (real company names). Stored as hashes so the
+# names themselves are not written anywhere in this public repo.
+FORBIDDEN_SHA256 = {
+    "64f7c28eca1102f239c3db43519db9e2c8693e37e10623ed77fbc15e7c7e75c3",
+    "d6d016858850d8bfa3b49edf9d29be0d6f0b1dad482f2a922ee65114f3ad1523",
+}
 
 
 @pytest.fixture(scope="module")
@@ -75,7 +81,8 @@ def test_gstin_validator_rejects_bad_input():
 
 def test_no_real_company_names(products, dealers):
     for row in products + dealers:
-        assert not FORBIDDEN.search(" ".join(row.values()))
+        for word in re.findall(r"[a-z]+", " ".join(row.values()).lower()):
+            assert hashlib.sha256(word.encode()).hexdigest() not in FORBIDDEN_SHA256, row
 
 
 def test_pricing_yaml_valid_and_consistent(products, dealers):
