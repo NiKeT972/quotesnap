@@ -1,0 +1,12 @@
+# QuoteSnap backend - Python 3.11 / 3.12. Versions pinned; later phases add OCR/LLM/PDF packages.
+fastapi==0.165.0
+uvicorn==0.55.0
+pydantic==2.14.4
+pydantic-settings==2.16.3
+SQLAlchemy==2.1.9
+PyYAML==6.0.4
+python-dotenv==1.2.4
+
+# tests
+pytest==9.2.0
+httpx==0.29.0

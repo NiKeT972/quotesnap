@@ -1,0 +1,248 @@
+sku,description,category,subcategory,size,size_mm,pressure_class,length_m,unit,list_price,cost_price,hsn_code,gst_rate,aliases
+CP-PIPE-SDR11-15,"CPVC Pipe 1/2"" SDR 11, 3 m",CPVC pipe,pipe,"1/2""",15,SDR 11,3,length,145.0,96.87,39172390,18,cpvc pipe 1/2|pipe ½ inch sdr11|cpvc 1/2 sdr 11|1/2 cpvc nali|15mm cpvc pipe|half inch cpvc pipe
+CP-PIPE-SDR11-20,"CPVC Pipe 3/4"" SDR 11, 3 m",CPVC pipe,pipe,"3/4""",20,SDR 11,3,length,218.0,127.41,39172390,18,cpvc pipe 3/4|pipe ¾ inch sdr11|cpvc 3/4 sdr 11|3/4 cpvc nali|20mm cpvc pipe|pona inch cpvc pipe
+CP-PIPE-SDR11-25,"CPVC Pipe 1"" SDR 11, 3 m",CPVC pipe,pipe,"1""",25,SDR 11,3,length,334.0,199.56,39172390,18,cpvc pipe 1|pipe 1 inch inch sdr11|cpvc 1 sdr 11|1 cpvc nali|25mm cpvc pipe|one inch cpvc pipe
+CP-PIPE-SDR11-32,"CPVC Pipe 1-1/4"" SDR 11, 3 m",CPVC pipe,pipe,"1-1/4""",32,SDR 11,3,length,493.0,299.3,39172390,18,cpvc pipe 1 1/4|pipe 1¼ inch sdr11|cpvc 1 1/4 sdr 11|1 1/4 cpvc nali|32mm cpvc pipe|sava inch cpvc pipe
+CP-PIPE-SDR11-40,"CPVC Pipe 1-1/2"" SDR 11, 3 m",CPVC pipe,pipe,"1-1/2""",40,SDR 11,3,length,667.0,392.57,39172390,18,cpvc pipe 1 1/2|pipe 1½ inch sdr11|cpvc 1 1/2 sdr 11|1 1/2 cpvc nali|40mm cpvc pipe|dedh inch cpvc pipe
+CP-PIPE-SDR11-50,"CPVC Pipe 2"" SDR 11, 3 m",CPVC pipe,pipe,"2""",50,SDR 11,3,length,1015.0,679.66,39172390,18,cpvc pipe 2|pipe 2 inch inch sdr11|cpvc 2 sdr 11|2 cpvc nali|50mm cpvc pipe|do inch cpvc pipe
+CP-PIPE-SDR135-15,"CPVC Pipe 1/2"" SDR 13.5, 3 m",CPVC pipe,pipe,"1/2""",15,SDR 13.5,3,length,123.0,72.95,39172390,18,cpvc pipe 1/2|pipe ½ inch sdr13.5|cpvc 1/2 sdr 13.5|1/2 cpvc nali|15mm cpvc pipe|half inch cpvc pipe
+CP-PIPE-SDR135-20,"CPVC Pipe 3/4"" SDR 13.5, 3 m",CPVC pipe,pipe,"3/4""",20,SDR 13.5,3,length,185.0,109.03,39172390,18,cpvc pipe 3/4|pipe ¾ inch sdr13.5|cpvc 3/4 sdr 13.5|3/4 cpvc nali|20mm cpvc pipe|pona inch cpvc pipe
+CP-PIPE-SDR135-25,"CPVC Pipe 1"" SDR 13.5, 3 m",CPVC pipe,pipe,"1""",25,SDR 13.5,3,length,283.0,179.32,39172390,18,cpvc pipe 1|pipe 1 inch inch sdr13.5|cpvc 1 sdr 13.5|1 cpvc nali|25mm cpvc pipe|one inch cpvc pipe
+CP-PIPE-SDR135-32,"CPVC Pipe 1-1/4"" SDR 13.5, 3 m",CPVC pipe,pipe,"1-1/4""",32,SDR 13.5,3,length,419.0,281.06,39172390,18,cpvc pipe 1 1/4|pipe 1¼ inch sdr13.5|cpvc 1 1/4 sdr 13.5|1 1/4 cpvc nali|32mm cpvc pipe|sava inch cpvc pipe
+CP-PIPE-SDR135-40,"CPVC Pipe 1-1/2"" SDR 13.5, 3 m",CPVC pipe,pipe,"1-1/2""",40,SDR 13.5,3,length,567.0,367.98,39172390,18,cpvc pipe 1 1/2|pipe 1½ inch sdr13.5|cpvc 1 1/2 sdr 13.5|1 1/2 cpvc nali|40mm cpvc pipe|dedh inch cpvc pipe
+CP-PIPE-SDR135-50,"CPVC Pipe 2"" SDR 13.5, 3 m",CPVC pipe,pipe,"2""",50,SDR 13.5,3,length,863.0,559.3,39172390,18,cpvc pipe 2|pipe 2 inch inch sdr13.5|cpvc 2 sdr 13.5|2 cpvc nali|50mm cpvc pipe|do inch cpvc pipe
+UP-PIPE-SCH40-15,"uPVC Pipe 1/2"" SCH 40, 6 m",uPVC pipe,pipe,"1/2""",15,SCH 40,6,length,170.0,111.35,39172390,18,upvc pipe 1/2|upvc 1/2 sch 40|pvc pipe 1/2 inch|1/2 upvc nali|½ pvc pipe
+UP-PIPE-SCH40-20,"uPVC Pipe 3/4"" SCH 40, 6 m",uPVC pipe,pipe,"3/4""",20,SCH 40,6,length,255.0,155.73,39172390,18,upvc pipe 3/4|upvc 3/4 sch 40|pvc pipe 3/4 inch|3/4 upvc nali|¾ pvc pipe
+UP-PIPE-SCH40-25,"uPVC Pipe 1"" SCH 40, 6 m",uPVC pipe,pipe,"1""",25,SCH 40,6,length,391.0,248.58,39172390,18,upvc pipe 1|upvc 1 sch 40|pvc pipe 1 inch|1 upvc nali|1 inch pvc pipe
+UP-PIPE-SCH40-32,"uPVC Pipe 1-1/4"" SCH 40, 6 m",uPVC pipe,pipe,"1-1/4""",32,SCH 40,6,length,578.0,367.73,39172390,18,upvc pipe 1 1/4|upvc 1 1/4 sch 40|pvc pipe 1 1/4 inch|1 1/4 upvc nali|1¼ pvc pipe
+UP-PIPE-SCH40-40,"uPVC Pipe 1-1/2"" SCH 40, 6 m",uPVC pipe,pipe,"1-1/2""",40,SCH 40,6,length,782.0,494.63,39172390,18,upvc pipe 1 1/2|upvc 1 1/2 sch 40|pvc pipe 1 1/2 inch|1 1/2 upvc nali|1½ pvc pipe
+UP-PIPE-SCH40-50,"uPVC Pipe 2"" SCH 40, 6 m",uPVC pipe,pipe,"2""",50,SCH 40,6,length,1190.0,766.51,39172390,18,upvc pipe 2|upvc 2 sch 40|pvc pipe 2 inch|2 upvc nali|2 inch pvc pipe
+UP-PIPE-SCH40-65,"uPVC Pipe 2-1/2"" SCH 40, 6 m",uPVC pipe,pipe,"2-1/2""",65,SCH 40,6,length,1785.0,1041.58,39172390,18,upvc pipe 2-1/2|upvc 2-1/2 sch 40|pvc pipe 2-1/2 inch|2-1/2 upvc nali|2-1/2 pvc pipe
+UP-PIPE-SCH40-80,"uPVC Pipe 3"" SCH 40, 6 m",uPVC pipe,pipe,"3""",80,SCH 40,6,length,2380.0,1562.27,39172390,18,upvc pipe 3|upvc 3 sch 40|pvc pipe 3 inch|3 upvc nali|3 pvc pipe
+UP-PIPE-SCH80-15,"uPVC Pipe 1/2"" SCH 80, 6 m",uPVC pipe,pipe,"1/2""",15,SCH 80,6,length,230.0,144.02,39172390,18,upvc pipe 1/2|upvc 1/2 sch 80|pvc pipe 1/2 inch|1/2 upvc nali|½ pvc pipe
+UP-PIPE-SCH80-20,"uPVC Pipe 3/4"" SCH 80, 6 m",uPVC pipe,pipe,"3/4""",20,SCH 80,6,length,344.0,233.66,39172390,18,upvc pipe 3/4|upvc 3/4 sch 80|pvc pipe 3/4 inch|3/4 upvc nali|¾ pvc pipe
+UP-PIPE-SCH80-25,"uPVC Pipe 1"" SCH 80, 6 m",uPVC pipe,pipe,"1""",25,SCH 80,6,length,528.0,306.34,39172390,18,upvc pipe 1|upvc 1 sch 80|pvc pipe 1 inch|1 upvc nali|1 inch pvc pipe
+UP-PIPE-SCH80-32,"uPVC Pipe 1-1/4"" SCH 80, 6 m",uPVC pipe,pipe,"1-1/4""",32,SCH 80,6,length,780.0,520.96,39172390,18,upvc pipe 1 1/4|upvc 1 1/4 sch 80|pvc pipe 1 1/4 inch|1 1/4 upvc nali|1¼ pvc pipe
+UP-PIPE-SCH80-40,"uPVC Pipe 1-1/2"" SCH 80, 6 m",uPVC pipe,pipe,"1-1/2""",40,SCH 80,6,length,1056.0,658.97,39172390,18,upvc pipe 1 1/2|upvc 1 1/2 sch 80|pvc pipe 1 1/2 inch|1 1/2 upvc nali|1½ pvc pipe
+UP-PIPE-SCH80-50,"uPVC Pipe 2"" SCH 80, 6 m",uPVC pipe,pipe,"2""",50,SCH 80,6,length,1607.0,979.94,39172390,18,upvc pipe 2|upvc 2 sch 80|pvc pipe 2 inch|2 upvc nali|2 inch pvc pipe
+UP-PIPE-SCH80-65,"uPVC Pipe 2-1/2"" SCH 80, 6 m",uPVC pipe,pipe,"2-1/2""",65,SCH 80,6,length,2410.0,1589.1,39172390,18,upvc pipe 2-1/2|upvc 2-1/2 sch 80|pvc pipe 2-1/2 inch|2-1/2 upvc nali|2-1/2 pvc pipe
+UP-PIPE-SCH80-80,"uPVC Pipe 3"" SCH 80, 6 m",uPVC pipe,pipe,"3""",80,SCH 80,6,length,3213.0,1944.38,39172390,18,upvc pipe 3|upvc 3 sch 80|pvc pipe 3 inch|3 upvc nali|3 pvc pipe
+UP-PRS-4K-63,"uPVC Pressure Pipe 63mm 4 kgf/cm², 6 m",uPVC pipe,pressure pipe,63mm,63,4 kgf/cm²,6,length,372.0,248.07,39172390,18,63mm pipe 4 kgf|63 mm 4kgf pipe|agri pipe 63|63mm nali 4kg
+UP-PRS-4K-75,"uPVC Pressure Pipe 75mm 4 kgf/cm², 6 m",uPVC pipe,pressure pipe,75mm,75,4 kgf/cm²,6,length,527.0,353.88,39172390,18,75mm pipe 4 kgf|75 mm 4kgf pipe|agri pipe 75|75mm nali 4kg
+UP-PRS-4K-90,"uPVC Pressure Pipe 90mm 4 kgf/cm², 6 m",uPVC pipe,pressure pipe,90mm,90,4 kgf/cm²,6,length,759.0,471.88,39172390,18,90mm pipe 4 kgf|90 mm 4kgf pipe|agri pipe 90|90mm nali 4kg
+UP-PRS-4K-110,"uPVC Pressure Pipe 110mm 4 kgf/cm², 6 m",uPVC pipe,pressure pipe,110mm,110,4 kgf/cm²,6,length,1134.0,671.39,39172390,18,110mm pipe 4 kgf|110 mm 4kgf pipe|agri pipe 110|110mm nali 4kg
+UP-PRS-4K-140,"uPVC Pressure Pipe 140mm 4 kgf/cm², 6 m",uPVC pipe,pressure pipe,140mm,140,4 kgf/cm²,6,length,1838.0,1145.09,39172390,18,140mm pipe 4 kgf|140 mm 4kgf pipe|agri pipe 140|140mm nali 4kg
+UP-PRS-4K-160,"uPVC Pressure Pipe 160mm 4 kgf/cm², 6 m",uPVC pipe,pressure pipe,160mm,160,4 kgf/cm²,6,length,2400.0,1418.37,39172390,18,160mm pipe 4 kgf|160 mm 4kgf pipe|agri pipe 160|160mm nali 4kg
+UP-PRS-6K-63,"uPVC Pressure Pipe 63mm 6 kgf/cm², 6 m",uPVC pipe,pressure pipe,63mm,63,6 kgf/cm²,6,length,496.0,302.5,39172390,18,63mm pipe 6 kgf|63 mm 6kgf pipe|agri pipe 63|63mm nali 6kg
+UP-PRS-6K-75,"uPVC Pressure Pipe 75mm 6 kgf/cm², 6 m",uPVC pipe,pressure pipe,75mm,75,6 kgf/cm²,6,length,703.0,414.24,39172390,18,75mm pipe 6 kgf|75 mm 6kgf pipe|agri pipe 75|75mm nali 6kg
+UP-PRS-6K-90,"uPVC Pressure Pipe 90mm 6 kgf/cm², 6 m",uPVC pipe,pressure pipe,90mm,90,6 kgf/cm²,6,length,1012.0,619.93,39172390,18,90mm pipe 6 kgf|90 mm 6kgf pipe|agri pipe 90|90mm nali 6kg
+UP-PRS-6K-110,"uPVC Pressure Pipe 110mm 6 kgf/cm², 6 m",uPVC pipe,pressure pipe,110mm,110,6 kgf/cm²,6,length,1512.0,901.31,39172390,18,110mm pipe 6 kgf|110 mm 6kgf pipe|agri pipe 110|110mm nali 6kg
+UP-PRS-6K-140,"uPVC Pressure Pipe 140mm 6 kgf/cm², 6 m",uPVC pipe,pressure pipe,140mm,140,6 kgf/cm²,6,length,2450.0,1600.95,39172390,18,140mm pipe 6 kgf|140 mm 6kgf pipe|agri pipe 140|140mm nali 6kg
+UP-PRS-6K-160,"uPVC Pressure Pipe 160mm 6 kgf/cm², 6 m",uPVC pipe,pressure pipe,160mm,160,6 kgf/cm²,6,length,3200.0,2102.39,39172390,18,160mm pipe 6 kgf|160 mm 6kgf pipe|agri pipe 160|160mm nali 6kg
+UP-PRS-10K-63,"uPVC Pressure Pipe 63mm 10 kgf/cm², 6 m",uPVC pipe,pressure pipe,63mm,63,10 kgf/cm²,6,length,719.0,450.25,39172390,18,63mm pipe 10 kgf|63 mm 10kgf pipe|agri pipe 63|63mm nali 10kg
+UP-PRS-10K-75,"uPVC Pressure Pipe 75mm 10 kgf/cm², 6 m",uPVC pipe,pressure pipe,75mm,75,10 kgf/cm²,6,length,1020.0,682.84,39172390,18,75mm pipe 10 kgf|75 mm 10kgf pipe|agri pipe 75|75mm nali 10kg
+UP-PRS-10K-90,"uPVC Pressure Pipe 90mm 10 kgf/cm², 6 m",uPVC pipe,pressure pipe,90mm,90,10 kgf/cm²,6,length,1468.0,862.55,39172390,18,90mm pipe 10 kgf|90 mm 10kgf pipe|agri pipe 90|90mm nali 10kg
+UP-PRS-10K-110,"uPVC Pressure Pipe 110mm 10 kgf/cm², 6 m",uPVC pipe,pressure pipe,110mm,110,10 kgf/cm²,6,length,2193.0,1450.97,39172390,18,110mm pipe 10 kgf|110 mm 10kgf pipe|agri pipe 110|110mm nali 10kg
+UP-PRS-10K-140,"uPVC Pressure Pipe 140mm 10 kgf/cm², 6 m",uPVC pipe,pressure pipe,140mm,140,10 kgf/cm²,6,length,3552.0,2067.87,39172390,18,140mm pipe 10 kgf|140 mm 10kgf pipe|agri pipe 140|140mm nali 10kg
+UP-PRS-10K-160,"uPVC Pressure Pipe 160mm 10 kgf/cm², 6 m",uPVC pipe,pressure pipe,160mm,160,10 kgf/cm²,6,length,4640.0,2885.23,39172390,18,160mm pipe 10 kgf|160 mm 10kgf pipe|agri pipe 160|160mm nali 10kg
+SWR-PIPE-A-75-3M,"SWR Pipe 75mm Type A, 3 m",SWR pipe,pipe,75mm,75,Type A,3,length,464.0,272.94,39172390,18,swr pipe 75|75mm swr type a|drainage pipe 75 3m|75 swr 3 mtr|3 inch swr
+SWR-PIPE-A-75-6M,"SWR Pipe 75mm Type A, 6 m",SWR pipe,pipe,75mm,75,Type A,6,length,928.0,538.56,39172390,18,swr pipe 75|75mm swr type a|drainage pipe 75 6m|75 swr 6 mtr|3 inch swr
+SWR-PIPE-A-110-3M,"SWR Pipe 110mm Type A, 3 m",SWR pipe,pipe,110mm,110,Type A,3,length,998.0,637.95,39172390,18,swr pipe 110|110mm swr type a|drainage pipe 110 3m|110 swr 3 mtr|4 inch swr
+SWR-PIPE-A-110-6M,"SWR Pipe 110mm Type A, 6 m",SWR pipe,pipe,110mm,110,Type A,6,length,1997.0,1256.76,39172390,18,swr pipe 110|110mm swr type a|drainage pipe 110 6m|110 swr 6 mtr|4 inch swr
+SWR-PIPE-A-160-3M,"SWR Pipe 160mm Type A, 3 m",SWR pipe,pipe,160mm,160,Type A,3,length,2112.0,1253.97,39172390,18,swr pipe 160|160mm swr type a|drainage pipe 160 3m|160 swr 3 mtr|6 inch swr
+SWR-PIPE-A-160-6M,"SWR Pipe 160mm Type A, 6 m",SWR pipe,pipe,160mm,160,Type A,6,length,4224.0,2623.64,39172390,18,swr pipe 160|160mm swr type a|drainage pipe 160 6m|160 swr 6 mtr|6 inch swr
+SWR-PIPE-B-75-3M,"SWR Pipe 75mm Type B, 3 m",SWR pipe,pipe,75mm,75,Type B,3,length,603.0,387.03,39172390,18,swr pipe 75|75mm swr type b|drainage pipe 75 3m|75 swr 3 mtr|3 inch swr
+SWR-PIPE-B-75-6M,"SWR Pipe 75mm Type B, 6 m",SWR pipe,pipe,75mm,75,Type B,6,length,1207.0,811.04,39172390,18,swr pipe 75|75mm swr type b|drainage pipe 75 6m|75 swr 6 mtr|3 inch swr
+SWR-PIPE-B-110-3M,"SWR Pipe 110mm Type B, 3 m",SWR pipe,pipe,110mm,110,Type B,3,length,1298.0,878.04,39172390,18,swr pipe 110|110mm swr type b|drainage pipe 110 3m|110 swr 3 mtr|4 inch swr
+SWR-PIPE-B-110-6M,"SWR Pipe 110mm Type B, 6 m",SWR pipe,pipe,110mm,110,Type B,6,length,2595.0,1686.28,39172390,18,swr pipe 110|110mm swr type b|drainage pipe 110 6m|110 swr 6 mtr|4 inch swr
+SWR-PIPE-B-160-3M,"SWR Pipe 160mm Type B, 3 m",SWR pipe,pipe,160mm,160,Type B,3,length,2746.0,1674.27,39172390,18,swr pipe 160|160mm swr type b|drainage pipe 160 3m|160 swr 3 mtr|6 inch swr
+SWR-PIPE-B-160-6M,"SWR Pipe 160mm Type B, 6 m",SWR pipe,pipe,160mm,160,Type B,6,length,5491.0,3473.06,39172390,18,swr pipe 160|160mm swr type b|drainage pipe 160 6m|160 swr 6 mtr|6 inch swr
+CP-ELB90-15,"CPVC Elbow 90° 1/2""",CPVC fitting,elbow 90°,"1/2""",15,,,piece,11.0,6.46,39174000,18,cpvc elbow 1/2|cpvc L-bow 1/2|1/2 elbow|1/2 L-bow|1/2 elbo|1/2 L|1/2 90 bend|½ 90 bend|15mm elbow|half inch elbow
+CP-ELB90-20,"CPVC Elbow 90° 3/4""",CPVC fitting,elbow 90°,"3/4""",20,,,piece,16.5,9.63,39174000,18,cpvc elbow 3/4|cpvc L-bow 3/4|3/4 elbow|3/4 L-bow|3/4 elbo|3/4 L|3/4 90 bend|¾ 90 bend|20mm elbow|pona inch elbow
+CP-ELB90-25,"CPVC Elbow 90° 1""",CPVC fitting,elbow 90°,"1""",25,,,piece,25.5,15.12,39174000,18,cpvc elbow 1|cpvc L-bow 1|1 elbow|1 L-bow|1 elbo|1 L|1 90 bend|1 inch 90 bend|25mm elbow|one inch elbow
+CP-ELB90-32,"CPVC Elbow 90° 1-1/4""",CPVC fitting,elbow 90°,"1-1/4""",32,,,piece,37.5,24.3,39174000,18,cpvc elbow 1 1/4|cpvc L-bow 1 1/4|1 1/4 elbow|1 1/4 L-bow|1 1/4 elbo|1 1/4 L|1 1/4 90 bend|1¼ 90 bend|32mm elbow|sava inch elbow
+CP-ELB90-40,"CPVC Elbow 90° 1-1/2""",CPVC fitting,elbow 90°,"1-1/2""",40,,,piece,50.5,32.94,39174000,18,cpvc elbow 1 1/2|cpvc L-bow 1 1/2|1 1/2 elbow|1 1/2 L-bow|1 1/2 elbo|1 1/2 L|1 1/2 90 bend|1½ 90 bend|40mm elbow|dedh inch elbow
+CP-ELB90-50,"CPVC Elbow 90° 2""",CPVC fitting,elbow 90°,"2""",50,,,piece,77.0,46.26,39174000,18,cpvc elbow 2|cpvc L-bow 2|2 elbow|2 L-bow|2 elbo|2 L|2 90 bend|2 inch 90 bend|50mm elbow|do inch elbow
+CP-ELB45-15,"CPVC Elbow 45° 1/2""",CPVC fitting,elbow 45°,"1/2""",15,,,piece,12.0,7.94,39174000,18,cpvc 45 elbow 1/2|cpvc 45 bend 1/2|1/2 45 elbow|1/2 45 bend|1/2 half elbow|½ half elbow|15mm 45 elbow|half inch 45 elbow
+CP-ELB45-20,"CPVC Elbow 45° 3/4""",CPVC fitting,elbow 45°,"3/4""",20,,,piece,18.0,10.78,39174000,18,cpvc 45 elbow 3/4|cpvc 45 bend 3/4|3/4 45 elbow|3/4 45 bend|3/4 half elbow|¾ half elbow|20mm 45 elbow|pona inch 45 elbow
+CP-ELB45-25,"CPVC Elbow 45° 1""",CPVC fitting,elbow 45°,"1""",25,,,piece,27.5,18.05,39174000,18,cpvc 45 elbow 1|cpvc 45 bend 1|1 45 elbow|1 45 bend|1 half elbow|1 inch half elbow|25mm 45 elbow|one inch 45 elbow
+CP-ELB45-32,"CPVC Elbow 45° 1-1/4""",CPVC fitting,elbow 45°,"1-1/4""",32,,,piece,41.0,26.16,39174000,18,cpvc 45 elbow 1 1/4|cpvc 45 bend 1 1/4|1 1/4 45 elbow|1 1/4 45 bend|1 1/4 half elbow|1¼ half elbow|32mm 45 elbow|sava inch 45 elbow
+CP-ELB45-40,"CPVC Elbow 45° 1-1/2""",CPVC fitting,elbow 45°,"1-1/2""",40,,,piece,55.0,32.93,39174000,18,cpvc 45 elbow 1 1/2|cpvc 45 bend 1 1/2|1 1/2 45 elbow|1 1/2 45 bend|1 1/2 half elbow|1½ half elbow|40mm 45 elbow|dedh inch 45 elbow
+CP-ELB45-50,"CPVC Elbow 45° 2""",CPVC fitting,elbow 45°,"2""",50,,,piece,84.0,53.59,39174000,18,cpvc 45 elbow 2|cpvc 45 bend 2|2 45 elbow|2 45 bend|2 half elbow|2 inch half elbow|50mm 45 elbow|do inch 45 elbow
+CP-TEE-15,"CPVC Equal Tee 1/2""",CPVC fitting,equal tee,"1/2""",15,,,piece,14.0,8.3,39174000,18,cpvc tee 1/2|cpvc T 1/2|1/2 tee|1/2 T|1/2 tea|1/2 tee joint|½ tee joint|15mm tee|half inch tee
+CP-TEE-20,"CPVC Equal Tee 3/4""",CPVC fitting,equal tee,"3/4""",20,,,piece,21.0,13.92,39174000,18,cpvc tee 3/4|cpvc T 3/4|3/4 tee|3/4 T|3/4 tea|3/4 tee joint|¾ tee joint|20mm tee|pona inch tee
+CP-TEE-25,"CPVC Equal Tee 1""",CPVC fitting,equal tee,"1""",25,,,piece,32.0,19.62,39174000,18,cpvc tee 1|cpvc T 1|1 tee|1 T|1 tea|1 tee joint|1 inch tee joint|25mm tee|one inch tee
+CP-TEE-32,"CPVC Equal Tee 1-1/4""",CPVC fitting,equal tee,"1-1/4""",32,,,piece,47.5,30.44,39174000,18,cpvc tee 1 1/4|cpvc T 1 1/4|1 1/4 tee|1 1/4 T|1 1/4 tea|1 1/4 tee joint|1¼ tee joint|32mm tee|sava inch tee
+CP-TEE-40,"CPVC Equal Tee 1-1/2""",CPVC fitting,equal tee,"1-1/2""",40,,,piece,64.5,42.99,39174000,18,cpvc tee 1 1/2|cpvc T 1 1/2|1 1/2 tee|1 1/2 T|1 1/2 tea|1 1/2 tee joint|1½ tee joint|40mm tee|dedh inch tee
+CP-TEE-50,"CPVC Equal Tee 2""",CPVC fitting,equal tee,"2""",50,,,piece,98.0,60.68,39174000,18,cpvc tee 2|cpvc T 2|2 tee|2 T|2 tea|2 tee joint|2 inch tee joint|50mm tee|do inch tee
+CP-CPL-15,"CPVC Coupler 1/2""",CPVC fitting,coupler,"1/2""",15,,,piece,8.0,5.32,39174000,18,cpvc coupler 1/2|cpvc coupling 1/2|1/2 coupler|1/2 coupling|1/2 socket|1/2 jod|½ jod|15mm coupler|half inch coupler
+CP-CPL-20,"CPVC Coupler 3/4""",CPVC fitting,coupler,"3/4""",20,,,piece,12.0,8.04,39174000,18,cpvc coupler 3/4|cpvc coupling 3/4|3/4 coupler|3/4 coupling|3/4 socket|3/4 jod|¾ jod|20mm coupler|pona inch coupler
+CP-CPL-25,"CPVC Coupler 1""",CPVC fitting,coupler,"1""",25,,,piece,18.5,11.64,39174000,18,cpvc coupler 1|cpvc coupling 1|1 coupler|1 coupling|1 socket|1 jod|1 inch jod|25mm coupler|one inch coupler
+CP-CPL-32,"CPVC Coupler 1-1/4""",CPVC fitting,coupler,"1-1/4""",32,,,piece,27.0,16.15,39174000,18,cpvc coupler 1 1/4|cpvc coupling 1 1/4|1 1/4 coupler|1 1/4 coupling|1 1/4 socket|1 1/4 jod|1¼ jod|32mm coupler|sava inch coupler
+CP-CPL-40,"CPVC Coupler 1-1/2""",CPVC fitting,coupler,"1-1/2""",40,,,piece,37.0,22.77,39174000,18,cpvc coupler 1 1/2|cpvc coupling 1 1/2|1 1/2 coupler|1 1/2 coupling|1 1/2 socket|1 1/2 jod|1½ jod|40mm coupler|dedh inch coupler
+CP-CPL-50,"CPVC Coupler 2""",CPVC fitting,coupler,"2""",50,,,piece,56.0,33.85,39174000,18,cpvc coupler 2|cpvc coupling 2|2 coupler|2 coupling|2 socket|2 jod|2 inch jod|50mm coupler|do inch coupler
+CP-CAP-15,"CPVC End Cap 1/2""",CPVC fitting,end cap,"1/2""",15,,,piece,7.0,4.71,39174000,18,cpvc end cap 1/2|cpvc cap 1/2|1/2 end cap|1/2 cap|1/2 dhakkan|1/2 dhakan|½ dhakan|15mm end cap|half inch end cap
+CP-CAP-20,"CPVC End Cap 3/4""",CPVC fitting,end cap,"3/4""",20,,,piece,10.5,6.73,39174000,18,cpvc end cap 3/4|cpvc cap 3/4|3/4 end cap|3/4 cap|3/4 dhakkan|3/4 dhakan|¾ dhakan|20mm end cap|pona inch end cap
+CP-CAP-25,"CPVC End Cap 1""",CPVC fitting,end cap,"1""",25,,,piece,16.0,9.4,39174000,18,cpvc end cap 1|cpvc cap 1|1 end cap|1 cap|1 dhakkan|1 dhakan|1 inch dhakan|25mm end cap|one inch end cap
+CP-CAP-32,"CPVC End Cap 1-1/4""",CPVC fitting,end cap,"1-1/4""",32,,,piece,24.0,15.38,39174000,18,cpvc end cap 1 1/4|cpvc cap 1 1/4|1 1/4 end cap|1 1/4 cap|1 1/4 dhakkan|1 1/4 dhakan|1¼ dhakan|32mm end cap|sava inch end cap
+CP-CAP-40,"CPVC End Cap 1-1/2""",CPVC fitting,end cap,"1-1/2""",40,,,piece,32.0,20.1,39174000,18,cpvc end cap 1 1/2|cpvc cap 1 1/2|1 1/2 end cap|1 1/2 cap|1 1/2 dhakkan|1 1/2 dhakan|1½ dhakan|40mm end cap|dedh inch end cap
+CP-CAP-50,"CPVC End Cap 2""",CPVC fitting,end cap,"2""",50,,,piece,49.0,33.2,39174000,18,cpvc end cap 2|cpvc cap 2|2 end cap|2 cap|2 dhakkan|2 dhakan|2 inch dhakan|50mm end cap|do inch end cap
+CP-UNI-15,"CPVC Union 1/2""",CPVC fitting,union,"1/2""",15,,,piece,46.0,30.5,39174000,18,cpvc union 1/2|cpvc union joint 1/2|1/2 union|1/2 union joint|½ union joint|15mm union|half inch union
+CP-UNI-20,"CPVC Union 3/4""",CPVC fitting,union,"3/4""",20,,,piece,69.0,41.05,39174000,18,cpvc union 3/4|cpvc union joint 3/4|3/4 union|3/4 union joint|¾ union joint|20mm union|pona inch union
+CP-UNI-25,"CPVC Union 1""",CPVC fitting,union,"1""",25,,,piece,106.0,65.14,39174000,18,cpvc union 1|cpvc union joint 1|1 union|1 union joint|1 inch union joint|25mm union|one inch union
+CP-UNI-32,"CPVC Union 1-1/4""",CPVC fitting,union,"1-1/4""",32,,,piece,156.0,91.51,39174000,18,cpvc union 1 1/4|cpvc union joint 1 1/4|1 1/4 union|1 1/4 union joint|1¼ union joint|32mm union|sava inch union
+CP-UNI-40,"CPVC Union 1-1/2""",CPVC fitting,union,"1-1/2""",40,,,piece,212.0,132.83,39174000,18,cpvc union 1 1/2|cpvc union joint 1 1/2|1 1/2 union|1 1/2 union joint|1½ union joint|40mm union|dedh inch union
+CP-UNI-50,"CPVC Union 2""",CPVC fitting,union,"2""",50,,,piece,322.0,215.42,39174000,18,cpvc union 2|cpvc union joint 2|2 union|2 union joint|2 inch union joint|50mm union|do inch union
+CP-MTA-15,"CPVC Male Threaded Adapter 1/2""",CPVC fitting,male threaded adapter,"1/2""",15,,,piece,15.0,8.9,39174000,18,cpvc MTA 1/2|cpvc male adapter 1/2|1/2 MTA|1/2 male adapter|1/2 male thread|½ male thread|15mm MTA|half inch MTA
+CP-MTA-20,"CPVC Male Threaded Adapter 3/4""",CPVC fitting,male threaded adapter,"3/4""",20,,,piece,22.5,13.18,39174000,18,cpvc MTA 3/4|cpvc male adapter 3/4|3/4 MTA|3/4 male adapter|3/4 male thread|¾ male thread|20mm MTA|pona inch MTA
+CP-MTA-25,"CPVC Male Threaded Adapter 1""",CPVC fitting,male threaded adapter,"1""",25,,,piece,34.5,21.06,39174000,18,cpvc MTA 1|cpvc male adapter 1|1 MTA|1 male adapter|1 male thread|1 inch male thread|25mm MTA|one inch MTA
+CP-MTA-32,"CPVC Male Threaded Adapter 1-1/4""",CPVC fitting,male threaded adapter,"1-1/4""",32,,,piece,51.0,31.73,39174000,18,cpvc MTA 1 1/4|cpvc male adapter 1 1/4|1 1/4 MTA|1 1/4 male adapter|1 1/4 male thread|1¼ male thread|32mm MTA|sava inch MTA
+CP-MTA-40,"CPVC Male Threaded Adapter 1-1/2""",CPVC fitting,male threaded adapter,"1-1/2""",40,,,piece,69.0,46.41,39174000,18,cpvc MTA 1 1/2|cpvc male adapter 1 1/2|1 1/2 MTA|1 1/2 male adapter|1 1/2 male thread|1½ male thread|40mm MTA|dedh inch MTA
+CP-MTA-50,"CPVC Male Threaded Adapter 2""",CPVC fitting,male threaded adapter,"2""",50,,,piece,105.0,66.52,39174000,18,cpvc MTA 2|cpvc male adapter 2|2 MTA|2 male adapter|2 male thread|2 inch male thread|50mm MTA|do inch MTA
+CP-FTA-15,"CPVC Female Threaded Adapter 1/2""",CPVC fitting,female threaded adapter,"1/2""",15,,,piece,17.0,10.14,39174000,18,cpvc FTA 1/2|cpvc female adapter 1/2|1/2 FTA|1/2 female adapter|1/2 female thread|½ female thread|15mm FTA|half inch FTA
+CP-FTA-20,"CPVC Female Threaded Adapter 3/4""",CPVC fitting,female threaded adapter,"3/4""",20,,,piece,25.5,16.12,39174000,18,cpvc FTA 3/4|cpvc female adapter 3/4|3/4 FTA|3/4 female adapter|3/4 female thread|¾ female thread|20mm FTA|pona inch FTA
+CP-FTA-25,"CPVC Female Threaded Adapter 1""",CPVC fitting,female threaded adapter,"1""",25,,,piece,39.0,22.72,39174000,18,cpvc FTA 1|cpvc female adapter 1|1 FTA|1 female adapter|1 female thread|1 inch female thread|25mm FTA|one inch FTA
+CP-FTA-32,"CPVC Female Threaded Adapter 1-1/4""",CPVC fitting,female threaded adapter,"1-1/4""",32,,,piece,58.0,34.48,39174000,18,cpvc FTA 1 1/4|cpvc female adapter 1 1/4|1 1/4 FTA|1 1/4 female adapter|1 1/4 female thread|1¼ female thread|32mm FTA|sava inch FTA
+CP-FTA-40,"CPVC Female Threaded Adapter 1-1/2""",CPVC fitting,female threaded adapter,"1-1/2""",40,,,piece,78.0,47.76,39174000,18,cpvc FTA 1 1/2|cpvc female adapter 1 1/2|1 1/2 FTA|1 1/2 female adapter|1 1/2 female thread|1½ female thread|40mm FTA|dedh inch FTA
+CP-FTA-50,"CPVC Female Threaded Adapter 2""",CPVC fitting,female threaded adapter,"2""",50,,,piece,119.0,74.79,39174000,18,cpvc FTA 2|cpvc female adapter 2|2 FTA|2 female adapter|2 female thread|2 inch female thread|50mm FTA|do inch FTA
+UP-ELB90-15,"uPVC Elbow 90° 1/2""",uPVC fitting,elbow 90°,"1/2""",15,,,piece,9.0,5.75,39174000,18,upvc elbow 1/2|upvc L-bow 1/2|1/2 elbow|1/2 L-bow|1/2 elbo|1/2 L|1/2 90 bend|½ 90 bend|15mm elbow|half inch elbow
+UP-ELB90-20,"uPVC Elbow 90° 3/4""",uPVC fitting,elbow 90°,"3/4""",20,,,piece,13.0,8.33,39174000,18,upvc elbow 3/4|upvc L-bow 3/4|3/4 elbow|3/4 L-bow|3/4 elbo|3/4 L|3/4 90 bend|¾ 90 bend|20mm elbow|pona inch elbow
+UP-ELB90-25,"uPVC Elbow 90° 1""",uPVC fitting,elbow 90°,"1""",25,,,piece,20.0,13.25,39174000,18,upvc elbow 1|upvc L-bow 1|1 elbow|1 L-bow|1 elbo|1 L|1 90 bend|1 inch 90 bend|25mm elbow|one inch elbow
+UP-ELB90-32,"uPVC Elbow 90° 1-1/4""",uPVC fitting,elbow 90°,"1-1/4""",32,,,piece,30.0,19.04,39174000,18,upvc elbow 1 1/4|upvc L-bow 1 1/4|1 1/4 elbow|1 1/4 L-bow|1 1/4 elbo|1 1/4 L|1 1/4 90 bend|1¼ 90 bend|32mm elbow|sava inch elbow
+UP-ELB90-40,"uPVC Elbow 90° 1-1/2""",uPVC fitting,elbow 90°,"1-1/2""",40,,,piece,40.5,26.76,39174000,18,upvc elbow 1 1/2|upvc L-bow 1 1/2|1 1/2 elbow|1 1/2 L-bow|1 1/2 elbo|1 1/2 L|1 1/2 90 bend|1½ 90 bend|40mm elbow|dedh inch elbow
+UP-ELB90-50,"uPVC Elbow 90° 2""",uPVC fitting,elbow 90°,"2""",50,,,piece,61.5,39.37,39174000,18,upvc elbow 2|upvc L-bow 2|2 elbow|2 L-bow|2 elbo|2 L|2 90 bend|2 inch 90 bend|50mm elbow|do inch elbow
+UP-ELB45-15,"uPVC Elbow 45° 1/2""",uPVC fitting,elbow 45°,"1/2""",15,,,piece,9.5,6.16,39174000,18,upvc 45 elbow 1/2|upvc 45 bend 1/2|1/2 45 elbow|1/2 45 bend|1/2 half elbow|½ half elbow|15mm 45 elbow|half inch 45 elbow
+UP-ELB45-20,"uPVC Elbow 45° 3/4""",uPVC fitting,elbow 45°,"3/4""",20,,,piece,14.5,8.64,39174000,18,upvc 45 elbow 3/4|upvc 45 bend 3/4|3/4 45 elbow|3/4 45 bend|3/4 half elbow|¾ half elbow|20mm 45 elbow|pona inch 45 elbow
+UP-ELB45-25,"uPVC Elbow 45° 1""",uPVC fitting,elbow 45°,"1""",25,,,piece,22.0,12.86,39174000,18,upvc 45 elbow 1|upvc 45 bend 1|1 45 elbow|1 45 bend|1 half elbow|1 inch half elbow|25mm 45 elbow|one inch 45 elbow
+UP-ELB45-32,"uPVC Elbow 45° 1-1/4""",uPVC fitting,elbow 45°,"1-1/4""",32,,,piece,32.5,20.44,39174000,18,upvc 45 elbow 1 1/4|upvc 45 bend 1 1/4|1 1/4 45 elbow|1 1/4 45 bend|1 1/4 half elbow|1¼ half elbow|32mm 45 elbow|sava inch 45 elbow
+UP-ELB45-40,"uPVC Elbow 45° 1-1/2""",uPVC fitting,elbow 45°,"1-1/2""",40,,,piece,44.0,27.79,39174000,18,upvc 45 elbow 1 1/2|upvc 45 bend 1 1/2|1 1/2 45 elbow|1 1/2 45 bend|1 1/2 half elbow|1½ half elbow|40mm 45 elbow|dedh inch 45 elbow
+UP-ELB45-50,"uPVC Elbow 45° 2""",uPVC fitting,elbow 45°,"2""",50,,,piece,67.0,39.29,39174000,18,upvc 45 elbow 2|upvc 45 bend 2|2 45 elbow|2 45 bend|2 half elbow|2 inch half elbow|50mm 45 elbow|do inch 45 elbow
+UP-TEE-15,"uPVC Equal Tee 1/2""",uPVC fitting,equal tee,"1/2""",15,,,piece,11.0,6.69,39174000,18,upvc tee 1/2|upvc T 1/2|1/2 tee|1/2 T|1/2 tea|1/2 tee joint|½ tee joint|15mm tee|half inch tee
+UP-TEE-20,"uPVC Equal Tee 3/4""",uPVC fitting,equal tee,"3/4""",20,,,piece,17.0,11.04,39174000,18,upvc tee 3/4|upvc T 3/4|3/4 tee|3/4 T|3/4 tea|3/4 tee joint|¾ tee joint|20mm tee|pona inch tee
+UP-TEE-25,"uPVC Equal Tee 1""",uPVC fitting,equal tee,"1""",25,,,piece,26.0,15.53,39174000,18,upvc tee 1|upvc T 1|1 tee|1 T|1 tea|1 tee joint|1 inch tee joint|25mm tee|one inch tee
+UP-TEE-32,"uPVC Equal Tee 1-1/4""",uPVC fitting,equal tee,"1-1/4""",32,,,piece,38.0,23.26,39174000,18,upvc tee 1 1/4|upvc T 1 1/4|1 1/4 tee|1 1/4 T|1 1/4 tea|1 1/4 tee joint|1¼ tee joint|32mm tee|sava inch tee
+UP-TEE-40,"uPVC Equal Tee 1-1/2""",uPVC fitting,equal tee,"1-1/2""",40,,,piece,51.5,31.46,39174000,18,upvc tee 1 1/2|upvc T 1 1/2|1 1/2 tee|1 1/2 T|1 1/2 tea|1 1/2 tee joint|1½ tee joint|40mm tee|dedh inch tee
+UP-TEE-50,"uPVC Equal Tee 2""",uPVC fitting,equal tee,"2""",50,,,piece,78.5,48.02,39174000,18,upvc tee 2|upvc T 2|2 tee|2 T|2 tea|2 tee joint|2 inch tee joint|50mm tee|do inch tee
+UP-CPL-15,"uPVC Coupler 1/2""",uPVC fitting,coupler,"1/2""",15,,,piece,6.5,4.09,39174000,18,upvc coupler 1/2|upvc coupling 1/2|1/2 coupler|1/2 coupling|1/2 socket|1/2 jod|½ jod|15mm coupler|half inch coupler
+UP-CPL-20,"uPVC Coupler 3/4""",uPVC fitting,coupler,"3/4""",20,,,piece,9.5,5.52,39174000,18,upvc coupler 3/4|upvc coupling 3/4|3/4 coupler|3/4 coupling|3/4 socket|3/4 jod|¾ jod|20mm coupler|pona inch coupler
+UP-CPL-25,"uPVC Coupler 1""",uPVC fitting,coupler,"1""",25,,,piece,14.5,9.11,39174000,18,upvc coupler 1|upvc coupling 1|1 coupler|1 coupling|1 socket|1 jod|1 inch jod|25mm coupler|one inch coupler
+UP-CPL-32,"uPVC Coupler 1-1/4""",uPVC fitting,coupler,"1-1/4""",32,,,piece,22.0,13.02,39174000,18,upvc coupler 1 1/4|upvc coupling 1 1/4|1 1/4 coupler|1 1/4 coupling|1 1/4 socket|1 1/4 jod|1¼ jod|32mm coupler|sava inch coupler
+UP-CPL-40,"uPVC Coupler 1-1/2""",uPVC fitting,coupler,"1-1/2""",40,,,piece,29.5,17.41,39174000,18,upvc coupler 1 1/2|upvc coupling 1 1/2|1 1/2 coupler|1 1/2 coupling|1 1/2 socket|1 1/2 jod|1½ jod|40mm coupler|dedh inch coupler
+UP-CPL-50,"uPVC Coupler 2""",uPVC fitting,coupler,"2""",50,,,piece,45.0,27.29,39174000,18,upvc coupler 2|upvc coupling 2|2 coupler|2 coupling|2 socket|2 jod|2 inch jod|50mm coupler|do inch coupler
+UP-CAP-15,"uPVC End Cap 1/2""",uPVC fitting,end cap,"1/2""",15,,,piece,5.5,3.44,39174000,18,upvc end cap 1/2|upvc cap 1/2|1/2 end cap|1/2 cap|1/2 dhakkan|1/2 dhakan|½ dhakan|15mm end cap|half inch end cap
+UP-CAP-20,"uPVC End Cap 3/4""",uPVC fitting,end cap,"3/4""",20,,,piece,8.5,5.63,39174000,18,upvc end cap 3/4|upvc cap 3/4|3/4 end cap|3/4 cap|3/4 dhakkan|3/4 dhakan|¾ dhakan|20mm end cap|pona inch end cap
+UP-CAP-25,"uPVC End Cap 1""",uPVC fitting,end cap,"1""",25,,,piece,13.0,8.38,39174000,18,upvc end cap 1|upvc cap 1|1 end cap|1 cap|1 dhakkan|1 dhakan|1 inch dhakan|25mm end cap|one inch end cap
+UP-CAP-32,"uPVC End Cap 1-1/4""",uPVC fitting,end cap,"1-1/4""",32,,,piece,19.0,11.93,39174000,18,upvc end cap 1 1/4|upvc cap 1 1/4|1 1/4 end cap|1 1/4 cap|1 1/4 dhakkan|1 1/4 dhakan|1¼ dhakan|32mm end cap|sava inch end cap
+UP-CAP-40,"uPVC End Cap 1-1/2""",uPVC fitting,end cap,"1-1/2""",40,,,piece,26.0,16.42,39174000,18,upvc end cap 1 1/2|upvc cap 1 1/2|1 1/2 end cap|1 1/2 cap|1 1/2 dhakkan|1 1/2 dhakan|1½ dhakan|40mm end cap|dedh inch end cap
+UP-CAP-50,"uPVC End Cap 2""",uPVC fitting,end cap,"2""",50,,,piece,39.0,25.41,39174000,18,upvc end cap 2|upvc cap 2|2 end cap|2 cap|2 dhakkan|2 dhakan|2 inch dhakan|50mm end cap|do inch end cap
+UP-UNI-15,"uPVC Union 1/2""",uPVC fitting,union,"1/2""",15,,,piece,37.0,24.81,39174000,18,upvc union 1/2|upvc union joint 1/2|1/2 union|1/2 union joint|½ union joint|15mm union|half inch union
+UP-UNI-20,"uPVC Union 3/4""",uPVC fitting,union,"3/4""",20,,,piece,55.0,37.28,39174000,18,upvc union 3/4|upvc union joint 3/4|3/4 union|3/4 union joint|¾ union joint|20mm union|pona inch union
+UP-UNI-25,"uPVC Union 1""",uPVC fitting,union,"1""",25,,,piece,84.5,54.83,39174000,18,upvc union 1|upvc union joint 1|1 union|1 union joint|1 inch union joint|25mm union|one inch union
+UP-UNI-32,"uPVC Union 1-1/4""",uPVC fitting,union,"1-1/4""",32,,,piece,125.0,78.25,39174000,18,upvc union 1 1/4|upvc union joint 1 1/4|1 1/4 union|1 1/4 union joint|1¼ union joint|32mm union|sava inch union
+UP-UNI-40,"uPVC Union 1-1/2""",uPVC fitting,union,"1-1/2""",40,,,piece,169.0,105.14,39174000,18,upvc union 1 1/2|upvc union joint 1 1/2|1 1/2 union|1 1/2 union joint|1½ union joint|40mm union|dedh inch union
+UP-UNI-50,"uPVC Union 2""",uPVC fitting,union,"2""",50,,,piece,258.0,150.0,39174000,18,upvc union 2|upvc union joint 2|2 union|2 union joint|2 inch union joint|50mm union|do inch union
+UP-MTA-15,"uPVC Male Threaded Adapter 1/2""",uPVC fitting,male threaded adapter,"1/2""",15,,,piece,12.0,8.1,39174000,18,upvc MTA 1/2|upvc male adapter 1/2|1/2 MTA|1/2 male adapter|1/2 male thread|½ male thread|15mm MTA|half inch MTA
+UP-MTA-20,"uPVC Male Threaded Adapter 3/4""",uPVC fitting,male threaded adapter,"3/4""",20,,,piece,18.0,10.83,39174000,18,upvc MTA 3/4|upvc male adapter 3/4|3/4 MTA|3/4 male adapter|3/4 male thread|¾ male thread|20mm MTA|pona inch MTA
+UP-MTA-25,"uPVC Male Threaded Adapter 1""",uPVC fitting,male threaded adapter,"1""",25,,,piece,27.5,16.66,39174000,18,upvc MTA 1|upvc male adapter 1|1 MTA|1 male adapter|1 male thread|1 inch male thread|25mm MTA|one inch MTA
+UP-MTA-32,"uPVC Male Threaded Adapter 1-1/4""",uPVC fitting,male threaded adapter,"1-1/4""",32,,,piece,41.0,24.18,39174000,18,upvc MTA 1 1/4|upvc male adapter 1 1/4|1 1/4 MTA|1 1/4 male adapter|1 1/4 male thread|1¼ male thread|32mm MTA|sava inch MTA
+UP-MTA-40,"uPVC Male Threaded Adapter 1-1/2""",uPVC fitting,male threaded adapter,"1-1/2""",40,,,piece,55.0,33.69,39174000,18,upvc MTA 1 1/2|upvc male adapter 1 1/2|1 1/2 MTA|1 1/2 male adapter|1 1/2 male thread|1½ male thread|40mm MTA|dedh inch MTA
+UP-MTA-50,"uPVC Male Threaded Adapter 2""",uPVC fitting,male threaded adapter,"2""",50,,,piece,84.0,57.1,39174000,18,upvc MTA 2|upvc male adapter 2|2 MTA|2 male adapter|2 male thread|2 inch male thread|50mm MTA|do inch MTA
+UP-FTA-15,"uPVC Female Threaded Adapter 1/2""",uPVC fitting,female threaded adapter,"1/2""",15,,,piece,13.5,9.0,39174000,18,upvc FTA 1/2|upvc female adapter 1/2|1/2 FTA|1/2 female adapter|1/2 female thread|½ female thread|15mm FTA|half inch FTA
+UP-FTA-20,"uPVC Female Threaded Adapter 3/4""",uPVC fitting,female threaded adapter,"3/4""",20,,,piece,20.5,12.91,39174000,18,upvc FTA 3/4|upvc female adapter 3/4|3/4 FTA|3/4 female adapter|3/4 female thread|¾ female thread|20mm FTA|pona inch FTA
+UP-FTA-25,"uPVC Female Threaded Adapter 1""",uPVC fitting,female threaded adapter,"1""",25,,,piece,31.5,18.29,39174000,18,upvc FTA 1|upvc female adapter 1|1 FTA|1 female adapter|1 female thread|1 inch female thread|25mm FTA|one inch FTA
+UP-FTA-32,"uPVC Female Threaded Adapter 1-1/4""",uPVC fitting,female threaded adapter,"1-1/4""",32,,,piece,46.0,29.0,39174000,18,upvc FTA 1 1/4|upvc female adapter 1 1/4|1 1/4 FTA|1 1/4 female adapter|1 1/4 female thread|1¼ female thread|32mm FTA|sava inch FTA
+UP-FTA-40,"uPVC Female Threaded Adapter 1-1/2""",uPVC fitting,female threaded adapter,"1-1/2""",40,,,piece,62.5,39.73,39174000,18,upvc FTA 1 1/2|upvc female adapter 1 1/2|1 1/2 FTA|1 1/2 female adapter|1 1/2 female thread|1½ female thread|40mm FTA|dedh inch FTA
+UP-FTA-50,"uPVC Female Threaded Adapter 2""",uPVC fitting,female threaded adapter,"2""",50,,,piece,95.0,61.95,39174000,18,upvc FTA 2|upvc female adapter 2|2 FTA|2 female adapter|2 female thread|2 inch female thread|50mm FTA|do inch FTA
+CP-RED-20X15,"CPVC Reducer Coupler 3/4"" x 1/2""",CPVC fitting,reducer,"3/4"" x 1/2""",20,,,piece,18.0,11.52,39174000,18,reducer 3/4 x 1/2|3/4x1/2 reducer|reducing socket 3/4 1/2|3/4 by 1/2 reducer
+CP-RTEE-20X15,"CPVC Reducing Tee 3/4"" x 1/2""",CPVC fitting,reducing tee,"3/4"" x 1/2""",20,,,piece,25.5,16.1,39174000,18,reducing tee 3/4 x 1/2|3/4x1/2 tee|3/4 by 1/2 tee
+CP-RED-25X15,"CPVC Reducer Coupler 1"" x 1/2""",CPVC fitting,reducer,"1"" x 1/2""",25,,,piece,27.5,16.84,39174000,18,reducer 1 x 1/2|1x1/2 reducer|reducing socket 1 1/2|1 by 1/2 reducer
+CP-RTEE-25X15,"CPVC Reducing Tee 1"" x 1/2""",CPVC fitting,reducing tee,"1"" x 1/2""",25,,,piece,39.0,25.81,39174000,18,reducing tee 1 x 1/2|1x1/2 tee|1 by 1/2 tee
+CP-RED-25X20,"CPVC Reducer Coupler 1"" x 3/4""",CPVC fitting,reducer,"1"" x 3/4""",25,,,piece,27.5,17.94,39174000,18,reducer 1 x 3/4|1x3/4 reducer|reducing socket 1 3/4|1 by 3/4 reducer
+CP-RTEE-25X20,"CPVC Reducing Tee 1"" x 3/4""",CPVC fitting,reducing tee,"1"" x 3/4""",25,,,piece,39.0,26.17,39174000,18,reducing tee 1 x 3/4|1x3/4 tee|1 by 3/4 tee
+CP-RED-32X25,"CPVC Reducer Coupler 1-1/4"" x 1""",CPVC fitting,reducer,"1-1/4"" x 1""",32,,,piece,41.0,27.81,39174000,18,reducer 1 1/4 x 1|1 1/4x1 reducer|reducing socket 1 1/4 1|1 1/4 by 1 reducer
+CP-RTEE-32X25,"CPVC Reducing Tee 1-1/4"" x 1""",CPVC fitting,reducing tee,"1-1/4"" x 1""",32,,,piece,58.0,38.06,39174000,18,reducing tee 1 1/4 x 1|1 1/4x1 tee|1 1/4 by 1 tee
+CP-RED-40X32,"CPVC Reducer Coupler 1-1/2"" x 1-1/4""",CPVC fitting,reducer,"1-1/2"" x 1-1/4""",40,,,piece,55.0,35.51,39174000,18,reducer 1 1/2 x 1 1/4|1 1/2x1 1/4 reducer|reducing socket 1 1/2 1 1/4|1 1/2 by 1 1/4 reducer
+CP-RTEE-40X32,"CPVC Reducing Tee 1-1/2"" x 1-1/4""",CPVC fitting,reducing tee,"1-1/2"" x 1-1/4""",40,,,piece,78.0,50.21,39174000,18,reducing tee 1 1/2 x 1 1/4|1 1/2x1 1/4 tee|1 1/2 by 1 1/4 tee
+CP-RED-50X40,"CPVC Reducer Coupler 2"" x 1-1/2""",CPVC fitting,reducer,"2"" x 1-1/2""",50,,,piece,84.0,53.86,39174000,18,reducer 2 x 1 1/2|2x1 1/2 reducer|reducing socket 2 1 1/2|2 by 1 1/2 reducer
+CP-RTEE-50X40,"CPVC Reducing Tee 2"" x 1-1/2""",CPVC fitting,reducing tee,"2"" x 1-1/2""",50,,,piece,119.0,76.69,39174000,18,reducing tee 2 x 1 1/2|2x1 1/2 tee|2 by 1 1/2 tee
+UP-RED-20X15,"uPVC Reducer Socket 3/4"" x 1/2""",uPVC fitting,reducer,"3/4"" x 1/2""",20,,,piece,14.0,9.07,39174000,18,upvc reducer 3/4 x 1/2|pvc 3/4x1/2 reducer|3/4 by 1/2 socket
+UP-RED-25X15,"uPVC Reducer Socket 1"" x 1/2""",uPVC fitting,reducer,"1"" x 1/2""",25,,,piece,22.0,14.65,39174000,18,upvc reducer 1 x 1/2|pvc 1x1/2 reducer|1 by 1/2 socket
+UP-RED-25X20,"uPVC Reducer Socket 1"" x 3/4""",uPVC fitting,reducer,"1"" x 3/4""",25,,,piece,22.0,13.63,39174000,18,upvc reducer 1 x 3/4|pvc 1x3/4 reducer|1 by 3/4 socket
+UP-RED-32X25,"uPVC Reducer Socket 1-1/4"" x 1""",uPVC fitting,reducer,"1-1/4"" x 1""",32,,,piece,32.5,20.89,39174000,18,upvc reducer 1 1/4 x 1|pvc 1 1/4x1 reducer|1 1/4 by 1 socket
+UP-RED-40X32,"uPVC Reducer Socket 1-1/2"" x 1-1/4""",uPVC fitting,reducer,"1-1/2"" x 1-1/4""",40,,,piece,43.5,26.11,39174000,18,upvc reducer 1 1/2 x 1 1/4|pvc 1 1/2x1 1/4 reducer|1 1/2 by 1 1/4 socket
+UP-RED-50X40,"uPVC Reducer Socket 2"" x 1-1/2""",uPVC fitting,reducer,"2"" x 1-1/2""",50,,,piece,66.5,39.4,39174000,18,upvc reducer 2 x 1 1/2|pvc 2x1 1/2 reducer|2 by 1 1/2 socket
+UP-TCON-15,"uPVC Tank Connector 1/2""",uPVC fitting,tank connector,"1/2""",15,,,piece,34.0,20.54,39174000,18,tank connector 1/2|½ tank nipple|1/2 tanki connector|15mm tank connector
+UP-TCON-20,"uPVC Tank Connector 3/4""",uPVC fitting,tank connector,"3/4""",20,,,piece,47.0,27.99,39174000,18,tank connector 3/4|¾ tank nipple|3/4 tanki connector|20mm tank connector
+UP-TCON-25,"uPVC Tank Connector 1""",uPVC fitting,tank connector,"1""",25,,,piece,66.0,42.82,39174000,18,tank connector 1|1 inch tank nipple|1 tanki connector|25mm tank connector
+UP-TCON-32,"uPVC Tank Connector 1-1/4""",uPVC fitting,tank connector,"1-1/4""",32,,,piece,90.5,59.22,39174000,18,tank connector 1 1/4|1¼ tank nipple|1 1/4 tanki connector|32mm tank connector
+UP-TCON-40,"uPVC Tank Connector 1-1/2""",uPVC fitting,tank connector,"1-1/2""",40,,,piece,115.0,74.52,39174000,18,tank connector 1 1/2|1½ tank nipple|1 1/2 tanki connector|40mm tank connector
+UP-TCON-50,"uPVC Tank Connector 2""",uPVC fitting,tank connector,"2""",50,,,piece,161.0,94.77,39174000,18,tank connector 2|2 inch tank nipple|2 tanki connector|50mm tank connector
+CP-BMTA-15,"CPVC Brass MTA 1/2""",CPVC fitting,brass mta,"1/2""",15,,,piece,62.0,39.27,39174000,18,brass mta 1/2|brass male adapter 1/2|½ brass mta
+CP-BMTA-20,"CPVC Brass MTA 3/4""",CPVC fitting,brass mta,"3/4""",20,,,piece,82.5,52.63,39174000,18,brass mta 3/4|brass male adapter 3/4|¾ brass mta
+CP-BMTA-25,"CPVC Brass MTA 1""",CPVC fitting,brass mta,"1""",25,,,piece,111.0,73.87,39174000,18,brass mta 1|brass male adapter 1|1 inch brass mta
+CP-BFTA-15,"CPVC Brass FTA 1/2""",CPVC fitting,brass fta,"1/2""",15,,,piece,68.0,44.76,39174000,18,brass fta 1/2|brass female adapter 1/2|½ brass fta
+CP-BFTA-20,"CPVC Brass FTA 3/4""",CPVC fitting,brass fta,"3/4""",20,,,piece,90.5,54.64,39174000,18,brass fta 3/4|brass female adapter 3/4|¾ brass fta
+CP-BFTA-25,"CPVC Brass FTA 1""",CPVC fitting,brass fta,"1""",25,,,piece,122.0,72.77,39174000,18,brass fta 1|brass female adapter 1|1 inch brass fta
+CP-BELB-15,"CPVC Brass Elbow 1/2""",CPVC fitting,brass elbow,"1/2""",15,,,piece,74.0,48.84,39174000,18,brass elbow 1/2|brass L 1/2|½ brass elbow
+CP-BELB-20,"CPVC Brass Elbow 3/4""",CPVC fitting,brass elbow,"3/4""",20,,,piece,98.5,63.74,39174000,18,brass elbow 3/4|brass L 3/4|¾ brass elbow
+CP-BELB-25,"CPVC Brass Elbow 1""",CPVC fitting,brass elbow,"1""",25,,,piece,133.0,82.23,39174000,18,brass elbow 1|brass L 1|1 inch brass elbow
+CP-BV-15,"CPVC Ball Valve 1/2""",Valve,ball valve,"1/2""",15,,,piece,95.0,60.26,84818090,18,cpvc ball valve 1/2|ball valve ½|1/2 valve|15mm ball valve|half inch valve
+CP-BV-20,"CPVC Ball Valve 3/4""",Valve,ball valve,"3/4""",20,,,piece,137.0,80.69,84818090,18,cpvc ball valve 3/4|ball valve ¾|3/4 valve|20mm ball valve|pona inch valve
+CP-BV-25,"CPVC Ball Valve 1""",Valve,ball valve,"1""",25,,,piece,201.0,126.37,84818090,18,cpvc ball valve 1|ball valve 1 inch|1 valve|25mm ball valve|one inch valve
+CP-BV-32,"CPVC Ball Valve 1-1/4""",Valve,ball valve,"1-1/4""",32,,,piece,286.0,170.56,84818090,18,cpvc ball valve 1 1/4|ball valve 1¼|1 1/4 valve|32mm ball valve|sava inch valve
+CP-BV-40,"CPVC Ball Valve 1-1/2""",Valve,ball valve,"1-1/2""",40,,,piece,375.0,226.62,84818090,18,cpvc ball valve 1 1/2|ball valve 1½|1 1/2 valve|40mm ball valve|dedh inch valve
+CP-BV-50,"CPVC Ball Valve 2""",Valve,ball valve,"2""",50,,,piece,547.0,326.39,84818090,18,cpvc ball valve 2|ball valve 2 inch|2 valve|50mm ball valve|do inch valve
+UP-BV-15,"uPVC Ball Valve 1/2""",Valve,ball valve,"1/2""",15,,,piece,81.0,50.28,84818090,18,upvc ball valve 1/2|ball valve ½|1/2 valve|15mm ball valve|half inch valve
+UP-BV-20,"uPVC Ball Valve 3/4""",Valve,ball valve,"3/4""",20,,,piece,116.0,75.43,84818090,18,upvc ball valve 3/4|ball valve ¾|3/4 valve|20mm ball valve|pona inch valve
+UP-BV-25,"uPVC Ball Valve 1""",Valve,ball valve,"1""",25,,,piece,171.0,107.24,84818090,18,upvc ball valve 1|ball valve 1 inch|1 valve|25mm ball valve|one inch valve
+UP-BV-32,"uPVC Ball Valve 1-1/4""",Valve,ball valve,"1-1/4""",32,,,piece,243.0,152.98,84818090,18,upvc ball valve 1 1/4|ball valve 1¼|1 1/4 valve|32mm ball valve|sava inch valve
+UP-BV-40,"uPVC Ball Valve 1-1/2""",Valve,ball valve,"1-1/2""",40,,,piece,319.0,204.39,84818090,18,upvc ball valve 1 1/2|ball valve 1½|1 1/2 valve|40mm ball valve|dedh inch valve
+UP-BV-50,"uPVC Ball Valve 2""",Valve,ball valve,"2""",50,,,piece,465.0,288.05,84818090,18,upvc ball valve 2|ball valve 2 inch|2 valve|50mm ball valve|do inch valve
+SWR-BEND-75,SWR Bend 87.5° 75mm,SWR fitting,bend 87.5°,75mm,75,,,piece,38.0,23.96,39174000,18,swr bend 75|swr elbow 75|75mm swr bend|3 inch swr bend
+SWR-BEND-110,SWR Bend 87.5° 110mm,SWR fitting,bend 87.5°,110mm,110,,,piece,81.5,51.66,39174000,18,swr bend 110|swr elbow 110|110mm swr bend|4 inch swr bend
+SWR-DBEND-75,SWR Door Bend 75mm,SWR fitting,door bend,75mm,75,,,piece,64.0,42.08,39174000,18,door bend 75|bend with door 75|75mm door bend|3 inch door bend
+SWR-DBEND-110,SWR Door Bend 110mm,SWR fitting,door bend,110mm,110,,,piece,138.0,84.88,39174000,18,door bend 110|bend with door 110|110mm door bend|4 inch door bend
+SWR-SY-75,SWR Single Y 75mm,SWR fitting,single y,75mm,75,,,piece,72.0,48.52,39174000,18,single y 75|Y joint 75|wye 75|75mm single y|3 inch single y
+SWR-SY-110,SWR Single Y 110mm,SWR fitting,single y,110mm,110,,,piece,155.0,98.74,39174000,18,single y 110|Y joint 110|wye 110|110mm single y|4 inch single y
+SWR-STEE-75,SWR Single Tee 75mm,SWR fitting,single tee,75mm,75,,,piece,66.0,43.47,39174000,18,swr tee 75|single tee 75|75mm swr tee|3 inch swr tee
+SWR-STEE-110,SWR Single Tee 110mm,SWR fitting,single tee,110mm,110,,,piece,142.0,90.75,39174000,18,swr tee 110|single tee 110|110mm swr tee|4 inch swr tee
+SWR-PTRAP-75,SWR P-Trap 75mm,SWR fitting,p-trap,75mm,75,,,piece,98.0,58.57,39174000,18,p trap 75|P-trap 75|trap 75|75mm p trap|3 inch p trap
+SWR-PTRAP-110,SWR P-Trap 110mm,SWR fitting,p-trap,110mm,110,,,piece,211.0,130.75,39174000,18,p trap 110|P-trap 110|trap 110|110mm p trap|4 inch p trap
+SWR-CPL-75,SWR Coupler 75mm,SWR fitting,coupler,75mm,75,,,piece,30.0,17.55,39174000,18,swr coupler 75|swr socket 75|75mm swr coupler|3 inch swr coupler
+SWR-CPL-110,SWR Coupler 110mm,SWR fitting,coupler,110mm,110,,,piece,64.5,41.08,39174000,18,swr coupler 110|swr socket 110|110mm swr coupler|4 inch swr coupler
+SWR-CLIP-75,SWR Pipe Clip 75mm,SWR fitting,pipe clip,75mm,75,,,piece,14.0,8.38,39174000,18,swr clip 75|pipe clamp 75|75mm swr clip|3 inch swr clip
+SWR-CLIP-110,SWR Pipe Clip 110mm,SWR fitting,pipe clip,110mm,110,,,piece,30.0,20.26,39174000,18,swr clip 110|pipe clamp 110|110mm swr clip|4 inch swr clip
+TNK-3L-300,"Water Storage Tank 300 L, 3 Layer",Tank,water tank,300L,,3 Layer,,piece,2160.0,1255.2,39249090,18,300 ltr tank|300L tanki|tank 300 liter 3 layer|300 lit 3layer tank|300 ltr taaki
+TNK-3L-500,"Water Storage Tank 500 L, 3 Layer",Tank,water tank,500L,,3 Layer,,piece,3600.0,2261.68,39251000,18,500 ltr tank|500L tanki|tank 500 liter 3 layer|500 lit 3layer tank|500 ltr taaki
+TNK-3L-750,"Water Storage Tank 750 L, 3 Layer",Tank,water tank,750L,,3 Layer,,piece,5400.0,3399.76,39251000,18,750 ltr tank|750L tanki|tank 750 liter 3 layer|750 lit 3layer tank|750 ltr taaki
+TNK-3L-1000,"Water Storage Tank 1000 L, 3 Layer",Tank,water tank,1000L,,3 Layer,,piece,7200.0,4755.14,39251000,18,1000 ltr tank|1000L tanki|tank 1000 liter 3 layer|1000 lit 3layer tank|1000 ltr taaki
+TNK-3L-1500,"Water Storage Tank 1500 L, 3 Layer",Tank,water tank,1500L,,3 Layer,,piece,10800.0,6870.18,39251000,18,1500 ltr tank|1500L tanki|tank 1500 liter 3 layer|1500 lit 3layer tank|1500 ltr taaki
+TNK-3L-2000,"Water Storage Tank 2000 L, 3 Layer",Tank,water tank,2000L,,3 Layer,,piece,14400.0,8513.79,39251000,18,2000 ltr tank|2000L tanki|tank 2000 liter 3 layer|2000 lit 3layer tank|2000 ltr taaki
+TNK-3L-3000,"Water Storage Tank 3000 L, 3 Layer",Tank,water tank,3000L,,3 Layer,,piece,21600.0,14149.34,39251000,18,3000 ltr tank|3000L tanki|tank 3000 liter 3 layer|3000 lit 3layer tank|3000 ltr taaki
+TNK-3L-5000,"Water Storage Tank 5000 L, 3 Layer",Tank,water tank,5000L,,3 Layer,,piece,36000.0,22023.5,39251000,18,5000 ltr tank|5000L tanki|tank 5000 liter 3 layer|5000 lit 3layer tank|5000 ltr taaki
+TNK-4L-300,"Water Storage Tank 300 L, 4 Layer",Tank,water tank,300L,,4 Layer,,piece,2549.0,1711.06,39249090,18,300 ltr tank|300L tanki|tank 300 liter 4 layer|300 lit 4layer tank|300 ltr taaki
+TNK-4L-500,"Water Storage Tank 500 L, 4 Layer",Tank,water tank,500L,,4 Layer,,piece,4248.0,2811.19,39251000,18,500 ltr tank|500L tanki|tank 500 liter 4 layer|500 lit 4layer tank|500 ltr taaki
+TNK-4L-750,"Water Storage Tank 750 L, 4 Layer",Tank,water tank,750L,,4 Layer,,piece,6372.0,4251.93,39251000,18,750 ltr tank|750L tanki|tank 750 liter 4 layer|750 lit 4layer tank|750 ltr taaki
+TNK-4L-1000,"Water Storage Tank 1000 L, 4 Layer",Tank,water tank,1000L,,4 Layer,,piece,8496.0,5052.99,39251000,18,1000 ltr tank|1000L tanki|tank 1000 liter 4 layer|1000 lit 4layer tank|1000 ltr taaki
+TNK-4L-1500,"Water Storage Tank 1500 L, 4 Layer",Tank,water tank,1500L,,4 Layer,,piece,12744.0,7903.24,39251000,18,1500 ltr tank|1500L tanki|tank 1500 liter 4 layer|1500 lit 4layer tank|1500 ltr taaki
+TNK-4L-2000,"Water Storage Tank 2000 L, 4 Layer",Tank,water tank,2000L,,4 Layer,,piece,16992.0,10843.85,39251000,18,2000 ltr tank|2000L tanki|tank 2000 liter 4 layer|2000 lit 4layer tank|2000 ltr taaki
+TNK-4L-3000,"Water Storage Tank 3000 L, 4 Layer",Tank,water tank,3000L,,4 Layer,,piece,25488.0,15741.48,39251000,18,3000 ltr tank|3000L tanki|tank 3000 liter 4 layer|3000 lit 4layer tank|3000 ltr taaki
+TNK-4L-5000,"Water Storage Tank 5000 L, 4 Layer",Tank,water tank,5000L,,4 Layer,,piece,42480.0,25850.66,39251000,18,5000 ltr tank|5000L tanki|tank 5000 liter 4 layer|5000 lit 4layer tank|5000 ltr taaki
+TNK-LOFT-200,Loft Tank 200 L,Tank,loft tank,200L,,,,piece,1620.0,1099.22,39249090,18,loft tank 200|200 ltr loft|200L loft tanki
+TNK-LOFT-300,Loft Tank 300 L,Tank,loft tank,300L,,,,piece,2430.0,1553.76,39249090,18,loft tank 300|300 ltr loft|300L loft tanki
+TNK-LOFT-500,Loft Tank 500 L,Tank,loft tank,500L,,,,piece,4050.0,2606.07,39251000,18,loft tank 500|500 ltr loft|500L loft tanki
+SC-CPVC-50,CPVC Solvent Cement 50 ml,Solvent cement,solvent cement,50 ml,,,,piece,27.0,16.43,35069999,18,cpvc solvent 50 ml|cpvc solution 50ml|solvent 50ml|50ml cpvc gum|cpvc glue 50 ml
+SC-CPVC-100,CPVC Solvent Cement 100 ml,Solvent cement,solvent cement,100 ml,,,,piece,51.5,31.81,35069999,18,cpvc solvent 100 ml|cpvc solution 100ml|solvent 100ml|100ml cpvc gum|cpvc glue 100 ml
+SC-CPVC-250,CPVC Solvent Cement 250 ml,Solvent cement,solvent cement,250 ml,,,,piece,120.0,72.86,35069999,18,cpvc solvent 250 ml|cpvc solution 250ml|solvent 250ml|250ml cpvc gum|cpvc glue 250 ml
+SC-CPVC-500,CPVC Solvent Cement 500 ml,Solvent cement,solvent cement,500 ml,,,,piece,226.0,132.51,35069999,18,cpvc solvent 500 ml|cpvc solution 500ml|solvent 500ml|500ml cpvc gum|cpvc glue 500 ml
+SC-CPVC-1000,CPVC Solvent Cement 1 L,Solvent cement,solvent cement,1 L,,,,piece,428.0,283.48,35069999,18,cpvc solvent 1 L|cpvc solution 1L|solvent 1000ml|1L cpvc gum|cpvc glue 1 L
+SC-UPVC-50,uPVC Solvent Cement 50 ml,Solvent cement,solvent cement,50 ml,,,,piece,22.5,13.53,35069999,18,upvc solvent 50 ml|upvc solution 50ml|solvent 50ml|50ml upvc gum|upvc glue 50 ml
+SC-UPVC-100,uPVC Solvent Cement 100 ml,Solvent cement,solvent cement,100 ml,,,,piece,43.0,25.72,35069999,18,upvc solvent 100 ml|upvc solution 100ml|solvent 100ml|100ml upvc gum|upvc glue 100 ml
+SC-UPVC-250,uPVC Solvent Cement 250 ml,Solvent cement,solvent cement,250 ml,,,,piece,99.5,63.27,35069999,18,upvc solvent 250 ml|upvc solution 250ml|solvent 250ml|250ml upvc gum|upvc glue 250 ml
+SC-UPVC-500,uPVC Solvent Cement 500 ml,Solvent cement,solvent cement,500 ml,,,,piece,189.0,112.55,35069999,18,upvc solvent 500 ml|upvc solution 500ml|solvent 500ml|500ml upvc gum|upvc glue 500 ml
+SC-UPVC-1000,uPVC Solvent Cement 1 L,Solvent cement,solvent cement,1 L,,,,piece,357.0,234.56,35069999,18,upvc solvent 1 L|upvc solution 1L|solvent 1000ml|1L upvc gum|upvc glue 1 L
+SC-SWR-50,SWR Solvent Cement 50 ml,Solvent cement,solvent cement,50 ml,,,,piece,20.5,12.66,35069999,18,swr solvent 50 ml|swr solution 50ml|solvent 50ml|50ml swr gum|swr glue 50 ml
+SC-SWR-100,SWR Solvent Cement 100 ml,Solvent cement,solvent cement,100 ml,,,,piece,38.5,24.39,35069999,18,swr solvent 100 ml|swr solution 100ml|solvent 100ml|100ml swr gum|swr glue 100 ml
+SC-SWR-250,SWR Solvent Cement 250 ml,Solvent cement,solvent cement,250 ml,,,,piece,89.5,60.85,35069999,18,swr solvent 250 ml|swr solution 250ml|solvent 250ml|250ml swr gum|swr glue 250 ml
+SC-SWR-500,SWR Solvent Cement 500 ml,Solvent cement,solvent cement,500 ml,,,,piece,170.0,99.44,35069999,18,swr solvent 500 ml|swr solution 500ml|solvent 500ml|500ml swr gum|swr glue 500 ml
+SC-SWR-1000,SWR Solvent Cement 1 L,Solvent cement,solvent cement,1 L,,,,piece,321.0,195.48,35069999,18,swr solvent 1 L|swr solution 1L|solvent 1000ml|1L swr gum|swr glue 1 L
