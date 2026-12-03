@@ -85,6 +85,8 @@ terminal 2 `cd frontend && npm install && npm run dev` (http://localhost:5173, p
    clear message → push → tell the user exactly what to run or click on Windows to check it → wait for
    "continue".
 5. Pin dependency versions (exact `==` in requirements.txt, exact versions in package.json).
+   The owner's laptop runs **Python 3.11.9**: before pinning a new package, check that it installs on 3.11
+   (e.g. numpy 2.5+ needs 3.12, so numpy is pinned to 2.4.6).
 6. If unsure how a library works in its installed version, read its installed docs/source; don't guess.
 7. The LLM never sets prices. Pricing and GST are deterministic code.
 8. Below the match threshold, mark the line **needs review** and never auto-pick a candidate.
