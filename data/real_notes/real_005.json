@@ -1,0 +1,62 @@
+{
+  "id": "real_005",
+  "image": "real_005.jpg",
+  "source": "real",
+  "difficulty": "real",
+  "dealer_code": "DLR-031",
+  "dealer_name_written": "Indrayani Building Supplies",
+  "font": "",
+  "effects": {},
+  "lines": [
+    {
+      "sku": "CP-BELB-20",
+      "quantity": 100.0,
+      "unit": "piece",
+      "text": "1. CPVC BRASS ELBOW ¾ - 100 nos",
+      "item_text": "CPVC BRASS ELBOW ¾",
+      "qty_written": "100 nos"
+    },
+    {
+      "sku": "CP-MTA-15",
+      "quantity": 40.0,
+      "unit": "piece",
+      "text": "2. 15mm cpvc MTA : 40 pcs",
+      "item_text": "15mm cpvc MTA",
+      "qty_written": "40 pcs"
+    },
+    {
+      "sku": "UP-PIPE-SCH40-20",
+      "quantity": 10.0,
+      "unit": "length",
+      "text": "3. 3/4\" pvc paip SCH 40  10 pipes",
+      "item_text": "3/4\" pvc paip SCH 40",
+      "qty_written": "10 pipes"
+    },
+    {
+      "sku": "CP-MTA-40",
+      "quantity": 200.0,
+      "unit": "piece",
+      "text": "4. CPVC MTA 1 1/2 : qty 200",
+      "item_text": "CPVC MTA 1 1/2",
+      "qty_written": "qty 200"
+    },
+    {
+      "sku": "CP-BELB-15",
+      "quantity": 12.0,
+      "unit": "piece",
+      "text": "5. C.P.V.C 1/2 inch brass elbo = 1 dozen",
+      "item_text": "C.P.V.C 1/2 inch brass elbo",
+      "qty_written": "1 dozen"
+    },
+    {
+      "sku": "UP-TEE-15",
+      "quantity": 75.0,
+      "unit": "piece",
+      "text": "6. UPVC ½ tee joint = 75 nos",
+      "item_text": "UPVC ½ tee joint",
+      "qty_written": "75 nos"
+    }
+  ],
+  "struck_lines": [],
+  "notes": "Pre-filled from the 'what to write' script. Edit if what you wrote differs."
+}

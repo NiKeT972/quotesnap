@@ -1,0 +1,54 @@
+{
+  "id": "real_004",
+  "image": "real_004.jpg",
+  "source": "real",
+  "difficulty": "real",
+  "dealer_code": "DLR-047",
+  "dealer_name_written": "Sangam Solutions",
+  "font": "",
+  "effects": {},
+  "lines": [
+    {
+      "sku": "CP-CAP-20",
+      "quantity": 25.0,
+      "unit": "piece",
+      "text": "1) 3/4 CPVC end cap  25 Nos.",
+      "item_text": "3/4 CPVC end cap",
+      "qty_written": "25 Nos."
+    },
+    {
+      "sku": "CP-BMTA-20",
+      "quantity": 200.0,
+      "unit": "piece",
+      "text": "2) CPVC ¾ BRASS MTA - 200 Nos.",
+      "item_text": "CPVC ¾ BRASS MTA",
+      "qty_written": "200 Nos."
+    },
+    {
+      "sku": "CP-CAP-40",
+      "quantity": 36.0,
+      "unit": "piece",
+      "text": "3) cpvc end cap 1½  3 dozen",
+      "item_text": "cpvc end cap 1½",
+      "qty_written": "3 dozen"
+    },
+    {
+      "sku": "CP-UNI-20",
+      "quantity": 100.0,
+      "unit": "piece",
+      "text": "4) 3/4\" CPVC union : 100 pc",
+      "item_text": "3/4\" CPVC union",
+      "qty_written": "100 pc"
+    },
+    {
+      "sku": "CP-CPL-50",
+      "quantity": 12.0,
+      "unit": "piece",
+      "text": "5) CPVC 2 coupling - 12 pcs",
+      "item_text": "CPVC 2 coupling",
+      "qty_written": "12 pcs"
+    }
+  ],
+  "struck_lines": [],
+  "notes": "Pre-filled from the 'what to write' script. Edit if what you wrote differs."
+}

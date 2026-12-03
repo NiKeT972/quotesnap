@@ -1,0 +1,62 @@
+{
+  "id": "real_012",
+  "image": "real_012.jpg",
+  "source": "real",
+  "difficulty": "real",
+  "dealer_code": "DLR-023",
+  "dealer_name_written": "Unnati Water Solutions",
+  "font": "",
+  "effects": {},
+  "lines": [
+    {
+      "sku": "CP-CAP-20",
+      "quantity": 40.0,
+      "unit": "piece",
+      "text": "Cpvc dhakan 3/4 inch  qty 40",
+      "item_text": "Cpvc dhakan 3/4 inch",
+      "qty_written": "qty 40"
+    },
+    {
+      "sku": "UP-FTA-32",
+      "quantity": 100.0,
+      "unit": "piece",
+      "text": "qty 100  32mm U.P.V.C F.T.A",
+      "item_text": "32mm U.P.V.C F.T.A",
+      "qty_written": "qty 100"
+    },
+    {
+      "sku": "TNK-3L-5000",
+      "quantity": 2.0,
+      "unit": "piece",
+      "text": "2 no  tank 5000ltr 3 lyr",
+      "item_text": "tank 5000ltr 3 lyr",
+      "qty_written": "2 no"
+    },
+    {
+      "sku": "UP-CAP-32",
+      "quantity": 30.0,
+      "unit": "piece",
+      "text": "1 1/4 uPVC dhakan - 30 nag",
+      "item_text": "1 1/4 uPVC dhakan",
+      "qty_written": "30 nag"
+    },
+    {
+      "sku": "UP-MTA-25",
+      "quantity": 75.0,
+      "unit": "piece",
+      "text": "1 inch uPVC male adaptor = 75 nag",
+      "item_text": "1 inch uPVC male adaptor",
+      "qty_written": "75 nag"
+    },
+    {
+      "sku": "CP-FTA-50",
+      "quantity": 25.0,
+      "unit": "piece",
+      "text": "2\" CPVC F.T.A  25 pc",
+      "item_text": "2\" CPVC F.T.A",
+      "qty_written": "25 pc"
+    }
+  ],
+  "struck_lines": [],
+  "notes": "Pre-filled from the 'what to write' script. Edit if what you wrote differs."
+}

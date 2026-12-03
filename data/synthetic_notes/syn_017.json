@@ -1,0 +1,204 @@
+{
+  "id": "syn_017",
+  "image": "syn_017.jpg",
+  "source": "synthetic",
+  "difficulty": "medium",
+  "dealer_code": "DLR-008",
+  "dealer_name_written": "Godavari Pipe House",
+  "font": "PatrickHand-Regular",
+  "effects": {
+    "tilt": 0.06,
+    "rotation_deg": -2.3,
+    "quarter_turns": 0,
+    "blur_sigma": 0.69,
+    "noise": 6,
+    "jpeg_quality": 80,
+    "shadow": 0.3
+  },
+  "lines": [
+    {
+      "sku": "UP-PRS-6K-160",
+      "quantity": 25.0,
+      "unit": "length",
+      "text": "1) agri pipe 160mm 6kgf : 25 nos",
+      "item_text": "agri pipe 160mm 6kgf",
+      "qty_written": "25 nos",
+      "polygon": [
+        [
+          217,
+          404
+        ],
+        [
+          627,
+          424
+        ],
+        [
+          631,
+          466
+        ],
+        [
+          220,
+          448
+        ]
+      ]
+    },
+    {
+      "sku": "UP-PIPE-SCH80-25",
+      "quantity": 10.0,
+      "unit": "length",
+      "text": "2) 1 upvc nali SCH 80 : 10 nos",
+      "item_text": "1 upvc nali SCH 80",
+      "qty_written": "10 nos",
+      "polygon": [
+        [
+          240,
+          452
+        ],
+        [
+          601,
+          467
+        ],
+        [
+          605,
+          516
+        ],
+        [
+          244,
+          502
+        ]
+      ]
+    },
+    {
+      "sku": "SC-CPVC-100",
+      "quantity": 24.0,
+      "unit": "piece",
+      "text": "3) CPVC solvent cement 100 ml  2 dz",
+      "item_text": "CPVC solvent cement 100 ml",
+      "qty_written": "2 dz",
+      "polygon": [
+        [
+          246,
+          499
+        ],
+        [
+          706,
+          517
+        ],
+        [
+          709,
+          554
+        ],
+        [
+          249,
+          539
+        ]
+      ]
+    },
+    {
+      "sku": "CP-BELB-25",
+      "quantity": 30.0,
+      "unit": "piece",
+      "text": "4) 1 C.P.V.C brass elbo  30 pc",
+      "item_text": "1 C.P.V.C brass elbo",
+      "qty_written": "30 pc",
+      "polygon": [
+        [
+          213,
+          546
+        ],
+        [
+          583,
+          558
+        ],
+        [
+          587,
+          600
+        ],
+        [
+          216,
+          589
+        ]
+      ]
+    },
+    {
+      "sku": "UP-MTA-20",
+      "quantity": 120.0,
+      "unit": "piece",
+      "text": "5) upvc MTA pona inch : 120 nag",
+      "item_text": "upvc MTA pona inch",
+      "qty_written": "120 nag",
+      "polygon": [
+        [
+          219,
+          593
+        ],
+        [
+          619,
+          604
+        ],
+        [
+          623,
+          651
+        ],
+        [
+          222,
+          642
+        ]
+      ]
+    },
+    {
+      "sku": "CP-RTEE-25X15",
+      "quantity": 50.0,
+      "unit": "piece",
+      "text": "6) CPVC ek inch X half inch red. tee  50 nag",
+      "item_text": "CPVC ek inch X half inch red. tee",
+      "qty_written": "50 nag",
+      "polygon": [
+        [
+          224,
+          641
+        ],
+        [
+          764,
+          653
+        ],
+        [
+          769,
+          701
+        ],
+        [
+          228,
+          692
+        ]
+      ]
+    },
+    {
+      "sku": "UP-TCON-25",
+      "quantity": 40.0,
+      "unit": "piece",
+      "text": "7) 1\" UPVC tanki connector  40 pc",
+      "item_text": "1\" UPVC tanki connector",
+      "qty_written": "40 pc",
+      "polygon": [
+        [
+          231,
+          690
+        ],
+        [
+          663,
+          697
+        ],
+        [
+          668,
+          742
+        ],
+        [
+          234,
+          737
+        ]
+      ]
+    }
+  ],
+  "struck_lines": [],
+  "notes": ""
+}

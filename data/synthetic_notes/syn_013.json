@@ -1,0 +1,226 @@
+{
+  "id": "syn_013",
+  "image": "syn_013.jpg",
+  "source": "synthetic",
+  "difficulty": "medium",
+  "dealer_code": "DLR-006",
+  "dealer_name_written": "Prakash Hardware & Pipes",
+  "font": "ArchitectsDaughter-Regular",
+  "effects": {
+    "tilt": 0.06,
+    "rotation_deg": 2.9,
+    "quarter_turns": 0,
+    "blur_sigma": 0.51,
+    "noise": 6,
+    "jpeg_quality": 75,
+    "shadow": 0.3
+  },
+  "lines": [
+    {
+      "sku": "UP-FTA-50",
+      "quantity": 24.0,
+      "unit": "piece",
+      "text": "- UPVC female adaptor 2\" : 24 pcs",
+      "item_text": "UPVC female adaptor 2\"",
+      "qty_written": "24 pcs",
+      "polygon": [
+        [
+          177,
+          394
+        ],
+        [
+          626,
+          401
+        ],
+        [
+          624,
+          452
+        ],
+        [
+          176,
+          443
+        ]
+      ]
+    },
+    {
+      "sku": "CP-PIPE-SDR135-20",
+      "quantity": 10.0,
+      "unit": "length",
+      "text": "- cpvc pipe 3/4 inch SDR-13.5 - 10 lengths",
+      "item_text": "cpvc pipe 3/4 inch SDR-13.5",
+      "qty_written": "10 lengths",
+      "polygon": [
+        [
+          176,
+          433
+        ],
+        [
+          698,
+          443
+        ],
+        [
+          695,
+          485
+        ],
+        [
+          175,
+          473
+        ]
+      ]
+    },
+    {
+      "sku": "CP-RTEE-32X25",
+      "quantity": 30.0,
+      "unit": "piece",
+      "text": "- 32mm by 25mm CPVC reducing tee = 30 nos",
+      "item_text": "32mm by 25mm CPVC reducing tee",
+      "qty_written": "30 nos",
+      "polygon": [
+        [
+          178,
+          510
+        ],
+        [
+          759,
+          526
+        ],
+        [
+          756,
+          571
+        ],
+        [
+          177,
+          552
+        ]
+      ]
+    },
+    {
+      "sku": "TNK-4L-3000",
+      "quantity": 10.0,
+      "unit": "piece",
+      "text": "- 3000 lit taaki 4-layer - qty 10",
+      "item_text": "3000 lit taaki 4-layer",
+      "qty_written": "qty 10",
+      "polygon": [
+        [
+          187,
+          548
+        ],
+        [
+          559,
+          561
+        ],
+        [
+          557,
+          606
+        ],
+        [
+          185,
+          592
+        ]
+      ]
+    },
+    {
+      "sku": "CP-BFTA-20",
+      "quantity": 30.0,
+      "unit": "piece",
+      "text": "- pona inch cpvc brass FTA -- qty 30",
+      "item_text": "pona inch cpvc brass FTA",
+      "qty_written": "qty 30",
+      "polygon": [
+        [
+          173,
+          586
+        ],
+        [
+          642,
+          603
+        ],
+        [
+          639,
+          652
+        ],
+        [
+          172,
+          632
+        ]
+      ]
+    },
+    {
+      "sku": "UP-FTA-15",
+      "quantity": 50.0,
+      "unit": "piece",
+      "text": "- 50 no  UPVC 1/2\" F.T.A",
+      "item_text": "UPVC 1/2\" F.T.A",
+      "qty_written": "50 no",
+      "polygon": [
+        [
+          172,
+          624
+        ],
+        [
+          480,
+          637
+        ],
+        [
+          478,
+          671
+        ],
+        [
+          171,
+          657
+        ]
+      ]
+    },
+    {
+      "sku": "CP-RED-32X25",
+      "quantity": 40.0,
+      "unit": "piece",
+      "text": "- 40 nos  CPVC REDUCER 1.25 INCH X 1 INCH",
+      "item_text": "CPVC REDUCER 1.25 INCH X 1 INCH",
+      "qty_written": "40 nos",
+      "polygon": [
+        [
+          205,
+          663
+        ],
+        [
+          754,
+          688
+        ],
+        [
+          751,
+          727
+        ],
+        [
+          204,
+          699
+        ]
+      ]
+    }
+  ],
+  "struck_lines": [
+    {
+      "text": "upvc jod 1.25 inch - 5 nos",
+      "polygon": [
+        [
+          204,
+          472
+        ],
+        [
+          522,
+          480
+        ],
+        [
+          520,
+          521
+        ],
+        [
+          203,
+          512
+        ]
+      ]
+    }
+  ],
+  "notes": ""
+}

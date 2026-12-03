@@ -36,9 +36,16 @@ npm-debug.log*
 backend/storage/
 outputs/
 data/raw/
-data/real_notes/*
-!data/real_notes/README.md
-!data/real_notes/labels_template.json
+# real handwritten photos stay on the owner's machine; their label JSON / scripts may be committed
+data/real_notes/**/*.jpg
+data/real_notes/**/*.jpeg
+data/real_notes/**/*.png
+data/real_notes/**/*.heic
+data/real_notes/**/*.HEIC
+data/real_notes/**/*.JPG
+
+# downloaded handwriting fonts (OFL; fetched by scripts/generate_notes.py, not redistributed here)
+scripts/.fonts_cache/
 
 # ---- Model weights / caches ----
 models/

@@ -1,0 +1,78 @@
+{
+  "id": "real_002",
+  "image": "real_002.jpg",
+  "source": "real",
+  "difficulty": "real",
+  "dealer_code": "DLR-034",
+  "dealer_name_written": "Anand Building Supplies",
+  "font": "",
+  "effects": {},
+  "lines": [
+    {
+      "sku": "UP-TEE-25",
+      "quantity": 15.0,
+      "unit": "piece",
+      "text": "1. 1 inch upvc T - 15 no",
+      "item_text": "1 inch upvc T",
+      "qty_written": "15 no"
+    },
+    {
+      "sku": "UP-ELB90-15",
+      "quantity": 50.0,
+      "unit": "piece",
+      "text": "2. uPVC elbow 90 1/2\" = 50 Nos.",
+      "item_text": "uPVC elbow 90 1/2\"",
+      "qty_written": "50 Nos."
+    },
+    {
+      "sku": "CP-FTA-15",
+      "quantity": 30.0,
+      "unit": "piece",
+      "text": "3. cpvc ½ FTA  30 nos",
+      "item_text": "cpvc ½ FTA",
+      "qty_written": "30 nos"
+    },
+    {
+      "sku": "CP-ELB45-50",
+      "quantity": 30.0,
+      "unit": "piece",
+      "text": "4. CPVC 45 ELBO 50MM - 30 nos",
+      "item_text": "CPVC 45 ELBO 50MM",
+      "qty_written": "30 nos"
+    },
+    {
+      "sku": "UP-TCON-40",
+      "quantity": 150.0,
+      "unit": "piece",
+      "text": "5. qty 150  pvc tanki connector 1 1/2",
+      "item_text": "pvc tanki connector 1 1/2",
+      "qty_written": "qty 150"
+    },
+    {
+      "sku": "UP-TCON-15",
+      "quantity": 5.0,
+      "unit": "piece",
+      "text": "6. upvc tank connector 1/2\" -- qty 5",
+      "item_text": "upvc tank connector 1/2\"",
+      "qty_written": "qty 5"
+    },
+    {
+      "sku": "CP-RED-40X32",
+      "quantity": 60.0,
+      "unit": "piece",
+      "text": "7. CPVC 1-1/2\" X 1-1/4\" reducing socket : 60 no",
+      "item_text": "CPVC 1-1/2\" X 1-1/4\" reducing socket",
+      "qty_written": "60 no"
+    },
+    {
+      "sku": "CP-MTA-32",
+      "quantity": 20.0,
+      "unit": "piece",
+      "text": "8. 32mm C.P.V.C MTA  20 nag",
+      "item_text": "32mm C.P.V.C MTA",
+      "qty_written": "20 nag"
+    }
+  ],
+  "struck_lines": [],
+  "notes": "Pre-filled from the 'what to write' script. Edit if what you wrote differs."
+}

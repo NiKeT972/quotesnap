@@ -1,0 +1,152 @@
+{
+  "id": "syn_006",
+  "image": "syn_006.jpg",
+  "source": "synthetic",
+  "difficulty": "easy",
+  "dealer_code": "DLR-041",
+  "dealer_name_written": "Sangam Mart",
+  "font": "ArchitectsDaughter-Regular",
+  "effects": {
+    "tilt": 0.03,
+    "rotation_deg": -2.4,
+    "quarter_turns": 0,
+    "blur_sigma": 0.3,
+    "noise": 3,
+    "jpeg_quality": 86,
+    "shadow": 0.15
+  },
+  "lines": [
+    {
+      "sku": "CP-PIPE-SDR11-32",
+      "quantity": 20.0,
+      "unit": "length",
+      "text": "- 1 1/4 CPVC pipes sdr-11  20 pipes",
+      "item_text": "1 1/4 CPVC pipes sdr-11",
+      "qty_written": "20 pipes",
+      "polygon": [
+        [
+          222,
+          420
+        ],
+        [
+          611,
+          381
+        ],
+        [
+          612,
+          419
+        ],
+        [
+          223,
+          457
+        ]
+      ]
+    },
+    {
+      "sku": "UP-RED-25X15",
+      "quantity": 100.0,
+      "unit": "piece",
+      "text": "- UPVC reducer socket 1\" x 1/2\" = 100 pc",
+      "item_text": "UPVC reducer socket 1\" x 1/2\"",
+      "qty_written": "100 pc",
+      "polygon": [
+        [
+          227,
+          456
+        ],
+        [
+          701,
+          409
+        ],
+        [
+          702,
+          448
+        ],
+        [
+          228,
+          493
+        ]
+      ]
+    },
+    {
+      "sku": "UP-CPL-25",
+      "quantity": 15.0,
+      "unit": "piece",
+      "text": "- 1\" pvc jod -- qty 15",
+      "item_text": "1\" pvc jod",
+      "qty_written": "qty 15",
+      "polygon": [
+        [
+          247,
+          490
+        ],
+        [
+          477,
+          468
+        ],
+        [
+          477,
+          506
+        ],
+        [
+          247,
+          527
+        ]
+      ]
+    },
+    {
+      "sku": "CP-UNI-32",
+      "quantity": 24.0,
+      "unit": "piece",
+      "text": "- CPVC union joint 1 1/4 - qty 24",
+      "item_text": "CPVC union joint 1 1/4",
+      "qty_written": "qty 24",
+      "polygon": [
+        [
+          215,
+          529
+        ],
+        [
+          575,
+          495
+        ],
+        [
+          576,
+          533
+        ],
+        [
+          216,
+          565
+        ]
+      ]
+    },
+    {
+      "sku": "CP-ELB90-25",
+      "quantity": 30.0,
+      "unit": "piece",
+      "text": "- Cpvc elbow 90 1\"  30 pc",
+      "item_text": "Cpvc elbow 90 1\"",
+      "qty_written": "30 pc",
+      "polygon": [
+        [
+          221,
+          564
+        ],
+        [
+          526,
+          537
+        ],
+        [
+          527,
+          574
+        ],
+        [
+          221,
+          600
+        ]
+      ]
+    }
+  ],
+  "struck_lines": [],
+  "notes": ""
+}

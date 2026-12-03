@@ -1,0 +1,66 @@
+{
+  "id": "real_011",
+  "image": "real_011.jpg",
+  "source": "real",
+  "difficulty": "real",
+  "dealer_code": "DLR-002",
+  "dealer_name_written": "Deccan Plumbing Mart",
+  "font": "",
+  "effects": {},
+  "lines": [
+    {
+      "sku": "CP-PIPE-SDR135-20",
+      "quantity": 5.0,
+      "unit": "length",
+      "text": "1. Pona inch cpvc nali SDR 13.5 - 5 pipes",
+      "item_text": "Pona inch cpvc nali SDR 13.5",
+      "qty_written": "5 pipes"
+    },
+    {
+      "sku": "UP-BV-20",
+      "quantity": 6.0,
+      "unit": "piece",
+      "text": "2. ¾ upvc ball valve - 6 pc",
+      "item_text": "¾ upvc ball valve",
+      "qty_written": "6 pc"
+    },
+    {
+      "sku": "UP-CAP-20",
+      "quantity": 12.0,
+      "unit": "piece",
+      "text": "3. qty 12  pvc cap pona inch",
+      "item_text": "pvc cap pona inch",
+      "qty_written": "qty 12"
+    },
+    {
+      "sku": "CP-FTA-20",
+      "quantity": 40.0,
+      "unit": "piece",
+      "text": "4. CPVC 3/4 inch F.T.A -- 40 nos",
+      "item_text": "CPVC 3/4 inch F.T.A",
+      "qty_written": "40 nos"
+    },
+    {
+      "sku": "CP-TEE-25",
+      "quantity": 20.0,
+      "unit": "piece",
+      "text": "5. C.P.V.C tee 1 inch - qty 20",
+      "item_text": "C.P.V.C tee 1 inch",
+      "qty_written": "qty 20"
+    },
+    {
+      "sku": "CP-RED-25X20",
+      "quantity": 60.0,
+      "unit": "piece",
+      "text": "6. 1 by 3/4 cpvc reducing socket : 60 nos",
+      "item_text": "1 by 3/4 cpvc reducing socket",
+      "qty_written": "60 nos"
+    }
+  ],
+  "struck_lines": [
+    {
+      "text": "Upvc 45° bend 40mm - 50 Nos."
+    }
+  ],
+  "notes": "Pre-filled from the 'what to write' script. Edit if what you wrote differs."
+}

@@ -1,0 +1,200 @@
+{
+  "id": "syn_009",
+  "image": "syn_009.jpg",
+  "source": "synthetic",
+  "difficulty": "medium",
+  "dealer_code": "DLR-028",
+  "dealer_name_written": "Prakash Agro Pipes",
+  "font": "Kalam-Regular",
+  "effects": {
+    "tilt": 0.06,
+    "rotation_deg": 0.5,
+    "quarter_turns": 0,
+    "blur_sigma": 0.62,
+    "noise": 6,
+    "jpeg_quality": 75,
+    "shadow": 0.3
+  },
+  "lines": [
+    {
+      "sku": "UP-PRS-6K-110",
+      "quantity": 2.0,
+      "unit": "length",
+      "text": "(1) 110 pipe 6 kg/cm2 = 2 lengths",
+      "item_text": "110 pipe 6 kg/cm2",
+      "qty_written": "2 lengths",
+      "polygon": [
+        [
+          198,
+          394
+        ],
+        [
+          656,
+          424
+        ],
+        [
+          655,
+          473
+        ],
+        [
+          198,
+          441
+        ]
+      ]
+    },
+    {
+      "sku": "CP-CAP-32",
+      "quantity": 12.0,
+      "unit": "piece",
+      "text": "(2) qty 12  SAVA INCH C.P.V.C CAP",
+      "item_text": "SAVA INCH C.P.V.C CAP",
+      "qty_written": "qty 12",
+      "polygon": [
+        [
+          193,
+          440
+        ],
+        [
+          683,
+          475
+        ],
+        [
+          683,
+          526
+        ],
+        [
+          193,
+          489
+        ]
+      ]
+    },
+    {
+      "sku": "UP-CPL-15",
+      "quantity": 30.0,
+      "unit": "piece",
+      "text": "(3) upvc 1/2 socket - 30 nag",
+      "item_text": "upvc 1/2 socket",
+      "qty_written": "30 nag",
+      "polygon": [
+        [
+          219,
+          489
+        ],
+        [
+          624,
+          519
+        ],
+        [
+          624,
+          566
+        ],
+        [
+          219,
+          534
+        ]
+      ]
+    },
+    {
+      "sku": "CP-PIPE-SDR11-40",
+      "quantity": 2.0,
+      "unit": "length",
+      "text": "(4) Cpvc 1-1/2\" sdr 11 pipe -- 6 m",
+      "item_text": "Cpvc 1-1/2\" sdr 11 pipe",
+      "qty_written": "6 m",
+      "polygon": [
+        [
+          198,
+          533
+        ],
+        [
+          666,
+          570
+        ],
+        [
+          666,
+          625
+        ],
+        [
+          198,
+          586
+        ]
+      ]
+    },
+    {
+      "sku": "UP-PIPE-SCH40-40",
+      "quantity": 25.0,
+      "unit": "length",
+      "text": "(5) pvc ppies dedh inch SCH40 - 5 bndl",
+      "item_text": "pvc ppies dedh inch SCH40",
+      "qty_written": "5 bndl",
+      "polygon": [
+        [
+          195,
+          626
+        ],
+        [
+          739,
+          673
+        ],
+        [
+          739,
+          728
+        ],
+        [
+          195,
+          678
+        ]
+      ]
+    },
+    {
+      "sku": "CP-ELB45-20",
+      "quantity": 120.0,
+      "unit": "piece",
+      "text": "(6) C.P.V.C 45 elbo 3/4 -- 120 pc",
+      "item_text": "C.P.V.C 45 elbo 3/4",
+      "qty_written": "120 pc",
+      "polygon": [
+        [
+          200,
+          672
+        ],
+        [
+          649,
+          714
+        ],
+        [
+          648,
+          766
+        ],
+        [
+          200,
+          723
+        ]
+      ]
+    }
+  ],
+  "struck_lines": [
+    {
+      "text": "C.P.V.C M.T.A PONA INCH - 2 DOZ",
+      "polygon": [
+        [
+          225,
+          582
+        ],
+        [
+          725,
+          624
+        ],
+        [
+          725,
+          661
+        ],
+        [
+          225,
+          618
+        ]
+      ]
+    }
+  ],
+  "notes": ""
+}

@@ -1,0 +1,26 @@
+# =============================================================================
+# How quantities written on order notes convert to a product's own unit (piece / length).
+# Shared by the synthetic-note generator (scripts/generate_notes.py) and the matcher (phase 4),
+# so ground truth and the app always agree.
+# =============================================================================
+
+# Spelling variants seen on notes -> canonical unit word
+unit_words:
+  piece: [pcs, pc, pieces, piece, nos, "nos.", "no", "no.", nag, qty]  # quote "no": YAML reads a bare no as false
+  dozen: [dozen, dz, doz, darjan]
+  bundle: [bundle, bundles, bndl, bdl, gaddi]
+  length: [len, lengths, length, pipes, pipe, lth]
+  metre: [mtr, mtrs, m, meter, metre, meters, metres]
+
+dozen_size: 12
+
+# Pipes per bundle for CPVC / uPVC plumbing pipes, by nominal size in mm (first matching row wins).
+# Bundles are not used for SWR or pressure pipes.
+bundle_lengths:
+  - max_size_mm: 25
+    lengths: 10
+  - max_size_mm: 50
+    lengths: 5
+
+# Metres -> lengths: divide by the product's length_m (e.g. 30 mtr of a 3 m pipe = 10 lengths).
+# A metre quantity that is not a whole number of lengths is rounded UP and flagged for review.

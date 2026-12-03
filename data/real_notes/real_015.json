@@ -1,0 +1,74 @@
+{
+  "id": "real_015",
+  "image": "real_015.jpg",
+  "source": "real",
+  "difficulty": "real",
+  "dealer_code": "DLR-048",
+  "dealer_name_written": "Pragati Building Supplies",
+  "font": "",
+  "effects": {},
+  "lines": [
+    {
+      "sku": "CP-ELB45-50",
+      "quantity": 200.0,
+      "unit": "piece",
+      "text": "1) C.P.V.C 50mm elbow 45 - 200 nag",
+      "item_text": "C.P.V.C 50mm elbow 45",
+      "qty_written": "200 nag"
+    },
+    {
+      "sku": "UP-TCON-50",
+      "quantity": 15.0,
+      "unit": "piece",
+      "text": "2) uPVC 2 tank connector = 15 nos",
+      "item_text": "uPVC 2 tank connector",
+      "qty_written": "15 nos"
+    },
+    {
+      "sku": "CP-PIPE-SDR135-20",
+      "quantity": 3.0,
+      "unit": "length",
+      "text": "3) cpvc ¾ sdr13.5 pipe - 9 mtr",
+      "item_text": "cpvc ¾ sdr13.5 pipe",
+      "qty_written": "9 mtr"
+    },
+    {
+      "sku": "UP-CPL-32",
+      "quantity": 36.0,
+      "unit": "piece",
+      "text": "4) 1.25 inch U.P.V.C jod - 3 doz",
+      "item_text": "1.25 inch U.P.V.C jod",
+      "qty_written": "3 doz"
+    },
+    {
+      "sku": "UP-TCON-25",
+      "quantity": 20.0,
+      "unit": "piece",
+      "text": "5) UPVC TANKI CONNECTOR 1 -- 20 no",
+      "item_text": "UPVC TANKI CONNECTOR 1",
+      "qty_written": "20 no"
+    },
+    {
+      "sku": "SC-UPVC-250",
+      "quantity": 12.0,
+      "unit": "piece",
+      "text": "6) U.P.V.C solvent 250ml - 12 Nos.",
+      "item_text": "U.P.V.C solvent 250ml",
+      "qty_written": "12 Nos."
+    },
+    {
+      "sku": "UP-RED-40X32",
+      "quantity": 15.0,
+      "unit": "piece",
+      "text": "7) U.P.V.C dedh inchxsva inch reducing socket - 15 no",
+      "item_text": "U.P.V.C dedh inchxsva inch reducing socket",
+      "qty_written": "15 no"
+    }
+  ],
+  "struck_lines": [
+    {
+      "text": "3/4\" X 1/2\" cpvc reducer socket - 20 no"
+    }
+  ],
+  "notes": "Pre-filled from the 'what to write' script. Edit if what you wrote differs."
+}

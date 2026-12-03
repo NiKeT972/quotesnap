@@ -1,0 +1,178 @@
+{
+  "id": "syn_011",
+  "image": "syn_011.jpg",
+  "source": "synthetic",
+  "difficulty": "medium",
+  "dealer_code": "DLR-039",
+  "dealer_name_written": "Godavari Water Solutions",
+  "font": "IndieFlower-Regular",
+  "effects": {
+    "tilt": 0.06,
+    "rotation_deg": 2.9,
+    "quarter_turns": 0,
+    "blur_sigma": 0.54,
+    "noise": 6,
+    "jpeg_quality": 71,
+    "shadow": 0.3
+  },
+  "lines": [
+    {
+      "sku": "UP-ELB90-15",
+      "quantity": 120.0,
+      "unit": "piece",
+      "text": "(1) uPVC elbow 90 15mm - 120 nos",
+      "item_text": "uPVC elbow 90 15mm",
+      "qty_written": "120 nos",
+      "polygon": [
+        [
+          229,
+          389
+        ],
+        [
+          750,
+          435
+        ],
+        [
+          745,
+          481
+        ],
+        [
+          224,
+          438
+        ]
+      ]
+    },
+    {
+      "sku": "SWR-CLIP-75",
+      "quantity": 100.0,
+      "unit": "piece",
+      "text": "(2) swr 75 clip  100 no",
+      "item_text": "swr 75 clip",
+      "qty_written": "100 no",
+      "polygon": [
+        [
+          232,
+          437
+        ],
+        [
+          576,
+          466
+        ],
+        [
+          571,
+          514
+        ],
+        [
+          228,
+          486
+        ]
+      ]
+    },
+    {
+      "sku": "TNK-3L-2000",
+      "quantity": 4.0,
+      "unit": "piece",
+      "text": "(3) tank 2000litre 3 lyr : 4 Nos.",
+      "item_text": "tank 2000litre 3 lyr",
+      "qty_written": "4 Nos.",
+      "polygon": [
+        [
+          219,
+          475
+        ],
+        [
+          673,
+          512
+        ],
+        [
+          667,
+          570
+        ],
+        [
+          213,
+          535
+        ]
+      ]
+    },
+    {
+      "sku": "CP-BFTA-15",
+      "quantity": 120.0,
+      "unit": "piece",
+      "text": "(4) Cpvc 1/2\" brass FTA -- 120 nos",
+      "item_text": "Cpvc 1/2\" brass FTA",
+      "qty_written": "120 nos",
+      "polygon": [
+        [
+          250,
+          522
+        ],
+        [
+          777,
+          563
+        ],
+        [
+          771,
+          625
+        ],
+        [
+          244,
+          585
+        ]
+      ]
+    },
+    {
+      "sku": "UP-CAP-32",
+      "quantity": 50.0,
+      "unit": "piece",
+      "text": "(5) PVC SAVA INCH DHAKAN - qty 50",
+      "item_text": "PVC SAVA INCH DHAKAN",
+      "qty_written": "qty 50",
+      "polygon": [
+        [
+          214,
+          564
+        ],
+        [
+          796,
+          608
+        ],
+        [
+          790,
+          672
+        ],
+        [
+          207,
+          630
+        ]
+      ]
+    },
+    {
+      "sku": "UP-PRS-4K-63",
+      "quantity": 15.0,
+      "unit": "length",
+      "text": "(6) agri 63mm pipe 4 kg = 15 Nos.",
+      "item_text": "agri 63mm pipe 4 kg",
+      "qty_written": "15 Nos.",
+      "polygon": [
+        [
+          237,
+          617
+        ],
+        [
+          749,
+          654
+        ],
+        [
+          743,
+          713
+        ],
+        [
+          231,
+          678
+        ]
+      ]
+    }
+  ],
+  "struck_lines": [],
+  "notes": ""
+}

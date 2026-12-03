@@ -1,0 +1,230 @@
+{
+  "id": "syn_012",
+  "image": "syn_012.jpg",
+  "source": "synthetic",
+  "difficulty": "medium",
+  "dealer_code": "DLR-028",
+  "dealer_name_written": "Prakash Agro Pipes",
+  "font": "ShadowsIntoLight",
+  "effects": {
+    "tilt": 0.06,
+    "rotation_deg": -1.9,
+    "quarter_turns": 0,
+    "blur_sigma": 0.68,
+    "noise": 6,
+    "jpeg_quality": 77,
+    "shadow": 0.3
+  },
+  "lines": [
+    {
+      "sku": "SC-SWR-500",
+      "quantity": 12.0,
+      "unit": "piece",
+      "text": "1 dozen  SWR SOLVENT 500 ML",
+      "item_text": "SWR SOLVENT 500 ML",
+      "qty_written": "1 dozen",
+      "polygon": [
+        [
+          265,
+          508
+        ],
+        [
+          735,
+          453
+        ],
+        [
+          734,
+          499
+        ],
+        [
+          264,
+          555
+        ]
+      ]
+    },
+    {
+      "sku": "UP-PRS-6K-63",
+      "quantity": 20.0,
+      "unit": "length",
+      "text": "pipe 63mm 6 kg/cm2 - 20 pipes",
+      "item_text": "pipe 63mm 6 kg/cm2",
+      "qty_written": "20 pipes",
+      "polygon": [
+        [
+          251,
+          562
+        ],
+        [
+          710,
+          508
+        ],
+        [
+          709,
+          566
+        ],
+        [
+          250,
+          621
+        ]
+      ]
+    },
+    {
+      "sku": "UP-TEE-40",
+      "quantity": 75.0,
+      "unit": "piece",
+      "text": "1.5 inch pvc tee joint - 75 nos",
+      "item_text": "1.5 inch pvc tee joint",
+      "qty_written": "75 nos",
+      "polygon": [
+        [
+          247,
+          615
+        ],
+        [
+          678,
+          563
+        ],
+        [
+          677,
+          616
+        ],
+        [
+          245,
+          668
+        ]
+      ]
+    },
+    {
+      "sku": "UP-TCON-20",
+      "quantity": 40.0,
+      "unit": "piece",
+      "text": "upvc 3/4 tanki connector - 40 nag",
+      "item_text": "upvc 3/4 tanki connector",
+      "qty_written": "40 nag",
+      "polygon": [
+        [
+          235,
+          669
+        ],
+        [
+          719,
+          611
+        ],
+        [
+          717,
+          671
+        ],
+        [
+          234,
+          731
+        ]
+      ]
+    },
+    {
+      "sku": "UP-ELB90-25",
+      "quantity": 40.0,
+      "unit": "piece",
+      "text": "1 inch U.P.V.C elbo  qty 40",
+      "item_text": "1 inch U.P.V.C elbo",
+      "qty_written": "qty 40",
+      "polygon": [
+        [
+          237,
+          722
+        ],
+        [
+          610,
+          676
+        ],
+        [
+          609,
+          730
+        ],
+        [
+          235,
+          777
+        ]
+      ]
+    },
+    {
+      "sku": "CP-RTEE-32X25",
+      "quantity": 36.0,
+      "unit": "piece",
+      "text": "cpvc reducer tee 1 1/4 X 1 - 36 Nos.",
+      "item_text": "cpvc reducer tee 1 1/4 X 1",
+      "qty_written": "36 Nos.",
+      "polygon": [
+        [
+          235,
+          775
+        ],
+        [
+          738,
+          712
+        ],
+        [
+          737,
+          769
+        ],
+        [
+          233,
+          832
+        ]
+      ]
+    },
+    {
+      "sku": "CP-ELB45-32",
+      "quantity": 75.0,
+      "unit": "piece",
+      "text": "1 1/4 CPVC 45 elbo - 75 nag",
+      "item_text": "1 1/4 CPVC 45 elbo",
+      "qty_written": "75 nag",
+      "polygon": [
+        [
+          259,
+          824
+        ],
+        [
+          672,
+          773
+        ],
+        [
+          671,
+          825
+        ],
+        [
+          258,
+          877
+        ]
+      ]
+    },
+    {
+      "sku": "UP-PIPE-SCH80-32",
+      "quantity": 3.0,
+      "unit": "length",
+      "text": "UPVC pipes 1.25 inch sch-80 - 18 mtrs",
+      "item_text": "UPVC pipes 1.25 inch sch-80",
+      "qty_written": "18 mtrs",
+      "polygon": [
+        [
+          259,
+          877
+        ],
+        [
+          787,
+          810
+        ],
+        [
+          786,
+          867
+        ],
+        [
+          258,
+          934
+        ]
+      ]
+    }
+  ],
+  "struck_lines": [],
+  "notes": ""
+}

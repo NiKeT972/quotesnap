@@ -1,0 +1,178 @@
+{
+  "id": "syn_007",
+  "image": "syn_007.jpg",
+  "source": "synthetic",
+  "difficulty": "easy",
+  "dealer_code": "DLR-005",
+  "dealer_name_written": "Sahyadri Agencies",
+  "font": "NanumPenScript-Regular",
+  "effects": {
+    "tilt": 0.03,
+    "rotation_deg": -2.8,
+    "quarter_turns": 0,
+    "blur_sigma": 0.42,
+    "noise": 3,
+    "jpeg_quality": 89,
+    "shadow": 0.15
+  },
+  "lines": [
+    {
+      "sku": "CP-CAP-15",
+      "quantity": 24.0,
+      "unit": "piece",
+      "text": "(1) Cpvc end cap 1/2\"  24 nag",
+      "item_text": "Cpvc end cap 1/2\"",
+      "qty_written": "24 nag",
+      "polygon": [
+        [
+          198,
+          395
+        ],
+        [
+          600,
+          390
+        ],
+        [
+          602,
+          440
+        ],
+        [
+          201,
+          446
+        ]
+      ]
+    },
+    {
+      "sku": "UP-BV-32",
+      "quantity": 24.0,
+      "unit": "piece",
+      "text": "(2) 1.25 inch upvc ball valve  2 dozen",
+      "item_text": "1.25 inch upvc ball valve",
+      "qty_written": "2 dozen",
+      "polygon": [
+        [
+          241,
+          446
+        ],
+        [
+          764,
+          439
+        ],
+        [
+          766,
+          481
+        ],
+        [
+          243,
+          490
+        ]
+      ]
+    },
+    {
+      "sku": "UP-ELB90-15",
+      "quantity": 50.0,
+      "unit": "piece",
+      "text": "(3) 1/2\" pvc elbow 90 = 50 pcs",
+      "item_text": "1/2\" pvc elbow 90",
+      "qty_written": "50 pcs",
+      "polygon": [
+        [
+          205,
+          491
+        ],
+        [
+          623,
+          484
+        ],
+        [
+          625,
+          531
+        ],
+        [
+          207,
+          539
+        ]
+      ]
+    },
+    {
+      "sku": "UP-UNI-20",
+      "quantity": 25.0,
+      "unit": "piece",
+      "text": "(4) 25 pc  3/4\" upvc union",
+      "item_text": "3/4\" upvc union",
+      "qty_written": "25 pc",
+      "polygon": [
+        [
+          217,
+          538
+        ],
+        [
+          598,
+          531
+        ],
+        [
+          600,
+          577
+        ],
+        [
+          219,
+          585
+        ]
+      ]
+    },
+    {
+      "sku": "UP-CAP-20",
+      "quantity": 12.0,
+      "unit": "piece",
+      "text": "(5) uPVC end cap 3/4 inch -- qty 12",
+      "item_text": "uPVC end cap 3/4 inch",
+      "qty_written": "qty 12",
+      "polygon": [
+        [
+          217,
+          584
+        ],
+        [
+          714,
+          574
+        ],
+        [
+          716,
+          622
+        ],
+        [
+          220,
+          632
+        ]
+      ]
+    },
+    {
+      "sku": "CP-TEE-50",
+      "quantity": 25.0,
+      "unit": "piece",
+      "text": "(6) C.P.V.C 2\" tee - 25 Nos.",
+      "item_text": "C.P.V.C 2\" tee",
+      "qty_written": "25 Nos.",
+      "polygon": [
+        [
+          250,
+          634
+        ],
+        [
+          620,
+          626
+        ],
+        [
+          622,
+          669
+        ],
+        [
+          252,
+          677
+        ]
+      ]
+    }
+  ],
+  "struck_lines": [],
+  "notes": ""
+}

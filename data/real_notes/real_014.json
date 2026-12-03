@@ -1,0 +1,70 @@
+{
+  "id": "real_014",
+  "image": "real_014.jpg",
+  "source": "real",
+  "difficulty": "real",
+  "dealer_code": "DLR-030",
+  "dealer_name_written": "Indrayani Agencies",
+  "font": "",
+  "effects": {},
+  "lines": [
+    {
+      "sku": "CP-RTEE-40X32",
+      "quantity": 100.0,
+      "unit": "piece",
+      "text": "cpvc reducing tee 1.5 inch X 1.25 inch - 100 no",
+      "item_text": "cpvc reducing tee 1.5 inch X 1.25 inch",
+      "qty_written": "100 no"
+    },
+    {
+      "sku": "UP-CAP-15",
+      "quantity": 20.0,
+      "unit": "piece",
+      "text": "1/2 upvc cap - 20 pcs",
+      "item_text": "1/2 upvc cap",
+      "qty_written": "20 pcs"
+    },
+    {
+      "sku": "SC-UPVC-1000",
+      "quantity": 12.0,
+      "unit": "piece",
+      "text": "uPVC solution 1 ltr - 12 pcs",
+      "item_text": "uPVC solution 1 ltr",
+      "qty_written": "12 pcs"
+    },
+    {
+      "sku": "CP-BFTA-20",
+      "quantity": 30.0,
+      "unit": "piece",
+      "text": "3/4 inch CPVC brass female adaptor - 30 pc",
+      "item_text": "3/4 inch CPVC brass female adaptor",
+      "qty_written": "30 pc"
+    },
+    {
+      "sku": "CP-RED-20X15",
+      "quantity": 60.0,
+      "unit": "piece",
+      "text": "C.P.V.C 3/4 inchx1/2 inch reducer = 5 dozen",
+      "item_text": "C.P.V.C 3/4 inchx1/2 inch reducer",
+      "qty_written": "5 dozen"
+    },
+    {
+      "sku": "UP-PIPE-SCH80-50",
+      "quantity": 2.0,
+      "unit": "length",
+      "text": "2\" upvc pipe SCH 80 - 12 meter",
+      "item_text": "2\" upvc pipe SCH 80",
+      "qty_written": "12 meter"
+    },
+    {
+      "sku": "UP-FTA-25",
+      "quantity": 50.0,
+      "unit": "piece",
+      "text": "1 U.P.V.C FTA - 50 nos",
+      "item_text": "1 U.P.V.C FTA",
+      "qty_written": "50 nos"
+    }
+  ],
+  "struck_lines": [],
+  "notes": "Pre-filled from the 'what to write' script. Edit if what you wrote differs."
+}

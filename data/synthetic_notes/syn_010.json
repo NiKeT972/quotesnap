@@ -1,0 +1,256 @@
+{
+  "id": "syn_010",
+  "image": "syn_010.jpg",
+  "source": "synthetic",
+  "difficulty": "medium",
+  "dealer_code": "DLR-037",
+  "dealer_name_written": "Nirmal Supplies",
+  "font": "PatrickHand-Regular",
+  "effects": {
+    "tilt": 0.06,
+    "rotation_deg": 1.4,
+    "quarter_turns": 0,
+    "blur_sigma": 0.88,
+    "noise": 6,
+    "jpeg_quality": 85,
+    "shadow": 0.3
+  },
+  "lines": [
+    {
+      "sku": "UP-PRS-10K-140",
+      "quantity": 6.0,
+      "unit": "length",
+      "text": "pvc pipe 140 mm 10 kg - 6 lengths",
+      "item_text": "pvc pipe 140 mm 10 kg",
+      "qty_written": "6 lengths",
+      "polygon": [
+        [
+          221,
+          352
+        ],
+        [
+          614,
+          330
+        ],
+        [
+          614,
+          372
+        ],
+        [
+          221,
+          394
+        ]
+      ]
+    },
+    {
+      "sku": "UP-TEE-25",
+      "quantity": 24.0,
+      "unit": "piece",
+      "text": "uPVC 1 inch T - 2 doz",
+      "item_text": "uPVC 1 inch T",
+      "qty_written": "2 doz",
+      "polygon": [
+        [
+          195,
+          400
+        ],
+        [
+          451,
+          385
+        ],
+        [
+          451,
+          420
+        ],
+        [
+          195,
+          435
+        ]
+      ]
+    },
+    {
+      "sku": "UP-RED-32X25",
+      "quantity": 100.0,
+      "unit": "piece",
+      "text": "qty 100  U.P.V.C 32mmx25mm reducing socket",
+      "item_text": "U.P.V.C 32mmx25mm reducing socket",
+      "qty_written": "qty 100",
+      "polygon": [
+        [
+          199,
+          432
+        ],
+        [
+          739,
+          401
+        ],
+        [
+          739,
+          449
+        ],
+        [
+          199,
+          480
+        ]
+      ]
+    },
+    {
+      "sku": "UP-PRS-10K-160",
+      "quantity": 3.0,
+      "unit": "length",
+      "text": "160mm pipe 10kgf -- 3 pipes",
+      "item_text": "160mm pipe 10kgf",
+      "qty_written": "3 pipes",
+      "polygon": [
+        [
+          210,
+          477
+        ],
+        [
+          541,
+          458
+        ],
+        [
+          541,
+          501
+        ],
+        [
+          209,
+          520
+        ]
+      ]
+    },
+    {
+      "sku": "CP-BFTA-20",
+      "quantity": 200.0,
+      "unit": "piece",
+      "text": "CPVC ¾ BRASS FTA : 200 Nos.",
+      "item_text": "CPVC ¾ BRASS FTA",
+      "qty_written": "200 Nos.",
+      "polygon": [
+        [
+          207,
+          525
+        ],
+        [
+          556,
+          505
+        ],
+        [
+          556,
+          540
+        ],
+        [
+          207,
+          560
+        ]
+      ]
+    },
+    {
+      "sku": "CP-CAP-40",
+      "quantity": 10.0,
+      "unit": "piece",
+      "text": "40mm cpvc end cap = 10 nos",
+      "item_text": "40mm cpvc end cap",
+      "qty_written": "10 nos",
+      "polygon": [
+        [
+          225,
+          560
+        ],
+        [
+          551,
+          542
+        ],
+        [
+          551,
+          585
+        ],
+        [
+          224,
+          604
+        ]
+      ]
+    },
+    {
+      "sku": "UP-ELB90-20",
+      "quantity": 200.0,
+      "unit": "piece",
+      "text": "pona inch U.P.V.C elbow -- 200 pcs",
+      "item_text": "pona inch U.P.V.C elbow",
+      "qty_written": "200 pcs",
+      "polygon": [
+        [
+          205,
+          604
+        ],
+        [
+          610,
+          580
+        ],
+        [
+          610,
+          623
+        ],
+        [
+          205,
+          647
+        ]
+      ]
+    },
+    {
+      "sku": "UP-PIPE-SCH40-40",
+      "quantity": 12.0,
+      "unit": "length",
+      "text": "1½ upvc pipes sch-40 - 72 mtr",
+      "item_text": "1½ upvc pipes sch-40",
+      "qty_written": "72 mtr",
+      "polygon": [
+        [
+          200,
+          646
+        ],
+        [
+          557,
+          625
+        ],
+        [
+          557,
+          668
+        ],
+        [
+          200,
+          689
+        ]
+      ]
+    },
+    {
+      "sku": "UP-UNI-40",
+      "quantity": 30.0,
+      "unit": "piece",
+      "text": "upvc 1-1/2\" union joint = 30 Nos.",
+      "item_text": "upvc 1-1/2\" union joint",
+      "qty_written": "30 Nos.",
+      "polygon": [
+        [
+          198,
+          684
+        ],
+        [
+          577,
+          662
+        ],
+        [
+          577,
+          711
+        ],
+        [
+          198,
+          733
+        ]
+      ]
+    }
+  ],
+  "struck_lines": [],
+  "notes": ""
+}

@@ -1,0 +1,78 @@
+{
+  "id": "real_008",
+  "image": "real_008.jpg",
+  "source": "real",
+  "difficulty": "real",
+  "dealer_code": "DLR-009",
+  "dealer_name_written": "Prakash Sanitary Stores",
+  "font": "",
+  "effects": {},
+  "lines": [
+    {
+      "sku": "CP-FTA-20",
+      "quantity": 12.0,
+      "unit": "piece",
+      "text": "1. 3/4\" CPVC F.T.A = 12 pc",
+      "item_text": "3/4\" CPVC F.T.A",
+      "qty_written": "12 pc"
+    },
+    {
+      "sku": "UP-TCON-32",
+      "quantity": 200.0,
+      "unit": "piece",
+      "text": "2. UPVC taanki connector 1-1/4\" -- 200 nos",
+      "item_text": "UPVC taanki connector 1-1/4\"",
+      "qty_written": "200 nos"
+    },
+    {
+      "sku": "TNK-LOFT-200",
+      "quantity": 10.0,
+      "unit": "piece",
+      "text": "3. loft tank 200 L : 10 nos",
+      "item_text": "loft tank 200 L",
+      "qty_written": "10 nos"
+    },
+    {
+      "sku": "CP-BELB-25",
+      "quantity": 30.0,
+      "unit": "piece",
+      "text": "4. 1 inch C.P.V.C brass elbo -- 30 no",
+      "item_text": "1 inch C.P.V.C brass elbo",
+      "qty_written": "30 no"
+    },
+    {
+      "sku": "CP-RED-32X25",
+      "quantity": 75.0,
+      "unit": "piece",
+      "text": "5. 1 1/4 x 1 CPVC reducer = qty 75",
+      "item_text": "1 1/4 x 1 CPVC reducer",
+      "qty_written": "qty 75"
+    },
+    {
+      "sku": "UP-UNI-25",
+      "quantity": 75.0,
+      "unit": "piece",
+      "text": "6. uPVC 1\" union jooint - 75 Nos.",
+      "item_text": "uPVC 1\" union jooint",
+      "qty_written": "75 Nos."
+    },
+    {
+      "sku": "UP-CAP-32",
+      "quantity": 36.0,
+      "unit": "piece",
+      "text": "7. 3 dozen  1.25 INCH U.P.V.C END CAP",
+      "item_text": "1.25 INCH U.P.V.C END CAP",
+      "qty_written": "3 dozen"
+    },
+    {
+      "sku": "TNK-4L-300",
+      "quantity": 5.0,
+      "unit": "piece",
+      "text": "8. tanki 300ltr 4 lyr - 5 nag",
+      "item_text": "tanki 300ltr 4 lyr",
+      "qty_written": "5 nag"
+    }
+  ],
+  "struck_lines": [],
+  "notes": "Pre-filled from the 'what to write' script. Edit if what you wrote differs."
+}

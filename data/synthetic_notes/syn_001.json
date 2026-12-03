@@ -1,0 +1,178 @@
+{
+  "id": "syn_001",
+  "image": "syn_001.jpg",
+  "source": "synthetic",
+  "difficulty": "easy",
+  "dealer_code": "DLR-036",
+  "dealer_name_written": "Anand Pipes",
+  "font": "Caveat",
+  "effects": {
+    "tilt": 0.03,
+    "rotation_deg": -2.0,
+    "quarter_turns": 0,
+    "blur_sigma": 0.45,
+    "noise": 3,
+    "jpeg_quality": 92,
+    "shadow": 0.15
+  },
+  "lines": [
+    {
+      "sku": "CP-BMTA-25",
+      "quantity": 20.0,
+      "unit": "piece",
+      "text": "1. CPVC BRASS MTA 1  20 no",
+      "item_text": "CPVC BRASS MTA 1",
+      "qty_written": "20 no",
+      "polygon": [
+        [
+          198,
+          541
+        ],
+        [
+          668,
+          509
+        ],
+        [
+          669,
+          554
+        ],
+        [
+          200,
+          585
+        ]
+      ]
+    },
+    {
+      "sku": "SWR-BEND-110",
+      "quantity": 120.0,
+      "unit": "piece",
+      "text": "2. 110mm SWR bend = 10 dozen",
+      "item_text": "110mm SWR bend",
+      "qty_written": "10 dozen",
+      "polygon": [
+        [
+          214,
+          604
+        ],
+        [
+          716,
+          571
+        ],
+        [
+          717,
+          612
+        ],
+        [
+          216,
+          644
+        ]
+      ]
+    },
+    {
+      "sku": "CP-PIPE-SDR135-20",
+      "quantity": 25.0,
+      "unit": "length",
+      "text": "3. CPVC ¾ SDR13.5 pipe - 25 nos",
+      "item_text": "CPVC ¾ SDR13.5 pipe",
+      "qty_written": "25 nos",
+      "polygon": [
+        [
+          207,
+          668
+        ],
+        [
+          738,
+          635
+        ],
+        [
+          739,
+          683
+        ],
+        [
+          209,
+          716
+        ]
+      ]
+    },
+    {
+      "sku": "CP-BV-32",
+      "quantity": 5.0,
+      "unit": "piece",
+      "text": "4. cpvc ball valve 1.25 inch -- 5 nos",
+      "item_text": "cpvc ball valve 1.25 inch",
+      "qty_written": "5 nos",
+      "polygon": [
+        [
+          242,
+          730
+        ],
+        [
+          781,
+          697
+        ],
+        [
+          782,
+          742
+        ],
+        [
+          244,
+          774
+        ]
+      ]
+    },
+    {
+      "sku": "UP-PRS-4K-90",
+      "quantity": 20.0,
+      "unit": "length",
+      "text": "5. pvc 90mm pipe 4 kg = 20 nos",
+      "item_text": "pvc 90mm pipe 4 kg",
+      "qty_written": "20 nos",
+      "polygon": [
+        [
+          214,
+          795
+        ],
+        [
+          681,
+          768
+        ],
+        [
+          682,
+          817
+        ],
+        [
+          216,
+          843
+        ]
+      ]
+    },
+    {
+      "sku": "UP-CPL-15",
+      "quantity": 50.0,
+      "unit": "piece",
+      "text": "6. 1/2 inch UPVC socket - 50 no",
+      "item_text": "1/2 inch UPVC socket",
+      "qty_written": "50 no",
+      "polygon": [
+        [
+          212,
+          858
+        ],
+        [
+          695,
+          831
+        ],
+        [
+          696,
+          876
+        ],
+        [
+          214,
+          902
+        ]
+      ]
+    }
+  ],
+  "struck_lines": [],
+  "notes": ""
+}

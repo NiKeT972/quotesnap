@@ -1,0 +1,126 @@
+{
+  "id": "syn_003",
+  "image": "syn_003.jpg",
+  "source": "synthetic",
+  "difficulty": "easy",
+  "dealer_code": "DLR-001",
+  "dealer_name_written": "Godavari Pipes",
+  "font": "PatrickHand-Regular",
+  "effects": {
+    "tilt": 0.03,
+    "rotation_deg": -1.4,
+    "quarter_turns": 0,
+    "blur_sigma": 0.08,
+    "noise": 3,
+    "jpeg_quality": 90,
+    "shadow": 0.15
+  },
+  "lines": [
+    {
+      "sku": "UP-UNI-40",
+      "quantity": 60.0,
+      "unit": "piece",
+      "text": "1) UPVC 1 1/2 union joint -- 60 pc",
+      "item_text": "UPVC 1 1/2 union joint",
+      "qty_written": "60 pc",
+      "polygon": [
+        [
+          239,
+          450
+        ],
+        [
+          694,
+          436
+        ],
+        [
+          696,
+          491
+        ],
+        [
+          240,
+          505
+        ]
+      ]
+    },
+    {
+      "sku": "UP-MTA-20",
+      "quantity": 40.0,
+      "unit": "piece",
+      "text": "2) 3/4 U.P.V.C MTA - qty 40",
+      "item_text": "3/4 U.P.V.C MTA",
+      "qty_written": "qty 40",
+      "polygon": [
+        [
+          213,
+          506
+        ],
+        [
+          598,
+          494
+        ],
+        [
+          600,
+          544
+        ],
+        [
+          214,
+          556
+        ]
+      ]
+    },
+    {
+      "sku": "TNK-4L-3000",
+      "quantity": 1.0,
+      "unit": "piece",
+      "text": "3) qty 1  3000 litre tank 4 lyr",
+      "item_text": "3000 litre tank 4 lyr",
+      "qty_written": "qty 1",
+      "polygon": [
+        [
+          256,
+          561
+        ],
+        [
+          668,
+          548
+        ],
+        [
+          671,
+          601
+        ],
+        [
+          257,
+          615
+        ]
+      ]
+    },
+    {
+      "sku": "UP-PIPE-SCH40-25",
+      "quantity": 3.0,
+      "unit": "length",
+      "text": "4) 3 pcs  pvc pipe 1 sch40",
+      "item_text": "pvc pipe 1 sch40",
+      "qty_written": "3 pcs",
+      "polygon": [
+        [
+          230,
+          619
+        ],
+        [
+          574,
+          607
+        ],
+        [
+          576,
+          658
+        ],
+        [
+          231,
+          670
+        ]
+      ]
+    }
+  ],
+  "struck_lines": [],
+  "notes": ""
+}

@@ -1,0 +1,256 @@
+{
+  "id": "syn_024",
+  "image": "syn_024.jpg",
+  "source": "synthetic",
+  "difficulty": "hard",
+  "dealer_code": "DLR-016",
+  "dealer_name_written": "Narmada Mart",
+  "font": "PatrickHand-Regular",
+  "effects": {
+    "tilt": 0.1,
+    "rotation_deg": -9.4,
+    "quarter_turns": 0,
+    "blur_sigma": 1.31,
+    "noise": 10,
+    "jpeg_quality": 55,
+    "shadow": 0.45
+  },
+  "lines": [
+    {
+      "sku": "CP-UNI-50",
+      "quantity": 15.0,
+      "unit": "piece",
+      "text": "(1) CPVC union 2 -- 15 pc",
+      "item_text": "CPVC union 2",
+      "qty_written": "15 pc",
+      "polygon": [
+        [
+          286,
+          494
+        ],
+        [
+          606,
+          414
+        ],
+        [
+          615,
+          462
+        ],
+        [
+          292,
+          545
+        ]
+      ]
+    },
+    {
+      "sku": "CP-BV-40",
+      "quantity": 2.0,
+      "unit": "piece",
+      "text": "(2) CPVC BALL VALVE 1 1/2 - 2 pc",
+      "item_text": "CPVC BALL VALVE 1 1/2",
+      "qty_written": "2 pc",
+      "polygon": [
+        [
+          265,
+          550
+        ],
+        [
+          690,
+          441
+        ],
+        [
+          701,
+          500
+        ],
+        [
+          272,
+          612
+        ]
+      ]
+    },
+    {
+      "sku": "UP-FTA-40",
+      "quantity": 40.0,
+      "unit": "piece",
+      "text": "(3) 1½ U.P.V.C F.T.A -- 40 pc",
+      "item_text": "1½ U.P.V.C F.T.A",
+      "qty_written": "40 pc",
+      "polygon": [
+        [
+          271,
+          601
+        ],
+        [
+          631,
+          506
+        ],
+        [
+          640,
+          557
+        ],
+        [
+          277,
+          654
+        ]
+      ]
+    },
+    {
+      "sku": "UP-TCON-50",
+      "quantity": 25.0,
+      "unit": "piece",
+      "text": "(4) U.P.V.C tank nipplle 2\" = qty 25",
+      "item_text": "U.P.V.C tank nipplle 2\"",
+      "qty_written": "qty 25",
+      "polygon": [
+        [
+          277,
+          651
+        ],
+        [
+          721,
+          533
+        ],
+        [
+          729,
+          578
+        ],
+        [
+          283,
+          699
+        ]
+      ]
+    },
+    {
+      "sku": "CP-BMTA-15",
+      "quantity": 36.0,
+      "unit": "piece",
+      "text": "(5) CPVC brass MTA 1/2 inch - 36 Nos.",
+      "item_text": "CPVC brass MTA 1/2 inch",
+      "qty_written": "36 Nos.",
+      "polygon": [
+        [
+          284,
+          703
+        ],
+        [
+          758,
+          574
+        ],
+        [
+          765,
+          613
+        ],
+        [
+          289,
+          745
+        ]
+      ]
+    },
+    {
+      "sku": "UP-PRS-6K-160",
+      "quantity": 3.0,
+      "unit": "length",
+      "text": "(6) 160mm pipe 6kg = 18 meter",
+      "item_text": "160mm pipe 6kg",
+      "qty_written": "18 meter",
+      "polygon": [
+        [
+          314,
+          748
+        ],
+        [
+          711,
+          638
+        ],
+        [
+          719,
+          683
+        ],
+        [
+          320,
+          795
+        ]
+      ]
+    },
+    {
+      "sku": "SC-UPVC-250",
+      "quantity": 6.0,
+      "unit": "piece",
+      "text": "(7) 250 ml U.P.V.C solvent cement : 6 nos",
+      "item_text": "250 ml U.P.V.C solvent cement",
+      "qty_written": "6 nos",
+      "polygon": [
+        [
+          295,
+          808
+        ],
+        [
+          816,
+          661
+        ],
+        [
+          825,
+          707
+        ],
+        [
+          301,
+          857
+        ]
+      ]
+    },
+    {
+      "sku": "CP-RTEE-25X20",
+      "quantity": 15.0,
+      "unit": "piece",
+      "text": "(8) C.P.V.C reducer tee 1 x 3/4 - 15 no",
+      "item_text": "C.P.V.C reducer tee 1 x 3/4",
+      "qty_written": "15 no",
+      "polygon": [
+        [
+          297,
+          863
+        ],
+        [
+          786,
+          723
+        ],
+        [
+          795,
+          773
+        ],
+        [
+          303,
+          917
+        ]
+      ]
+    },
+    {
+      "sku": "UP-FTA-25",
+      "quantity": 15.0,
+      "unit": "piece",
+      "text": "(9) U.P.V.C F.T.A 1 inch : 15 Nos.",
+      "item_text": "U.P.V.C F.T.A 1 inch",
+      "qty_written": "15 Nos.",
+      "polygon": [
+        [
+          317,
+          914
+        ],
+        [
+          729,
+          793
+        ],
+        [
+          738,
+          842
+        ],
+        [
+          323,
+          965
+        ]
+      ]
+    }
+  ],
+  "struck_lines": [],
+  "notes": ""
+}

@@ -1,0 +1,308 @@
+{
+  "id": "syn_022",
+  "image": "syn_022.jpg",
+  "source": "synthetic",
+  "difficulty": "hard",
+  "dealer_code": "DLR-015",
+  "dealer_name_written": "Sarita Pipe Agencies",
+  "font": "Caveat",
+  "effects": {
+    "tilt": 0.1,
+    "rotation_deg": -3.3,
+    "quarter_turns": 0,
+    "blur_sigma": 1.42,
+    "noise": 10,
+    "jpeg_quality": 51,
+    "shadow": 0.45
+  },
+  "lines": [
+    {
+      "sku": "CP-BV-50",
+      "quantity": 2.0,
+      "unit": "piece",
+      "text": "- CPVC 2\" BALL VALVE = 2 pcs",
+      "item_text": "CPVC 2\" BALL VALVE",
+      "qty_written": "2 pcs",
+      "polygon": [
+        [
+          202,
+          394
+        ],
+        [
+          687,
+          369
+        ],
+        [
+          694,
+          434
+        ],
+        [
+          212,
+          464
+        ]
+      ]
+    },
+    {
+      "sku": "CP-PIPE-SDR11-15",
+      "quantity": 50.0,
+      "unit": "length",
+      "text": "- CPVC 1/2 inch sdr11 pipe - 5 bundles",
+      "item_text": "CPVC 1/2 inch sdr11 pipe",
+      "qty_written": "5 bundles",
+      "polygon": [
+        [
+          210,
+          454
+        ],
+        [
+          797,
+          419
+        ],
+        [
+          802,
+          478
+        ],
+        [
+          219,
+          518
+        ]
+      ]
+    },
+    {
+      "sku": "UP-TEE-25",
+      "quantity": 150.0,
+      "unit": "piece",
+      "text": "- UPVC tee 1 inch = 150 pc",
+      "item_text": "UPVC tee 1 inch",
+      "qty_written": "150 pc",
+      "polygon": [
+        [
+          231,
+          508
+        ],
+        [
+          651,
+          479
+        ],
+        [
+          658,
+          542
+        ],
+        [
+          240,
+          574
+        ]
+      ]
+    },
+    {
+      "sku": "SWR-CPL-75",
+      "quantity": 150.0,
+      "unit": "piece",
+      "text": "- S.W.R jod 75mm - 150 no",
+      "item_text": "S.W.R jod 75mm",
+      "qty_written": "150 no",
+      "polygon": [
+        [
+          227,
+          568
+        ],
+        [
+          655,
+          535
+        ],
+        [
+          661,
+          592
+        ],
+        [
+          236,
+          629
+        ]
+      ]
+    },
+    {
+      "sku": "CP-BFTA-20",
+      "quantity": 60.0,
+      "unit": "piece",
+      "text": "- CPVC 3/4 brass FTA - 5 dozen",
+      "item_text": "CPVC 3/4 brass FTA",
+      "qty_written": "5 dozen",
+      "polygon": [
+        [
+          251,
+          627
+        ],
+        [
+          747,
+          584
+        ],
+        [
+          752,
+          634
+        ],
+        [
+          258,
+          680
+        ]
+      ]
+    },
+    {
+      "sku": "UP-MTA-15",
+      "quantity": 36.0,
+      "unit": "piece",
+      "text": "- UPVC MTA 15mm -- 36 no",
+      "item_text": "UPVC MTA 15mm",
+      "qty_written": "36 no",
+      "polygon": [
+        [
+          259,
+          681
+        ],
+        [
+          694,
+          641
+        ],
+        [
+          699,
+          690
+        ],
+        [
+          266,
+          734
+        ]
+      ]
+    },
+    {
+      "sku": "UP-PIPE-SCH40-15",
+      "quantity": 10.0,
+      "unit": "length",
+      "text": "- U.P.V.C paip 15mm SCH40  60 meter",
+      "item_text": "U.P.V.C paip 15mm SCH40",
+      "qty_written": "60 meter",
+      "polygon": [
+        [
+          299,
+          736
+        ],
+        [
+          861,
+          679
+        ],
+        [
+          864,
+          721
+        ],
+        [
+          306,
+          782
+        ]
+      ]
+    },
+    {
+      "sku": "UP-TCON-40",
+      "quantity": 200.0,
+      "unit": "piece",
+      "text": "- qty 200  40mm upvc tank nipple",
+      "item_text": "40mm upvc tank nipple",
+      "qty_written": "qty 200",
+      "polygon": [
+        [
+          273,
+          781
+        ],
+        [
+          776,
+          727
+        ],
+        [
+          781,
+          784
+        ],
+        [
+          282,
+          843
+        ]
+      ]
+    },
+    {
+      "sku": "CP-PIPE-SDR135-15",
+      "quantity": 4.0,
+      "unit": "length",
+      "text": "- Cpvc pipe half inch sdr13.5 - 4 lengths",
+      "item_text": "Cpvc pipe half inch sdr13.5",
+      "qty_written": "4 lengths",
+      "polygon": [
+        [
+          303,
+          827
+        ],
+        [
+          874,
+          761
+        ],
+        [
+          880,
+          823
+        ],
+        [
+          313,
+          894
+        ]
+      ]
+    },
+    {
+      "sku": "CP-ELB90-50",
+      "quantity": 12.0,
+      "unit": "piece",
+      "text": "- CPVC 2\" elbo - 1 dozen",
+      "item_text": "CPVC 2\" elbo",
+      "qty_written": "1 dozen",
+      "polygon": [
+        [
+          276,
+          895
+        ],
+        [
+          637,
+          850
+        ],
+        [
+          643,
+          899
+        ],
+        [
+          283,
+          947
+        ]
+      ]
+    },
+    {
+      "sku": "UP-CPL-20",
+      "quantity": 50.0,
+      "unit": "piece",
+      "text": "- 3/4\" UPVC JOD - 50 nag",
+      "item_text": "3/4\" UPVC JOD",
+      "qty_written": "50 nag",
+      "polygon": [
+        [
+          298,
+          942
+        ],
+        [
+          693,
+          890
+        ],
+        [
+          698,
+          942
+        ],
+        [
+          305,
+          997
+        ]
+      ]
+    }
+  ],
+  "struck_lines": [],
+  "notes": ""
+}

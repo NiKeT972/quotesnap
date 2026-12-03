@@ -1,0 +1,28 @@
+{
+  "id": "real_016",
+  "image": "real_016.jpg",
+  "source": "real",
+  "difficulty": "real",
+  "dealer_code": "DLR-001",
+  "dealer_name_written": "write the dealer name exactly as on the note (optional)",
+  "lines": [
+    {
+      "sku": "CP-ELB90-20",
+      "quantity": 24,
+      "unit": "piece",
+      "text": "cpvc elbow 3/4 - 2 dozen",
+      "qty_written": "2 dozen"
+    },
+    {
+      "sku": "CP-PIPE-SDR11-20",
+      "quantity": 10,
+      "unit": "length",
+      "text": "3/4 cpvc pipe sdr11 - 1 bundle",
+      "qty_written": "1 bundle"
+    }
+  ],
+  "struck_lines": [
+    { "text": "any line you crossed out, as written" }
+  ],
+  "notes": "quantity is always in the product's own unit: pieces for fittings/tanks, lengths for pipes (2 dozen = 24, 1 bundle of 3/4\" pipe = 10 lengths, 30 mtr of 3 m pipe = 10). Look up SKUs in the app's Catalogue tab."
+}

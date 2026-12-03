@@ -1,0 +1,74 @@
+{
+  "id": "real_006",
+  "image": "real_006.jpg",
+  "source": "real",
+  "difficulty": "real",
+  "dealer_code": "DLR-038",
+  "dealer_name_written": "Indrayani Pipes",
+  "font": "",
+  "effects": {},
+  "lines": [
+    {
+      "sku": "UP-ELB90-50",
+      "quantity": 100.0,
+      "unit": "piece",
+      "text": "1. 2\" upvc elbo = 100 nag",
+      "item_text": "2\" upvc elbo",
+      "qty_written": "100 nag"
+    },
+    {
+      "sku": "UP-PRS-4K-140",
+      "quantity": 2.0,
+      "unit": "length",
+      "text": "2. pressure pipe 140 mm 4kg - 12 meter",
+      "item_text": "pressure pipe 140 mm 4kg",
+      "qty_written": "12 meter"
+    },
+    {
+      "sku": "CP-ELB45-15",
+      "quantity": 40.0,
+      "unit": "piece",
+      "text": "3. CPVC 1/2 45 elbow = 40 nos",
+      "item_text": "CPVC 1/2 45 elbow",
+      "qty_written": "40 nos"
+    },
+    {
+      "sku": "CP-PIPE-SDR11-20",
+      "quantity": 20.0,
+      "unit": "length",
+      "text": "4. 3/4 Cpvc nalli sdr-11 - 2 bundles",
+      "item_text": "3/4 Cpvc nalli sdr-11",
+      "qty_written": "2 bundles"
+    },
+    {
+      "sku": "CP-ELB90-20",
+      "quantity": 12.0,
+      "unit": "piece",
+      "text": "5. Cpvc elbo 90 3/4\" = 12 Nos.",
+      "item_text": "Cpvc elbo 90 3/4\"",
+      "qty_written": "12 Nos."
+    },
+    {
+      "sku": "UP-RED-40X32",
+      "quantity": 200.0,
+      "unit": "piece",
+      "text": "6. 1 1/2 x 1 1/4 uPVC reducing sockt - 200 pc",
+      "item_text": "1 1/2 x 1 1/4 uPVC reducing sockt",
+      "qty_written": "200 pc"
+    },
+    {
+      "sku": "UP-ELB90-25",
+      "quantity": 50.0,
+      "unit": "piece",
+      "text": "7. U.P.V.C elbow 90 1 inch = 50 no",
+      "item_text": "U.P.V.C elbow 90 1 inch",
+      "qty_written": "50 no"
+    }
+  ],
+  "struck_lines": [
+    {
+      "text": "UPVC PIPE 1 SCH80 - 20 NOS"
+    }
+  ],
+  "notes": "Pre-filled from the 'what to write' script. Edit if what you wrote differs."
+}

@@ -1,0 +1,54 @@
+{
+  "id": "real_010",
+  "image": "real_010.jpg",
+  "source": "real",
+  "difficulty": "real",
+  "dealer_code": "DLR-008",
+  "dealer_name_written": "Godavari Pipe House",
+  "font": "",
+  "effects": {},
+  "lines": [
+    {
+      "sku": "CP-FTA-50",
+      "quantity": 5.0,
+      "unit": "piece",
+      "text": "- 2\" C.P.V.C FTA -- 5 no",
+      "item_text": "2\" C.P.V.C FTA",
+      "qty_written": "5 no"
+    },
+    {
+      "sku": "CP-FTA-15",
+      "quantity": 40.0,
+      "unit": "piece",
+      "text": "- CPVC 1/2\" FTA - 40 nos",
+      "item_text": "CPVC 1/2\" FTA",
+      "qty_written": "40 nos"
+    },
+    {
+      "sku": "UP-PRS-10K-160",
+      "quantity": 8.0,
+      "unit": "length",
+      "text": "- 48 meter  pvc pipe 160mm 10kgf",
+      "item_text": "pvc pipe 160mm 10kgf",
+      "qty_written": "48 meter"
+    },
+    {
+      "sku": "UP-UNI-32",
+      "quantity": 25.0,
+      "unit": "piece",
+      "text": "- 25 no  1 1/4 uPVC union",
+      "item_text": "1 1/4 uPVC union",
+      "qty_written": "25 no"
+    },
+    {
+      "sku": "CP-RED-32X25",
+      "quantity": 25.0,
+      "unit": "piece",
+      "text": "- cpvc 1.25 inch X 1 inch reducing socket - 25 nag",
+      "item_text": "cpvc 1.25 inch X 1 inch reducing socket",
+      "qty_written": "25 nag"
+    }
+  ],
+  "struck_lines": [],
+  "notes": "Pre-filled from the 'what to write' script. Edit if what you wrote differs."
+}

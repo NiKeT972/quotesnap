@@ -1,0 +1,70 @@
+{
+  "id": "real_003",
+  "image": "real_003.jpg",
+  "source": "real",
+  "difficulty": "real",
+  "dealer_code": "DLR-010",
+  "dealer_name_written": "Anand Plumb Centre",
+  "font": "",
+  "effects": {},
+  "lines": [
+    {
+      "sku": "CP-UNI-25",
+      "quantity": 10.0,
+      "unit": "piece",
+      "text": "- 1 inch Cpvc union = qty 10",
+      "item_text": "1 inch Cpvc union",
+      "qty_written": "qty 10"
+    },
+    {
+      "sku": "CP-ELB90-40",
+      "quantity": 60.0,
+      "unit": "piece",
+      "text": "- 5 dz  1 1/2 CPVC elbo",
+      "item_text": "1 1/2 CPVC elbo",
+      "qty_written": "5 dz"
+    },
+    {
+      "sku": "UP-TEE-25",
+      "quantity": 15.0,
+      "unit": "piece",
+      "text": "- upvc tee 1\" = 15 pcs",
+      "item_text": "upvc tee 1\"",
+      "qty_written": "15 pcs"
+    },
+    {
+      "sku": "CP-ELB90-50",
+      "quantity": 24.0,
+      "unit": "piece",
+      "text": "- CPVC elbow 2 - 24 nag",
+      "item_text": "CPVC elbow 2",
+      "qty_written": "24 nag"
+    },
+    {
+      "sku": "CP-PIPE-SDR11-50",
+      "quantity": 10.0,
+      "unit": "length",
+      "text": "- 10 lengths  CPVC PIPE 2\" SDR11",
+      "item_text": "CPVC PIPE 2\" SDR11",
+      "qty_written": "10 lengths"
+    },
+    {
+      "sku": "CP-BMTA-20",
+      "quantity": 30.0,
+      "unit": "piece",
+      "text": "- Cpvc brass MTA 20mm = 30 nag",
+      "item_text": "Cpvc brass MTA 20mm",
+      "qty_written": "30 nag"
+    },
+    {
+      "sku": "SWR-PIPE-B-75-3M",
+      "quantity": 6.0,
+      "unit": "length",
+      "text": "- swr 75mm (B) 3mtr pipe = 18 mtrs",
+      "item_text": "swr 75mm (B) 3mtr pipe",
+      "qty_written": "18 mtrs"
+    }
+  ],
+  "struck_lines": [],
+  "notes": "Pre-filled from the 'what to write' script. Edit if what you wrote differs."
+}
