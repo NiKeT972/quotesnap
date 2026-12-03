@@ -9,7 +9,7 @@ python-dotenv==1.2.4
 
 # images (note generator now; ingest/preprocessing in phase 3)
 pillow==13.0.0
-numpy==2.5.5
+numpy==2.4.6  # 2.5+ needs Python 3.12; keep 3.11 support
 opencv-python-headless==5.1.0.95
 
 # tests

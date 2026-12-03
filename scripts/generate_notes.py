@@ -558,7 +558,7 @@ def cmd_synthetic(n: int, out_dir: Path, seed: int) -> None:
         ).save(out_dir / f"{nid}.json")
         n_items = sum(ln.kind == "item" for ln in lines)
         print(f"  {nid}  {level:<6}  {fname:<32} {n_items:>2} lines  {len(jpg) // 1024:>4} KB")
-    print(f"Wrote {n} notes -> {out_dir.relative_to(ROOT)}")
+    print(f"Wrote {n} notes -> {out_dir}")
 
 
 def cmd_real_sheets(n: int, out_dir: Path, seed: int) -> None:
@@ -593,7 +593,7 @@ def cmd_real_sheets(n: int, out_dir: Path, seed: int) -> None:
             for ln in lines] + ["```", ""]
     DIFFICULTY.pop("_real", None)
     (out_dir / "WHAT_TO_WRITE.md").write_text("\n".join(md), encoding="utf-8")
-    print(f"Wrote {n} labelled scripts + WHAT_TO_WRITE.md -> {out_dir.relative_to(ROOT)}")
+    print(f"Wrote {n} labelled scripts + WHAT_TO_WRITE.md -> {out_dir}")
 
 
 def main() -> None:
