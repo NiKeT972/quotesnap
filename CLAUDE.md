@@ -95,7 +95,7 @@ terminal 2 `cd frontend && npm install && npm run dev` (http://localhost:5173, p
 
 - [x] **Phase 0:** `.gitignore` (first commit), `docs/REFERENCE_NOTES.md`, `CLAUDE.md`, `.env.example`, plan
 - [x] **Phase 1:** skeleton (backend + frontend), `run.bat`/`run.sh`, product/dealer/pricing data, README stub
-- [ ] **Phase 2:** synthetic order-note generator + ground truth + labelling template for real photos
+- [x] **Phase 2:** synthetic order-note generator + ground truth + labelling template for real photos
 - [ ] **Phase 3:** extraction (Groq vision, Gemini fallback, local OCR baseline), Pydantic validation + retry, CLI
 - [ ] **Phase 4:** catalogue matching + pricing + GST, unit tests (fractions, inch/mm, IGST vs CGST/SGST, margin floor)
 - [ ] **Phase 5:** frontend: upload, review screen, PDF/Excel generation, history
@@ -114,6 +114,14 @@ terminal 2 `cd frontend && npm install && npm run dev` (http://localhost:5173, p
 - `run.sh`/`run.bat` reinstall pip/npm packages only when requirements.txt / package.json change, and rebuild the UI on every start.
 - Tests use `httpx` with Starlette's TestClient, which prints a deprecation warning suggesting `httpx2`. It's harmless; swapping was not done.
 
+- Phase 2 state: `scripts/generate_notes.py synthetic` -> 25 notes in `data/synthetic_notes/` (fixed seed;
+  fonts downloaded to git-ignored `scripts/.fonts_cache/` because the OFL licence files name real people).
+  Ground truth format = `backend/app/groundtruth.py` (`GTNote`): per line sku, quantity in the product's
+  own unit, text, qty_written, 4-point polygon; crossed-out lines in `struck_lines`. `real-sheets` wrote 15
+  pre-labelled scripts + `data/real_notes/WHAT_TO_WRITE.md`; real photos are git-ignored, JSON is committed.
+  `scripts/check_labels.py` validates labels. Quantity units live in `config/units.yaml` and are parsed by
+  `backend/app/match/quantity.py` (dozen=12, bundle=10 lengths up to 25mm and 5 up to 50mm, mtr / length_m).
+  YAML gotcha: a bare `no` is read as false, so quote it.
 - `_reference/` lives only on the owner's laptop (git-ignored). Summary is in `docs/REFERENCE_NOTES.md`.
 - Groq/Gemini model IDs in `.env.example` are defaults that have **not been checked yet**. The cloud session
   that wrote them could not reach the providers' docs. In Phase 3, check them against the `/models` endpoints.

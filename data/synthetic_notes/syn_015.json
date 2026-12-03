@@ -1,0 +1,252 @@
+{
+  "id": "syn_015",
+  "image": "syn_015.jpg",
+  "source": "synthetic",
+  "difficulty": "medium",
+  "dealer_code": "DLR-005",
+  "dealer_name_written": "Sahyadri Pipe Agencies",
+  "font": "Caveat",
+  "effects": {
+    "tilt": 0.06,
+    "rotation_deg": -5.8,
+    "quarter_turns": 0,
+    "blur_sigma": 0.94,
+    "noise": 6,
+    "jpeg_quality": 75,
+    "shadow": 0.3
+  },
+  "lines": [
+    {
+      "sku": "SWR-STEE-110",
+      "quantity": 24.0,
+      "unit": "piece",
+      "text": "1. swr tee 110mm - 24 no",
+      "item_text": "swr tee 110mm",
+      "qty_written": "24 no",
+      "polygon": [
+        [
+          238,
+          454
+        ],
+        [
+          645,
+          417
+        ],
+        [
+          650,
+          457
+        ],
+        [
+          245,
+          495
+        ]
+      ]
+    },
+    {
+      "sku": "CP-UNI-32",
+      "quantity": 150.0,
+      "unit": "piece",
+      "text": "2. Cpvc 1 1/4 union = 150 pcs",
+      "item_text": "Cpvc 1 1/4 union",
+      "qty_written": "150 pcs",
+      "polygon": [
+        [
+          214,
+          496
+        ],
+        [
+          675,
+          452
+        ],
+        [
+          683,
+          514
+        ],
+        [
+          224,
+          559
+        ]
+      ]
+    },
+    {
+      "sku": "UP-PRS-10K-90",
+      "quantity": 8.0,
+      "unit": "length",
+      "text": "3. 90 pipe 10kg  48 meter",
+      "item_text": "90 pipe 10kg",
+      "qty_written": "48 meter",
+      "polygon": [
+        [
+          265,
+          607
+        ],
+        [
+          654,
+          568
+        ],
+        [
+          661,
+          621
+        ],
+        [
+          273,
+          661
+        ]
+      ]
+    },
+    {
+      "sku": "UP-ELB45-50",
+      "quantity": 150.0,
+      "unit": "piece",
+      "text": "4. 2 upvc 45° bend = 150 no",
+      "item_text": "2 upvc 45° bend",
+      "qty_written": "150 no",
+      "polygon": [
+        [
+          268,
+          659
+        ],
+        [
+          700,
+          614
+        ],
+        [
+          706,
+          670
+        ],
+        [
+          277,
+          716
+        ]
+      ]
+    },
+    {
+      "sku": "CP-FTA-32",
+      "quantity": 30.0,
+      "unit": "piece",
+      "text": "5. CPVC 1 1/4 female adaptor -- 30 nos",
+      "item_text": "CPVC 1 1/4 female adaptor",
+      "qty_written": "30 nos",
+      "polygon": [
+        [
+          247,
+          716
+        ],
+        [
+          842,
+          652
+        ],
+        [
+          848,
+          706
+        ],
+        [
+          256,
+          771
+        ]
+      ]
+    },
+    {
+      "sku": "UP-CPL-50",
+      "quantity": 75.0,
+      "unit": "piece",
+      "text": "6. UPVC JOD 2 INCH - 75 pcs",
+      "item_text": "UPVC JOD 2 INCH",
+      "qty_written": "75 pcs",
+      "polygon": [
+        [
+          279,
+          763
+        ],
+        [
+          736,
+          713
+        ],
+        [
+          743,
+          771
+        ],
+        [
+          289,
+          822
+        ]
+      ]
+    },
+    {
+      "sku": "CP-BFTA-15",
+      "quantity": 12.0,
+      "unit": "piece",
+      "text": "7. CPVC brass FTA half inch - qty 12",
+      "item_text": "CPVC brass FTA half inch",
+      "qty_written": "qty 12",
+      "polygon": [
+        [
+          258,
+          824
+        ],
+        [
+          816,
+          761
+        ],
+        [
+          822,
+          811
+        ],
+        [
+          267,
+          875
+        ]
+      ]
+    },
+    {
+      "sku": "CP-TEE-32",
+      "quantity": 5.0,
+      "unit": "piece",
+      "text": "8. 5 pcs  1.25 inch C.P.V.C Tee",
+      "item_text": "1.25 inch C.P.V.C Tee",
+      "qty_written": "5 pcs",
+      "polygon": [
+        [
+          270,
+          877
+        ],
+        [
+          722,
+          825
+        ],
+        [
+          728,
+          872
+        ],
+        [
+          277,
+          925
+        ]
+      ]
+    }
+  ],
+  "struck_lines": [
+    {
+      "text": "U.P.V.C pipes 2½ sch-80 - 90 m",
+      "polygon": [
+        [
+          210,
+          555
+        ],
+        [
+          701,
+          507
+        ],
+        [
+          708,
+          565
+        ],
+        [
+          219,
+          614
+        ]
+      ]
+    }
+  ],
+  "notes": ""
+}

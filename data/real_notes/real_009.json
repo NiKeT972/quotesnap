@@ -1,0 +1,54 @@
+{
+  "id": "real_009",
+  "image": "real_009.jpg",
+  "source": "real",
+  "difficulty": "real",
+  "dealer_code": "DLR-015",
+  "dealer_name_written": "Sarita Pipe Agencies",
+  "font": "",
+  "effects": {},
+  "lines": [
+    {
+      "sku": "CP-BELB-15",
+      "quantity": 40.0,
+      "unit": "piece",
+      "text": "- 1/2\" C.P.V.C brass elbow - 40 pc",
+      "item_text": "1/2\" C.P.V.C brass elbow",
+      "qty_written": "40 pc"
+    },
+    {
+      "sku": "UP-TCON-40",
+      "quantity": 40.0,
+      "unit": "piece",
+      "text": "- uPVC tank nipple dedh inch = 40 pc",
+      "item_text": "uPVC tank nipple dedh inch",
+      "qty_written": "40 pc"
+    },
+    {
+      "sku": "CP-ELB45-40",
+      "quantity": 75.0,
+      "unit": "piece",
+      "text": "- C.P.V.C elbo 45 1 1/2 -- 75 Nos.",
+      "item_text": "C.P.V.C elbo 45 1 1/2",
+      "qty_written": "75 Nos."
+    },
+    {
+      "sku": "CP-CAP-25",
+      "quantity": 150.0,
+      "unit": "piece",
+      "text": "- cpvc end cap 1 : 150 nos",
+      "item_text": "cpvc end cap 1",
+      "qty_written": "150 nos"
+    },
+    {
+      "sku": "UP-BV-20",
+      "quantity": 4.0,
+      "unit": "piece",
+      "text": "- UPVC 3/4 valve - 4 Nos.",
+      "item_text": "UPVC 3/4 valve",
+      "qty_written": "4 Nos."
+    }
+  ],
+  "struck_lines": [],
+  "notes": "Pre-filled from the 'what to write' script. Edit if what you wrote differs."
+}

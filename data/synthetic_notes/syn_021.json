@@ -1,0 +1,256 @@
+{
+  "id": "syn_021",
+  "image": "syn_021.jpg",
+  "source": "synthetic",
+  "difficulty": "hard",
+  "dealer_code": "DLR-035",
+  "dealer_name_written": "Indrayani Plumb Centre",
+  "font": "NanumPenScript-Regular",
+  "effects": {
+    "tilt": 0.1,
+    "rotation_deg": -5.2,
+    "quarter_turns": 0,
+    "blur_sigma": 1.59,
+    "noise": 10,
+    "jpeg_quality": 59,
+    "shadow": 0.45
+  },
+  "lines": [
+    {
+      "sku": "UP-RED-40X32",
+      "quantity": 10.0,
+      "unit": "piece",
+      "text": "- U.P.V.C reducing socket 1 1/2x1 1/4 - 10 nag",
+      "item_text": "U.P.V.C reducing socket 1 1/2x1 1/4",
+      "qty_written": "10 nag",
+      "polygon": [
+        [
+          173,
+          361
+        ],
+        [
+          779,
+          396
+        ],
+        [
+          783,
+          440
+        ],
+        [
+          181,
+          404
+        ]
+      ]
+    },
+    {
+      "sku": "UP-ELB90-32",
+      "quantity": 24.0,
+      "unit": "piece",
+      "text": "- U.P.V.C L-bow 32mm - 24 nos",
+      "item_text": "U.P.V.C L-bow 32mm",
+      "qty_written": "24 nos",
+      "polygon": [
+        [
+          163,
+          411
+        ],
+        [
+          590,
+          437
+        ],
+        [
+          594,
+          472
+        ],
+        [
+          169,
+          446
+        ]
+      ]
+    },
+    {
+      "sku": "CP-ELB90-20",
+      "quantity": 75.0,
+      "unit": "piece",
+      "text": "- 75 nag  cpvc elbo 90 pona inch",
+      "item_text": "cpvc elbo 90 pona inch",
+      "qty_written": "75 nag",
+      "polygon": [
+        [
+          169,
+          447
+        ],
+        [
+          614,
+          474
+        ],
+        [
+          619,
+          522
+        ],
+        [
+          177,
+          494
+        ]
+      ]
+    },
+    {
+      "sku": "CP-RED-25X15",
+      "quantity": 36.0,
+      "unit": "piece",
+      "text": "- CPVC reducer 25mm X 15mm - 36 no",
+      "item_text": "CPVC reducer 25mm X 15mm",
+      "qty_written": "36 no",
+      "polygon": [
+        [
+          167,
+          496
+        ],
+        [
+          671,
+          527
+        ],
+        [
+          675,
+          568
+        ],
+        [
+          174,
+          536
+        ]
+      ]
+    },
+    {
+      "sku": "SWR-CLIP-75",
+      "quantity": 15.0,
+      "unit": "piece",
+      "text": "- 75 mm SWR clamp - 15 Nos.",
+      "item_text": "75 mm SWR clamp",
+      "qty_written": "15 Nos.",
+      "polygon": [
+        [
+          184,
+          545
+        ],
+        [
+          574,
+          570
+        ],
+        [
+          577,
+          603
+        ],
+        [
+          190,
+          578
+        ]
+      ]
+    },
+    {
+      "sku": "CP-CAP-50",
+      "quantity": 120.0,
+      "unit": "piece",
+      "text": "- 2\" CPVC end cap  120 pcs",
+      "item_text": "2\" CPVC end cap",
+      "qty_written": "120 pcs",
+      "polygon": [
+        [
+          191,
+          583
+        ],
+        [
+          546,
+          607
+        ],
+        [
+          551,
+          646
+        ],
+        [
+          198,
+          621
+        ]
+      ]
+    },
+    {
+      "sku": "CP-ELB90-15",
+      "quantity": 120.0,
+      "unit": "piece",
+      "text": "- 120 pcs  C.P.V.C elbow 1/2 inch",
+      "item_text": "C.P.V.C elbow 1/2 inch",
+      "qty_written": "120 pcs",
+      "polygon": [
+        [
+          196,
+          627
+        ],
+        [
+          611,
+          655
+        ],
+        [
+          615,
+          692
+        ],
+        [
+          202,
+          663
+        ]
+      ]
+    },
+    {
+      "sku": "CP-CPL-15",
+      "quantity": 150.0,
+      "unit": "piece",
+      "text": "- 1/2 CPVC COUPLER - 150 no",
+      "item_text": "1/2 CPVC COUPLER",
+      "qty_written": "150 no",
+      "polygon": [
+        [
+          202,
+          671
+        ],
+        [
+          576,
+          697
+        ],
+        [
+          580,
+          730
+        ],
+        [
+          208,
+          703
+        ]
+      ]
+    },
+    {
+      "sku": "UP-FTA-20",
+      "quantity": 36.0,
+      "unit": "piece",
+      "text": "- 20mm upvc F.T.A - 3 dozen",
+      "item_text": "20mm upvc F.T.A",
+      "qty_written": "3 dozen",
+      "polygon": [
+        [
+          219,
+          710
+        ],
+        [
+          601,
+          738
+        ],
+        [
+          605,
+          774
+        ],
+        [
+          225,
+          746
+        ]
+      ]
+    }
+  ],
+  "struck_lines": [],
+  "notes": ""
+}

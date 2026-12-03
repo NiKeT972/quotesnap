@@ -1,0 +1,126 @@
+{
+  "id": "syn_008",
+  "image": "syn_008.jpg",
+  "source": "synthetic",
+  "difficulty": "easy",
+  "dealer_code": "DLR-005",
+  "dealer_name_written": "Sahyadri Pipe Agencies",
+  "font": "Caveat",
+  "effects": {
+    "tilt": 0.03,
+    "rotation_deg": -0.0,
+    "quarter_turns": 0,
+    "blur_sigma": 0.2,
+    "noise": 3,
+    "jpeg_quality": 89,
+    "shadow": 0.15
+  },
+  "lines": [
+    {
+      "sku": "CP-UNI-15",
+      "quantity": 75.0,
+      "unit": "piece",
+      "text": "1. C.P.V.C 1/2 union - 75 no",
+      "item_text": "C.P.V.C 1/2 union",
+      "qty_written": "75 no",
+      "polygon": [
+        [
+          222,
+          474
+        ],
+        [
+          570,
+          466
+        ],
+        [
+          570,
+          506
+        ],
+        [
+          223,
+          512
+        ]
+      ]
+    },
+    {
+      "sku": "UP-PRS-6K-90",
+      "quantity": 10.0,
+      "unit": "length",
+      "text": "2. PRESSURE 90MM PIPE 6 KG : 10 len",
+      "item_text": "PRESSURE 90MM PIPE 6 KG",
+      "qty_written": "10 len",
+      "polygon": [
+        [
+          223,
+          528
+        ],
+        [
+          730,
+          519
+        ],
+        [
+          730,
+          561
+        ],
+        [
+          224,
+          568
+        ]
+      ]
+    },
+    {
+      "sku": "CP-PIPE-SDR11-20",
+      "quantity": 4.0,
+      "unit": "length",
+      "text": "3. CPVC 3/4 SDR 11 paip - 12 mtr",
+      "item_text": "CPVC 3/4 SDR 11 paip",
+      "qty_written": "12 mtr",
+      "polygon": [
+        [
+          233,
+          581
+        ],
+        [
+          663,
+          576
+        ],
+        [
+          663,
+          616
+        ],
+        [
+          234,
+          620
+        ]
+      ]
+    },
+    {
+      "sku": "SC-UPVC-50",
+      "quantity": 5.0,
+      "unit": "piece",
+      "text": "4. pvc solvent 50 ml : 5 Nos.",
+      "item_text": "pvc solvent 50 ml",
+      "qty_written": "5 Nos.",
+      "polygon": [
+        [
+          236,
+          635
+        ],
+        [
+          572,
+          632
+        ],
+        [
+          572,
+          676
+        ],
+        [
+          237,
+          678
+        ]
+      ]
+    }
+  ],
+  "struck_lines": [],
+  "notes": ""
+}

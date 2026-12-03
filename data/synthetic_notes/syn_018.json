@@ -1,0 +1,304 @@
+{
+  "id": "syn_018",
+  "image": "syn_018.jpg",
+  "source": "synthetic",
+  "difficulty": "hard",
+  "dealer_code": "DLR-027",
+  "dealer_name_written": "Vindhya Pipe Agencies",
+  "font": "IndieFlower-Regular",
+  "effects": {
+    "tilt": 0.1,
+    "rotation_deg": 0.9,
+    "quarter_turns": 0,
+    "blur_sigma": 1.14,
+    "noise": 10,
+    "jpeg_quality": 50,
+    "shadow": 0.45
+  },
+  "lines": [
+    {
+      "sku": "CP-CPL-32",
+      "quantity": 10.0,
+      "unit": "piece",
+      "text": "1) 1.25 inch cpvc coupler  10 pc",
+      "item_text": "1.25 inch cpvc coupler",
+      "qty_written": "10 pc",
+      "polygon": [
+        [
+          192,
+          358
+        ],
+        [
+          676,
+          431
+        ],
+        [
+          674,
+          485
+        ],
+        [
+          191,
+          412
+        ]
+      ]
+    },
+    {
+      "sku": "CP-ELB45-32",
+      "quantity": 36.0,
+      "unit": "piece",
+      "text": "2) Cpvc 45 elbow 1 1/4  3 dz",
+      "item_text": "Cpvc 45 elbow 1 1/4",
+      "qty_written": "3 dz",
+      "polygon": [
+        [
+          208,
+          403
+        ],
+        [
+          637,
+          468
+        ],
+        [
+          636,
+          520
+        ],
+        [
+          207,
+          454
+        ]
+      ]
+    },
+    {
+      "sku": "UP-PRS-10K-75",
+      "quantity": 12.0,
+      "unit": "length",
+      "text": "3) agri 75 mm pipe 10 kg = 12 Nos.",
+      "item_text": "agri 75 mm pipe 10 kg",
+      "qty_written": "12 Nos.",
+      "polygon": [
+        [
+          179,
+          435
+        ],
+        [
+          711,
+          516
+        ],
+        [
+          710,
+          574
+        ],
+        [
+          179,
+          492
+        ]
+      ]
+    },
+    {
+      "sku": "CP-FTA-15",
+      "quantity": 20.0,
+      "unit": "piece",
+      "text": "4) Cpvc F.T.A 15mm - 20 no",
+      "item_text": "Cpvc F.T.A 15mm",
+      "qty_written": "20 no",
+      "polygon": [
+        [
+          191,
+          484
+        ],
+        [
+          627,
+          551
+        ],
+        [
+          626,
+          599
+        ],
+        [
+          190,
+          532
+        ]
+      ]
+    },
+    {
+      "sku": "UP-UNI-25",
+      "quantity": 60.0,
+      "unit": "piece",
+      "text": "5) UPVC 1 union joint  5 doz",
+      "item_text": "UPVC 1 union joint",
+      "qty_written": "5 doz",
+      "polygon": [
+        [
+          206,
+          525
+        ],
+        [
+          644,
+          594
+        ],
+        [
+          643,
+          644
+        ],
+        [
+          205,
+          575
+        ]
+      ]
+    },
+    {
+      "sku": "CP-MTA-40",
+      "quantity": 10.0,
+      "unit": "piece",
+      "text": "6) CPVC 40mm MTA - 10 pc",
+      "item_text": "CPVC 40mm MTA",
+      "qty_written": "10 pc",
+      "polygon": [
+        [
+          188,
+          560
+        ],
+        [
+          603,
+          625
+        ],
+        [
+          602,
+          679
+        ],
+        [
+          187,
+          613
+        ]
+      ]
+    },
+    {
+      "sku": "CP-RTEE-50X40",
+      "quantity": 20.0,
+      "unit": "piece",
+      "text": "7) C.P.V.C 2 BY 1 1/2 REDUCING TEE - 20 nag",
+      "item_text": "C.P.V.C 2 BY 1 1/2 REDUCING TEE",
+      "qty_written": "20 nag",
+      "polygon": [
+        [
+          179,
+          600
+        ],
+        [
+          855,
+          707
+        ],
+        [
+          853,
+          759
+        ],
+        [
+          178,
+          651
+        ]
+      ]
+    },
+    {
+      "sku": "UP-MTA-15",
+      "quantity": 40.0,
+      "unit": "piece",
+      "text": "8) U.P.V.C MTA 1/2 = 40 Nos.",
+      "item_text": "U.P.V.C MTA 1/2",
+      "qty_written": "40 Nos.",
+      "polygon": [
+        [
+          185,
+          651
+        ],
+        [
+          615,
+          720
+        ],
+        [
+          614,
+          758
+        ],
+        [
+          185,
+          688
+        ]
+      ]
+    },
+    {
+      "sku": "CP-RED-20X15",
+      "quantity": 24.0,
+      "unit": "piece",
+      "text": "9) 20mm by 15mm CPVC reducer socket - 2 dozen",
+      "item_text": "20mm by 15mm CPVC reducer socket",
+      "qty_written": "2 dozen",
+      "polygon": [
+        [
+          203,
+          717
+        ],
+        [
+          878,
+          827
+        ],
+        [
+          876,
+          889
+        ],
+        [
+          202,
+          777
+        ]
+      ]
+    },
+    {
+      "sku": "UP-FTA-20",
+      "quantity": 10.0,
+      "unit": "piece",
+      "text": "10) U.P.V.C 3/4 F.T.A - 10 no",
+      "item_text": "U.P.V.C 3/4 F.T.A",
+      "qty_written": "10 no",
+      "polygon": [
+        [
+          181,
+          766
+        ],
+        [
+          605,
+          836
+        ],
+        [
+          604,
+          880
+        ],
+        [
+          180,
+          809
+        ]
+      ]
+    }
+  ],
+  "struck_lines": [
+    {
+      "text": "C.P.V.C reducer socket 1 inchx1/2 inch - 12 pcs",
+      "polygon": [
+        [
+          183,
+          677
+        ],
+        [
+          858,
+          786
+        ],
+        [
+          856,
+          843
+        ],
+        [
+          182,
+          733
+        ]
+      ]
+    }
+  ],
+  "notes": ""
+}

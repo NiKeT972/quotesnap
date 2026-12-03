@@ -1,0 +1,62 @@
+{
+  "id": "real_013",
+  "image": "real_013.jpg",
+  "source": "real",
+  "difficulty": "real",
+  "dealer_code": "DLR-025",
+  "dealer_name_written": "Kaveri Pipe Agencies",
+  "font": "",
+  "effects": {},
+  "lines": [
+    {
+      "sku": "CP-RED-25X15",
+      "quantity": 75.0,
+      "unit": "piece",
+      "text": "1 inch x 1/2 inch CPVC reducer : 75 pcs",
+      "item_text": "1 inch x 1/2 inch CPVC reducer",
+      "qty_written": "75 pcs"
+    },
+    {
+      "sku": "CP-MTA-40",
+      "quantity": 75.0,
+      "unit": "piece",
+      "text": "C.P.V.C 40mm M.T.A -- 75 nos",
+      "item_text": "C.P.V.C 40mm M.T.A",
+      "qty_written": "75 nos"
+    },
+    {
+      "sku": "UP-MTA-20",
+      "quantity": 5.0,
+      "unit": "piece",
+      "text": "U.P.V.C 3/4\" M.T.A - 5 pc",
+      "item_text": "U.P.V.C 3/4\" M.T.A",
+      "qty_written": "5 pc"
+    },
+    {
+      "sku": "CP-BMTA-20",
+      "quantity": 60.0,
+      "unit": "piece",
+      "text": "¾ cpvc brass MTA = qty 60",
+      "item_text": "¾ cpvc brass MTA",
+      "qty_written": "qty 60"
+    },
+    {
+      "sku": "CP-BMTA-25",
+      "quantity": 20.0,
+      "unit": "piece",
+      "text": "1\" Cpvc brass MTA = 20 pcs",
+      "item_text": "1\" Cpvc brass MTA",
+      "qty_written": "20 pcs"
+    },
+    {
+      "sku": "CP-CPL-20",
+      "quantity": 200.0,
+      "unit": "piece",
+      "text": "20mm Cpvc coupling - qty 200",
+      "item_text": "20mm Cpvc coupling",
+      "qty_written": "qty 200"
+    }
+  ],
+  "struck_lines": [],
+  "notes": "Pre-filled from the 'what to write' script. Edit if what you wrote differs."
+}

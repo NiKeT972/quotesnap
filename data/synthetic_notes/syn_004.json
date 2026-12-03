@@ -1,0 +1,178 @@
+{
+  "id": "syn_004",
+  "image": "syn_004.jpg",
+  "source": "synthetic",
+  "difficulty": "easy",
+  "dealer_code": "DLR-026",
+  "dealer_name_written": "Sarita Plumbing Mart",
+  "font": "IndieFlower-Regular",
+  "effects": {
+    "tilt": 0.03,
+    "rotation_deg": -2.1,
+    "quarter_turns": 0,
+    "blur_sigma": 0.15,
+    "noise": 3,
+    "jpeg_quality": 87,
+    "shadow": 0.15
+  },
+  "lines": [
+    {
+      "sku": "UP-ELB45-25",
+      "quantity": 20.0,
+      "unit": "piece",
+      "text": "(1) upvc 1 elbow 45 : 20 pc",
+      "item_text": "upvc 1 elbow 45",
+      "qty_written": "20 pc",
+      "polygon": [
+        [
+          246,
+          331
+        ],
+        [
+          623,
+          319
+        ],
+        [
+          625,
+          369
+        ],
+        [
+          248,
+          380
+        ]
+      ]
+    },
+    {
+      "sku": "CP-RTEE-25X20",
+      "quantity": 5.0,
+      "unit": "piece",
+      "text": "(2) C.P.V.C red. tee 1\"x3/4\"  5 nos",
+      "item_text": "C.P.V.C red. tee 1\"x3/4\"",
+      "qty_written": "5 nos",
+      "polygon": [
+        [
+          214,
+          378
+        ],
+        [
+          671,
+          365
+        ],
+        [
+          673,
+          408
+        ],
+        [
+          215,
+          421
+        ]
+      ]
+    },
+    {
+      "sku": "UP-TEE-15",
+      "quantity": 75.0,
+      "unit": "piece",
+      "text": "(3) uPVC half inch Tee -- 75 pc",
+      "item_text": "uPVC half inch Tee",
+      "qty_written": "75 pc",
+      "polygon": [
+        [
+          223,
+          414
+        ],
+        [
+          670,
+          402
+        ],
+        [
+          672,
+          453
+        ],
+        [
+          224,
+          464
+        ]
+      ]
+    },
+    {
+      "sku": "CP-BELB-20",
+      "quantity": 120.0,
+      "unit": "piece",
+      "text": "(4) 10 dozen  3/4 CPVC brass elbo",
+      "item_text": "3/4 CPVC brass elbo",
+      "qty_written": "10 dozen",
+      "polygon": [
+        [
+          248,
+          464
+        ],
+        [
+          726,
+          451
+        ],
+        [
+          728,
+          490
+        ],
+        [
+          249,
+          502
+        ]
+      ]
+    },
+    {
+      "sku": "CP-FTA-32",
+      "quantity": 25.0,
+      "unit": "piece",
+      "text": "(5) qty 25  cpvc FTA 1 1/4",
+      "item_text": "cpvc FTA 1 1/4",
+      "qty_written": "qty 25",
+      "polygon": [
+        [
+          220,
+          496
+        ],
+        [
+          600,
+          486
+        ],
+        [
+          603,
+          540
+        ],
+        [
+          222,
+          549
+        ]
+      ]
+    },
+    {
+      "sku": "CP-ELB90-40",
+      "quantity": 150.0,
+      "unit": "piece",
+      "text": "(6) Cpvc elbo 1-1/2\" : 150 nag",
+      "item_text": "Cpvc elbo 1-1/2\"",
+      "qty_written": "150 nag",
+      "polygon": [
+        [
+          229,
+          536
+        ],
+        [
+          632,
+          527
+        ],
+        [
+          634,
+          582
+        ],
+        [
+          231,
+          591
+        ]
+      ]
+    }
+  ],
+  "struck_lines": [],
+  "notes": ""
+}

@@ -1,0 +1,178 @@
+{
+  "id": "syn_016",
+  "image": "syn_016.jpg",
+  "source": "synthetic",
+  "difficulty": "medium",
+  "dealer_code": "DLR-019",
+  "dealer_name_written": "Prakash Plumbing Mart",
+  "font": "Kalam-Regular",
+  "effects": {
+    "tilt": 0.06,
+    "rotation_deg": 0.1,
+    "quarter_turns": 0,
+    "blur_sigma": 0.63,
+    "noise": 6,
+    "jpeg_quality": 78,
+    "shadow": 0.3
+  },
+  "lines": [
+    {
+      "sku": "UP-FTA-32",
+      "quantity": 60.0,
+      "unit": "piece",
+      "text": "(1) Sava inch pvc F.T.A -- 5 doz",
+      "item_text": "Sava inch pvc F.T.A",
+      "qty_written": "5 doz",
+      "polygon": [
+        [
+          178,
+          402
+        ],
+        [
+          617,
+          426
+        ],
+        [
+          620,
+          471
+        ],
+        [
+          181,
+          448
+        ]
+      ]
+    },
+    {
+      "sku": "SWR-PIPE-A-110-6M",
+      "quantity": 50.0,
+      "unit": "length",
+      "text": "(2) 50 lengths  SWR pipe 110mm typ-A 6mtr",
+      "item_text": "SWR pipe 110mm typ-A 6mtr",
+      "qty_written": "50 lengths",
+      "polygon": [
+        [
+          207,
+          450
+        ],
+        [
+          802,
+          482
+        ],
+        [
+          804,
+          528
+        ],
+        [
+          210,
+          499
+        ]
+      ]
+    },
+    {
+      "sku": "UP-PIPE-SCH80-80",
+      "quantity": 4.0,
+      "unit": "length",
+      "text": "(3) UPVC paip 3\" SCH80 : 24 mtrs",
+      "item_text": "UPVC paip 3\" SCH80",
+      "qty_written": "24 mtrs",
+      "polygon": [
+        [
+          219,
+          498
+        ],
+        [
+          698,
+          521
+        ],
+        [
+          700,
+          567
+        ],
+        [
+          222,
+          545
+        ]
+      ]
+    },
+    {
+      "sku": "UP-PIPE-SCH80-15",
+      "quantity": 30.0,
+      "unit": "length",
+      "text": "(4) 1/2\" upvc pipes SCH-80 - 30 lengths",
+      "item_text": "1/2\" upvc pipes SCH-80",
+      "qty_written": "30 lengths",
+      "polygon": [
+        [
+          192,
+          543
+        ],
+        [
+          751,
+          569
+        ],
+        [
+          753,
+          619
+        ],
+        [
+          195,
+          596
+        ]
+      ]
+    },
+    {
+      "sku": "SWR-PIPE-A-75-6M",
+      "quantity": 8.0,
+      "unit": "length",
+      "text": "(5) Swr 75 type A 6m pipe : 48 meter",
+      "item_text": "Swr 75 type A 6m pipe",
+      "qty_written": "48 meter",
+      "polygon": [
+        [
+          227,
+          592
+        ],
+        [
+          750,
+          614
+        ],
+        [
+          753,
+          664
+        ],
+        [
+          230,
+          644
+        ]
+      ]
+    },
+    {
+      "sku": "CP-TEE-32",
+      "quantity": 15.0,
+      "unit": "piece",
+      "text": "(6) CPVC T 1 1/4 -- 15 pc",
+      "item_text": "CPVC T 1 1/4",
+      "qty_written": "15 pc",
+      "polygon": [
+        [
+          206,
+          638
+        ],
+        [
+          567,
+          652
+        ],
+        [
+          570,
+          696
+        ],
+        [
+          209,
+          683
+        ]
+      ]
+    }
+  ],
+  "struck_lines": [],
+  "notes": ""
+}

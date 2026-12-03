@@ -1,0 +1,54 @@
+{
+  "id": "real_007",
+  "image": "real_007.jpg",
+  "source": "real",
+  "difficulty": "real",
+  "dealer_code": "DLR-038",
+  "dealer_name_written": "Indrayani Pipes",
+  "font": "",
+  "effects": {},
+  "lines": [
+    {
+      "sku": "UP-FTA-20",
+      "quantity": 12.0,
+      "unit": "piece",
+      "text": "Upvc FTA ¾ - 12 nag",
+      "item_text": "Upvc FTA ¾",
+      "qty_written": "12 nag"
+    },
+    {
+      "sku": "SWR-PIPE-B-160-3M",
+      "quantity": 2.0,
+      "unit": "length",
+      "text": "swr 160 type B 3m pipe  2 lengths",
+      "item_text": "swr 160 type B 3m pipe",
+      "qty_written": "2 lengths"
+    },
+    {
+      "sku": "UP-UNI-20",
+      "quantity": 30.0,
+      "unit": "piece",
+      "text": "uPVC union joint 3/4 - 30 pcs",
+      "item_text": "uPVC union joint 3/4",
+      "qty_written": "30 pcs"
+    },
+    {
+      "sku": "CP-FTA-50",
+      "quantity": 50.0,
+      "unit": "piece",
+      "text": "CPVC 2 female adaptor - 50 pcs",
+      "item_text": "CPVC 2 female adaptor",
+      "qty_written": "50 pcs"
+    },
+    {
+      "sku": "CP-CAP-15",
+      "quantity": 50.0,
+      "unit": "piece",
+      "text": "50 Nos.  1/2 cpvc dhakkan",
+      "item_text": "1/2 cpvc dhakkan",
+      "qty_written": "50 Nos."
+    }
+  ],
+  "struck_lines": [],
+  "notes": "Pre-filled from the 'what to write' script. Edit if what you wrote differs."
+}

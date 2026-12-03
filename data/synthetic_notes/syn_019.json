@@ -1,0 +1,308 @@
+{
+  "id": "syn_019",
+  "image": "syn_019.jpg",
+  "source": "synthetic",
+  "difficulty": "hard",
+  "dealer_code": "DLR-034",
+  "dealer_name_written": "Anand Building Supplies",
+  "font": "ShadowsIntoLight",
+  "effects": {
+    "tilt": 0.1,
+    "rotation_deg": -8.2,
+    "quarter_turns": 0,
+    "blur_sigma": 1.36,
+    "noise": 10,
+    "jpeg_quality": 56,
+    "shadow": 0.45
+  },
+  "lines": [
+    {
+      "sku": "UP-FTA-15",
+      "quantity": 5.0,
+      "unit": "piece",
+      "text": "1. uPVC female adaptor 1/2\" : 5 Nos.",
+      "item_text": "uPVC female adaptor 1/2\"",
+      "qty_written": "5 Nos.",
+      "polygon": [
+        [
+          229,
+          513
+        ],
+        [
+          758,
+          495
+        ],
+        [
+          772,
+          561
+        ],
+        [
+          245,
+          585
+        ]
+      ]
+    },
+    {
+      "sku": "TNK-LOFT-500",
+      "quantity": 1.0,
+      "unit": "piece",
+      "text": "2. LOFT TANK 500 LITRE  1 no",
+      "item_text": "LOFT TANK 500 LITRE",
+      "qty_written": "1 no",
+      "polygon": [
+        [
+          230,
+          574
+        ],
+        [
+          711,
+          554
+        ],
+        [
+          720,
+          600
+        ],
+        [
+          240,
+          624
+        ]
+      ]
+    },
+    {
+      "sku": "CP-FTA-50",
+      "quantity": 75.0,
+      "unit": "piece",
+      "text": "3. Cpvc 2\" F.T.A - 75 nag",
+      "item_text": "Cpvc 2\" F.T.A",
+      "qty_written": "75 nag",
+      "polygon": [
+        [
+          252,
+          635
+        ],
+        [
+          664,
+          614
+        ],
+        [
+          678,
+          683
+        ],
+        [
+          268,
+          709
+        ]
+      ]
+    },
+    {
+      "sku": "CP-PIPE-SDR135-50",
+      "quantity": 30.0,
+      "unit": "length",
+      "text": "4. 2 Cpvc pipe SDR-13.5 -- 6 bndl",
+      "item_text": "2 Cpvc pipe SDR-13.5",
+      "qty_written": "6 bndl",
+      "polygon": [
+        [
+          267,
+          696
+        ],
+        [
+          795,
+          664
+        ],
+        [
+          807,
+          718
+        ],
+        [
+          280,
+          755
+        ]
+      ]
+    },
+    {
+      "sku": "CP-RED-20X15",
+      "quantity": 24.0,
+      "unit": "piece",
+      "text": "5. 2 dozen  C.P.V.C 3/4x1/2 reducing socket",
+      "item_text": "C.P.V.C 3/4x1/2 reducing socket",
+      "qty_written": "2 dozen",
+      "polygon": [
+        [
+          269,
+          758
+        ],
+        [
+          922,
+          712
+        ],
+        [
+          935,
+          779
+        ],
+        [
+          285,
+          832
+        ]
+      ]
+    },
+    {
+      "sku": "UP-PRS-6K-75",
+      "quantity": 5.0,
+      "unit": "length",
+      "text": "6. Pressure 75mm pipe 6kg - 5 nos",
+      "item_text": "Pressure 75mm pipe 6kg",
+      "qty_written": "5 nos",
+      "polygon": [
+        [
+          311,
+          816
+        ],
+        [
+          865,
+          772
+        ],
+        [
+          878,
+          834
+        ],
+        [
+          326,
+          884
+        ]
+      ]
+    },
+    {
+      "sku": "CP-RED-40X32",
+      "quantity": 200.0,
+      "unit": "piece",
+      "text": "7. 40mm by 32mm CPVC reducing socket  200 nag",
+      "item_text": "40mm by 32mm CPVC reducing socket",
+      "qty_written": "200 nag",
+      "polygon": [
+        [
+          297,
+          879
+        ],
+        [
+          988,
+          818
+        ],
+        [
+          1001,
+          886
+        ],
+        [
+          313,
+          954
+        ]
+      ]
+    },
+    {
+      "sku": "SWR-CLIP-75",
+      "quantity": 15.0,
+      "unit": "piece",
+      "text": "8. SWR clip 75mm - 15 pcs",
+      "item_text": "SWR clip 75mm",
+      "qty_written": "15 pcs",
+      "polygon": [
+        [
+          321,
+          938
+        ],
+        [
+          758,
+          896
+        ],
+        [
+          769,
+          947
+        ],
+        [
+          333,
+          993
+        ]
+      ]
+    },
+    {
+      "sku": "UP-MTA-20",
+      "quantity": 25.0,
+      "unit": "piece",
+      "text": "9. 25 nos  UPVC pona inch MTA",
+      "item_text": "UPVC pona inch MTA",
+      "qty_written": "25 nos",
+      "polygon": [
+        [
+          327,
+          999
+        ],
+        [
+          847,
+          944
+        ],
+        [
+          860,
+          1003
+        ],
+        [
+          341,
+          1063
+        ]
+      ]
+    },
+    {
+      "sku": "UP-CPL-15",
+      "quantity": 36.0,
+      "unit": "piece",
+      "text": "10. uPVC 1/2 jod : 3 doz",
+      "item_text": "uPVC 1/2 jod",
+      "qty_written": "3 doz",
+      "polygon": [
+        [
+          344,
+          1059
+        ],
+        [
+          707,
+          1017
+        ],
+        [
+          718,
+          1071
+        ],
+        [
+          357,
+          1116
+        ]
+      ]
+    },
+    {
+      "sku": "UP-TCON-25",
+      "quantity": 40.0,
+      "unit": "piece",
+      "text": "11. UPVC 1 INCH TNAKI CONNECTOR  40 pc",
+      "item_text": "UPVC 1 INCH TNAKI CONNECTOR",
+      "qty_written": "40 pc",
+      "polygon": [
+        [
+          363,
+          1118
+        ],
+        [
+          965,
+          1043
+        ],
+        [
+          976,
+          1098
+        ],
+        [
+          376,
+          1179
+        ]
+      ]
+    }
+  ],
+  "struck_lines": [],
+  "notes": ""
+}

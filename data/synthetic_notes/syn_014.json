@@ -1,0 +1,278 @@
+{
+  "id": "syn_014",
+  "image": "syn_014.jpg",
+  "source": "synthetic",
+  "difficulty": "medium",
+  "dealer_code": "DLR-021",
+  "dealer_name_written": "Prakash House",
+  "font": "NanumPenScript-Regular",
+  "effects": {
+    "tilt": 0.06,
+    "rotation_deg": 4.8,
+    "quarter_turns": 0,
+    "blur_sigma": 0.68,
+    "noise": 6,
+    "jpeg_quality": 83,
+    "shadow": 0.3
+  },
+  "lines": [
+    {
+      "sku": "TNK-4L-2000",
+      "quantity": 1.0,
+      "unit": "piece",
+      "text": "qty 1  tank 2000L 4 layer",
+      "item_text": "tank 2000L 4 layer",
+      "qty_written": "qty 1",
+      "polygon": [
+        [
+          267,
+          518
+        ],
+        [
+          634,
+          562
+        ],
+        [
+          630,
+          606
+        ],
+        [
+          264,
+          559
+        ]
+      ]
+    },
+    {
+      "sku": "UP-PRS-4K-140",
+      "quantity": 6.0,
+      "unit": "length",
+      "text": "140mm pipe 4kg : 6 pcs",
+      "item_text": "140mm pipe 4kg",
+      "qty_written": "6 pcs",
+      "polygon": [
+        [
+          253,
+          575
+        ],
+        [
+          592,
+          619
+        ],
+        [
+          588,
+          666
+        ],
+        [
+          249,
+          620
+        ]
+      ]
+    },
+    {
+      "sku": "UP-UNI-25",
+      "quantity": 25.0,
+      "unit": "piece",
+      "text": "1 uPVC union joint -- 25 pc",
+      "item_text": "1 uPVC union joint",
+      "qty_written": "25 pc",
+      "polygon": [
+        [
+          221,
+          629
+        ],
+        [
+          615,
+          684
+        ],
+        [
+          612,
+          724
+        ],
+        [
+          218,
+          667
+        ]
+      ]
+    },
+    {
+      "sku": "UP-PRS-6K-75",
+      "quantity": 15.0,
+      "unit": "length",
+      "text": "pressure pipe 75mm 6kg : 15 nos",
+      "item_text": "pressure pipe 75mm 6kg",
+      "qty_written": "15 nos",
+      "polygon": [
+        [
+          220,
+          687
+        ],
+        [
+          686,
+          756
+        ],
+        [
+          682,
+          801
+        ],
+        [
+          217,
+          729
+        ]
+      ]
+    },
+    {
+      "sku": "CP-RED-20X15",
+      "quantity": 20.0,
+      "unit": "piece",
+      "text": "CPVC reducer 3/4\" by 1/2\" - 20 nag",
+      "item_text": "CPVC reducer 3/4\" by 1/2\"",
+      "qty_written": "20 nag",
+      "polygon": [
+        [
+          214,
+          744
+        ],
+        [
+          705,
+          821
+        ],
+        [
+          700,
+          870
+        ],
+        [
+          211,
+          789
+        ]
+      ]
+    },
+    {
+      "sku": "CP-CAP-50",
+      "quantity": 20.0,
+      "unit": "piece",
+      "text": "Cpvc 2 end cap = 20 pc",
+      "item_text": "Cpvc 2 end cap",
+      "qty_written": "20 pc",
+      "polygon": [
+        [
+          215,
+          801
+        ],
+        [
+          540,
+          855
+        ],
+        [
+          537,
+          895
+        ],
+        [
+          212,
+          839
+        ]
+      ]
+    },
+    {
+      "sku": "UP-UNI-15",
+      "quantity": 60.0,
+      "unit": "piece",
+      "text": "upvc 1/2\" union joint : 5 dozen",
+      "item_text": "upvc 1/2\" union joint",
+      "qty_written": "5 dozen",
+      "polygon": [
+        [
+          242,
+          864
+        ],
+        [
+          702,
+          944
+        ],
+        [
+          698,
+          987
+        ],
+        [
+          239,
+          904
+        ]
+      ]
+    },
+    {
+      "sku": "UP-TEE-40",
+      "quantity": 30.0,
+      "unit": "piece",
+      "text": "UPVC 1.5 inch tee = 30 Nos.",
+      "item_text": "UPVC 1.5 inch tee",
+      "qty_written": "30 Nos.",
+      "polygon": [
+        [
+          207,
+          915
+        ],
+        [
+          581,
+          984
+        ],
+        [
+          578,
+          1020
+        ],
+        [
+          204,
+          949
+        ]
+      ]
+    },
+    {
+      "sku": "UP-PIPE-SCH40-40",
+      "quantity": 12.0,
+      "unit": "length",
+      "text": "upvc pipe 1 1/2 sch-40 : 72 m",
+      "item_text": "upvc pipe 1 1/2 sch-40",
+      "qty_written": "72 m",
+      "polygon": [
+        [
+          204,
+          1028
+        ],
+        [
+          613,
+          1111
+        ],
+        [
+          609,
+          1146
+        ],
+        [
+          201,
+          1062
+        ]
+      ]
+    }
+  ],
+  "struck_lines": [
+    {
+      "text": "CPVC brass male adaptor 3/4\" - 200 pc",
+      "polygon": [
+        [
+          205,
+          972
+        ],
+        [
+          753,
+          1078
+        ],
+        [
+          749,
+          1124
+        ],
+        [
+          202,
+          1015
+        ]
+      ]
+    }
+  ],
+  "notes": ""
+}

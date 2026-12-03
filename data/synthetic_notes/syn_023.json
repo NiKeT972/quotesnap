@@ -1,0 +1,304 @@
+{
+  "id": "syn_023",
+  "image": "syn_023.jpg",
+  "source": "synthetic",
+  "difficulty": "hard",
+  "dealer_code": "DLR-041",
+  "dealer_name_written": "Sangam Plumbing Mart",
+  "font": "Kalam-Regular",
+  "effects": {
+    "tilt": 0.1,
+    "rotation_deg": 2.2,
+    "quarter_turns": 1,
+    "blur_sigma": 1.31,
+    "noise": 10,
+    "jpeg_quality": 65,
+    "shadow": 0.45
+  },
+  "lines": [
+    {
+      "sku": "UP-RED-50X40",
+      "quantity": 20.0,
+      "unit": "piece",
+      "text": "- U.P.V.C 2 by 1 1/2 reducer socket  20 pcs",
+      "item_text": "U.P.V.C 2 by 1 1/2 reducer socket",
+      "qty_written": "20 pcs",
+      "polygon": [
+        [
+          1174,
+          324
+        ],
+        [
+          1125,
+          1059
+        ],
+        [
+          1061,
+          1057
+        ],
+        [
+          1100,
+          321
+        ]
+      ]
+    },
+    {
+      "sku": "CP-UNI-50",
+      "quantity": 15.0,
+      "unit": "piece",
+      "text": "- C.P.V.C 2\" union = 15 nos",
+      "item_text": "C.P.V.C 2\" union",
+      "qty_written": "15 nos",
+      "polygon": [
+        [
+          1108,
+          310
+        ],
+        [
+          1080,
+          816
+        ],
+        [
+          1028,
+          814
+        ],
+        [
+          1051,
+          308
+        ]
+      ]
+    },
+    {
+      "sku": "CP-ELB90-20",
+      "quantity": 15.0,
+      "unit": "piece",
+      "text": "- 15 Nos.  Cpvc ¾ 90° elbow",
+      "item_text": "Cpvc ¾ 90° elbow",
+      "qty_written": "15 Nos.",
+      "polygon": [
+        [
+          1053,
+          317
+        ],
+        [
+          1030,
+          823
+        ],
+        [
+          978,
+          820
+        ],
+        [
+          996,
+          315
+        ]
+      ]
+    },
+    {
+      "sku": "UP-TCON-50",
+      "quantity": 50.0,
+      "unit": "piece",
+      "text": "- DO INCH UPVC TANKI CONNECTOR = 50 no",
+      "item_text": "DO INCH UPVC TANKI CONNECTOR",
+      "qty_written": "50 no",
+      "polygon": [
+        [
+          1003,
+          318
+        ],
+        [
+          975,
+          1096
+        ],
+        [
+          921,
+          1094
+        ],
+        [
+          941,
+          316
+        ]
+      ]
+    },
+    {
+      "sku": "CP-RTEE-25X20",
+      "quantity": 50.0,
+      "unit": "piece",
+      "text": "- 50 Nos.  Cpvc reducing tee 25mm X 20mm",
+      "item_text": "Cpvc reducing tee 25mm X 20mm",
+      "qty_written": "50 Nos.",
+      "polygon": [
+        [
+          890,
+          313
+        ],
+        [
+          878,
+          1074
+        ],
+        [
+          828,
+          1072
+        ],
+        [
+          833,
+          311
+        ]
+      ]
+    },
+    {
+      "sku": "CP-CPL-25",
+      "quantity": 20.0,
+      "unit": "piece",
+      "text": "- Cpvc sockte 1 - 20 pc",
+      "item_text": "Cpvc sockte 1",
+      "qty_written": "20 pc",
+      "polygon": [
+        [
+          833,
+          349
+        ],
+        [
+          831,
+          770
+        ],
+        [
+          781,
+          768
+        ],
+        [
+          779,
+          347
+        ]
+      ]
+    },
+    {
+      "sku": "SC-CPVC-50",
+      "quantity": 24.0,
+      "unit": "piece",
+      "text": "- 50ml CPVC solvent - 24 nag",
+      "item_text": "50ml CPVC solvent",
+      "qty_written": "24 nag",
+      "polygon": [
+        [
+          781,
+          300
+        ],
+        [
+          782,
+          844
+        ],
+        [
+          732,
+          842
+        ],
+        [
+          725,
+          298
+        ]
+      ]
+    },
+    {
+      "sku": "CP-ELB45-40",
+      "quantity": 100.0,
+      "unit": "piece",
+      "text": "- 100 pc  Cpvc elbow 45 1-1/2\"",
+      "item_text": "Cpvc elbow 45 1-1/2\"",
+      "qty_written": "100 pc",
+      "polygon": [
+        [
+          731,
+          305
+        ],
+        [
+          737,
+          844
+        ],
+        [
+          681,
+          842
+        ],
+        [
+          669,
+          303
+        ]
+      ]
+    },
+    {
+      "sku": "CP-FTA-25",
+      "quantity": 30.0,
+      "unit": "piece",
+      "text": "- CPVC F.T.A 1 inch -- 30 no",
+      "item_text": "CPVC F.T.A 1 inch",
+      "qty_written": "30 no",
+      "polygon": [
+        [
+          666,
+          291
+        ],
+        [
+          678,
+          814
+        ],
+        [
+          635,
+          812
+        ],
+        [
+          618,
+          289
+        ]
+      ]
+    },
+    {
+      "sku": "CP-ELB45-32",
+      "quantity": 75.0,
+      "unit": "piece",
+      "text": "- CPVC 45 elbo 1 1/4 - 75 Nos.",
+      "item_text": "CPVC 45 elbo 1 1/4",
+      "qty_written": "75 Nos.",
+      "polygon": [
+        [
+          616,
+          289
+        ],
+        [
+          634,
+          862
+        ],
+        [
+          586,
+          860
+        ],
+        [
+          562,
+          287
+        ]
+      ]
+    }
+  ],
+  "struck_lines": [
+    {
+      "text": "Loft taaki 500 lit - 6 nag",
+      "polygon": [
+        [
+          946,
+          304
+        ],
+        [
+          934,
+          762
+        ],
+        [
+          880,
+          760
+        ],
+        [
+          887,
+          302
+        ]
+      ]
+    }
+  ],
+  "notes": ""
+}

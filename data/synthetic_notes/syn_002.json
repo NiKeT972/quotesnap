@@ -1,0 +1,178 @@
+{
+  "id": "syn_002",
+  "image": "syn_002.jpg",
+  "source": "synthetic",
+  "difficulty": "easy",
+  "dealer_code": "DLR-025",
+  "dealer_name_written": "Kaveri Pipe Agencies",
+  "font": "Kalam-Regular",
+  "effects": {
+    "tilt": 0.03,
+    "rotation_deg": 1.0,
+    "quarter_turns": 0,
+    "blur_sigma": 0.03,
+    "noise": 3,
+    "jpeg_quality": 91,
+    "shadow": 0.15
+  },
+  "lines": [
+    {
+      "sku": "UP-MTA-15",
+      "quantity": 120.0,
+      "unit": "piece",
+      "text": "- 120 pc  UPVC MTA 1/2",
+      "item_text": "UPVC MTA 1/2",
+      "qty_written": "120 pc",
+      "polygon": [
+        [
+          240,
+          393
+        ],
+        [
+          626,
+          405
+        ],
+        [
+          625,
+          451
+        ],
+        [
+          239,
+          438
+        ]
+      ]
+    },
+    {
+      "sku": "UP-RED-32X25",
+      "quantity": 10.0,
+      "unit": "piece",
+      "text": "- 1 1/4 X 1 U.P.V.C reducer = 10 no",
+      "item_text": "1 1/4 X 1 U.P.V.C reducer",
+      "qty_written": "10 no",
+      "polygon": [
+        [
+          264,
+          440
+        ],
+        [
+          814,
+          459
+        ],
+        [
+          813,
+          504
+        ],
+        [
+          263,
+          485
+        ]
+      ]
+    },
+    {
+      "sku": "UP-PRS-4K-90",
+      "quantity": 20.0,
+      "unit": "length",
+      "text": "- pressure 90mm pipe 4 kg : 120 m",
+      "item_text": "pressure 90mm pipe 4 kg",
+      "qty_written": "120 m",
+      "polygon": [
+        [
+          234,
+          480
+        ],
+        [
+          804,
+          500
+        ],
+        [
+          803,
+          553
+        ],
+        [
+          233,
+          532
+        ]
+      ]
+    },
+    {
+      "sku": "UP-PRS-10K-63",
+      "quantity": 2.0,
+      "unit": "length",
+      "text": "- Agri 63mm pipe 10kg - 2 len",
+      "item_text": "Agri 63mm pipe 10kg",
+      "qty_written": "2 len",
+      "polygon": [
+        [
+          239,
+          527
+        ],
+        [
+          731,
+          545
+        ],
+        [
+          729,
+          596
+        ],
+        [
+          239,
+          577
+        ]
+      ]
+    },
+    {
+      "sku": "UP-UNI-50",
+      "quantity": 5.0,
+      "unit": "piece",
+      "text": "- uPVC union 2 -- 5 Nos.",
+      "item_text": "uPVC union 2",
+      "qty_written": "5 Nos.",
+      "polygon": [
+        [
+          257,
+          582
+        ],
+        [
+          661,
+          598
+        ],
+        [
+          660,
+          636
+        ],
+        [
+          256,
+          620
+        ]
+      ]
+    },
+    {
+      "sku": "UP-PIPE-SCH40-32",
+      "quantity": 5.0,
+      "unit": "length",
+      "text": "- PVC PIPES 1 1/4 SCH 40 = 30 mtr",
+      "item_text": "PVC PIPES 1 1/4 SCH 40",
+      "qty_written": "30 mtr",
+      "polygon": [
+        [
+          241,
+          623
+        ],
+        [
+          812,
+          646
+        ],
+        [
+          811,
+          689
+        ],
+        [
+          240,
+          666
+        ]
+      ]
+    }
+  ],
+  "struck_lines": [],
+  "notes": ""
+}

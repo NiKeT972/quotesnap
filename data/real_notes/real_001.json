@@ -1,0 +1,54 @@
+{
+  "id": "real_001",
+  "image": "real_001.jpg",
+  "source": "real",
+  "difficulty": "real",
+  "dealer_code": "DLR-017",
+  "dealer_name_written": "Shubham Plumbing Mart",
+  "font": "",
+  "effects": {},
+  "lines": [
+    {
+      "sku": "CP-ELB90-15",
+      "quantity": 40.0,
+      "unit": "piece",
+      "text": "1/2 INCH CPVC ELBOW -- qty 40",
+      "item_text": "1/2 INCH CPVC ELBOW",
+      "qty_written": "qty 40"
+    },
+    {
+      "sku": "CP-PIPE-SDR135-40",
+      "quantity": 12.0,
+      "unit": "length",
+      "text": "Cpvc 1.5 inch SDR13.5 paip : 12 lengths",
+      "item_text": "Cpvc 1.5 inch SDR13.5 paip",
+      "qty_written": "12 lengths"
+    },
+    {
+      "sku": "SC-CPVC-100",
+      "quantity": 12.0,
+      "unit": "piece",
+      "text": "CPVC solution 100ml = 12 pc",
+      "item_text": "CPVC solution 100ml",
+      "qty_written": "12 pc"
+    },
+    {
+      "sku": "UP-UNI-40",
+      "quantity": 15.0,
+      "unit": "piece",
+      "text": "pvc union joint 1-1/2\" -- 15 pc",
+      "item_text": "pvc union joint 1-1/2\"",
+      "qty_written": "15 pc"
+    },
+    {
+      "sku": "UP-PIPE-SCH80-15",
+      "quantity": 10.0,
+      "unit": "length",
+      "text": "uPVC paip 1/2\" SCH-80 = 60 mtrs",
+      "item_text": "uPVC paip 1/2\" SCH-80",
+      "qty_written": "60 mtrs"
+    }
+  ],
+  "struck_lines": [],
+  "notes": "Pre-filled from the 'what to write' script. Edit if what you wrote differs."
+}

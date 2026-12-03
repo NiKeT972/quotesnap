@@ -1,0 +1,304 @@
+{
+  "id": "syn_025",
+  "image": "syn_025.jpg",
+  "source": "synthetic",
+  "difficulty": "hard",
+  "dealer_code": "DLR-040",
+  "dealer_name_written": "Tapti Traders",
+  "font": "IndieFlower-Regular",
+  "effects": {
+    "tilt": 0.1,
+    "rotation_deg": 1.3,
+    "quarter_turns": 0,
+    "blur_sigma": 1.01,
+    "noise": 10,
+    "jpeg_quality": 50,
+    "shadow": 0.45
+  },
+  "lines": [
+    {
+      "sku": "UP-CAP-32",
+      "quantity": 75.0,
+      "unit": "piece",
+      "text": "(1) Pvc end cap 1¼ = 75 pc",
+      "item_text": "Pvc end cap 1¼",
+      "qty_written": "75 pc",
+      "polygon": [
+        [
+          226,
+          364
+        ],
+        [
+          564,
+          363
+        ],
+        [
+          565,
+          415
+        ],
+        [
+          224,
+          414
+        ]
+      ]
+    },
+    {
+      "sku": "UP-CAP-15",
+      "quantity": 36.0,
+      "unit": "piece",
+      "text": "(2) UPVC 1/2 dhakkan - 36 pcs",
+      "item_text": "UPVC 1/2 dhakkan",
+      "qty_written": "36 pcs",
+      "polygon": [
+        [
+          219,
+          417
+        ],
+        [
+          617,
+          418
+        ],
+        [
+          619,
+          475
+        ],
+        [
+          217,
+          474
+        ]
+      ]
+    },
+    {
+      "sku": "CP-FTA-15",
+      "quantity": 75.0,
+      "unit": "piece",
+      "text": "(3) C.P.V.C FTA half inch = 75 nag",
+      "item_text": "C.P.V.C FTA half inch",
+      "qty_written": "75 nag",
+      "polygon": [
+        [
+          243,
+          526
+        ],
+        [
+          688,
+          530
+        ],
+        [
+          690,
+          591
+        ],
+        [
+          241,
+          586
+        ]
+      ]
+    },
+    {
+      "sku": "UP-FTA-32",
+      "quantity": 15.0,
+      "unit": "piece",
+      "text": "(4) 1 1/4 UPVC F.T.A : 15 pc",
+      "item_text": "1 1/4 UPVC F.T.A",
+      "qty_written": "15 pc",
+      "polygon": [
+        [
+          246,
+          583
+        ],
+        [
+          599,
+          586
+        ],
+        [
+          601,
+          648
+        ],
+        [
+          244,
+          643
+        ]
+      ]
+    },
+    {
+      "sku": "CP-ELB45-25",
+      "quantity": 25.0,
+      "unit": "piece",
+      "text": "(5) 25mm C.P.V.C elbow 45 : 25 no",
+      "item_text": "25mm C.P.V.C elbow 45",
+      "qty_written": "25 no",
+      "polygon": [
+        [
+          210,
+          639
+        ],
+        [
+          666,
+          646
+        ],
+        [
+          668,
+          698
+        ],
+        [
+          208,
+          691
+        ]
+      ]
+    },
+    {
+      "sku": "UP-PRS-10K-90",
+      "quantity": 5.0,
+      "unit": "length",
+      "text": "(6) pipe 90 10kg -- 5 nos",
+      "item_text": "pipe 90 10kg",
+      "qty_written": "5 nos",
+      "polygon": [
+        [
+          211,
+          698
+        ],
+        [
+          535,
+          703
+        ],
+        [
+          536,
+          759
+        ],
+        [
+          209,
+          753
+        ]
+      ]
+    },
+    {
+      "sku": "TNK-3L-300",
+      "quantity": 2.0,
+      "unit": "piece",
+      "text": "(7) TANK 300LITRE 3 LAYER -- 2 nos",
+      "item_text": "TANK 300LITRE 3 LAYER",
+      "qty_written": "2 nos",
+      "polygon": [
+        [
+          219,
+          758
+        ],
+        [
+          715,
+          767
+        ],
+        [
+          718,
+          826
+        ],
+        [
+          217,
+          815
+        ]
+      ]
+    },
+    {
+      "sku": "UP-ELB90-50",
+      "quantity": 25.0,
+      "unit": "piece",
+      "text": "(8) upvc 50mm elbow 90  qty 25",
+      "item_text": "upvc 50mm elbow 90",
+      "qty_written": "qty 25",
+      "polygon": [
+        [
+          208,
+          818
+        ],
+        [
+          653,
+          828
+        ],
+        [
+          656,
+          895
+        ],
+        [
+          206,
+          883
+        ]
+      ]
+    },
+    {
+      "sku": "CP-CPL-32",
+      "quantity": 12.0,
+      "unit": "piece",
+      "text": "(9) Cpvc 1 1/4 jod - 1 dozen",
+      "item_text": "Cpvc 1 1/4 jod",
+      "qty_written": "1 dozen",
+      "polygon": [
+        [
+          208,
+          880
+        ],
+        [
+          567,
+          889
+        ],
+        [
+          569,
+          954
+        ],
+        [
+          206,
+          943
+        ]
+      ]
+    },
+    {
+      "sku": "CP-FTA-20",
+      "quantity": 5.0,
+      "unit": "piece",
+      "text": "(10) Cpvc 20mm female addaptor : 5 nag",
+      "item_text": "Cpvc 20mm female addaptor",
+      "qty_written": "5 nag",
+      "polygon": [
+        [
+          198,
+          943
+        ],
+        [
+          777,
+          960
+        ],
+        [
+          782,
+          1048
+        ],
+        [
+          195,
+          1028
+        ]
+      ]
+    }
+  ],
+  "struck_lines": [
+    {
+      "text": "CPVC ek inch jod - 20 nos",
+      "polygon": [
+        [
+          226,
+          471
+        ],
+        [
+          550,
+          473
+        ],
+        [
+          552,
+          536
+        ],
+        [
+          224,
+          533
+        ]
+      ]
+    }
+  ],
+  "notes": ""
+}

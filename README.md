@@ -30,6 +30,12 @@ Then open http://localhost:8000. The first run takes a few minutes to install pa
 
 Optional: put a free Groq API key in `.env` (`GROQ_API_KEY=...`) to switch on vision extraction.
 
+## Test data
+
+- `data/synthetic_notes/`: 25 generated handwritten-order photos (7 open-licence handwriting fonts, typos,
+  Hindi/Marathi trade words, crossed-out lines, tilt/shadow/blur/JPEG noise) with line-level ground truth.
+- `data/real_notes/`: labels for 15 real handwritten photos (the photos stay on the owner's machine).
+
 ## Tests
 
 ```bash

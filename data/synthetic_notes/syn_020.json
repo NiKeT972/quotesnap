@@ -1,0 +1,330 @@
+{
+  "id": "syn_020",
+  "image": "syn_020.jpg",
+  "source": "synthetic",
+  "difficulty": "hard",
+  "dealer_code": "DLR-047",
+  "dealer_name_written": "Sangam Water Solutions",
+  "font": "ArchitectsDaughter-Regular",
+  "effects": {
+    "tilt": 0.1,
+    "rotation_deg": -3.0,
+    "quarter_turns": 0,
+    "blur_sigma": 0.92,
+    "noise": 10,
+    "jpeg_quality": 47,
+    "shadow": 0.45
+  },
+  "lines": [
+    {
+      "sku": "CP-MTA-25",
+      "quantity": 60.0,
+      "unit": "piece",
+      "text": "- 1 inch cpvc MTA  5 dozen",
+      "item_text": "1 inch cpvc MTA",
+      "qty_written": "5 dozen",
+      "polygon": [
+        [
+          195,
+          389
+        ],
+        [
+          531,
+          329
+        ],
+        [
+          533,
+          370
+        ],
+        [
+          197,
+          428
+        ]
+      ]
+    },
+    {
+      "sku": "CP-ELB90-50",
+      "quantity": 10.0,
+      "unit": "piece",
+      "text": "- CPVC 50mm 90° elbow -- 10 nag",
+      "item_text": "CPVC 50mm 90° elbow",
+      "qty_written": "10 nag",
+      "polygon": [
+        [
+          166,
+          429
+        ],
+        [
+          580,
+          358
+        ],
+        [
+          583,
+          407
+        ],
+        [
+          168,
+          474
+        ]
+      ]
+    },
+    {
+      "sku": "SWR-PIPE-B-75-3M",
+      "quantity": 10.0,
+      "unit": "length",
+      "text": "- SWR pipe 75mm (B) 3 mtr - 10 pipes",
+      "item_text": "SWR pipe 75mm (B) 3 mtr",
+      "qty_written": "10 pipes",
+      "polygon": [
+        [
+          164,
+          464
+        ],
+        [
+          625,
+          388
+        ],
+        [
+          628,
+          435
+        ],
+        [
+          166,
+          506
+        ]
+      ]
+    },
+    {
+      "sku": "CP-TEE-50",
+      "quantity": 200.0,
+      "unit": "piece",
+      "text": "- CPVC do inch tee joint = 200 no",
+      "item_text": "CPVC do inch tee joint",
+      "qty_written": "200 no",
+      "polygon": [
+        [
+          190,
+          494
+        ],
+        [
+          607,
+          428
+        ],
+        [
+          609,
+          464
+        ],
+        [
+          191,
+          527
+        ]
+      ]
+    },
+    {
+      "sku": "CP-UNI-15",
+      "quantity": 50.0,
+      "unit": "piece",
+      "text": "- CPVC union joint 15mm = 50 pc",
+      "item_text": "CPVC union joint 15mm",
+      "qty_written": "50 pc",
+      "polygon": [
+        [
+          181,
+          565
+        ],
+        [
+          581,
+          508
+        ],
+        [
+          583,
+          554
+        ],
+        [
+          182,
+          608
+        ]
+      ]
+    },
+    {
+      "sku": "CP-PIPE-SDR135-50",
+      "quantity": 2.0,
+      "unit": "length",
+      "text": "- CPVC 50MM SDR 13.5 PIPES : 6 mtrs",
+      "item_text": "CPVC 50MM SDR 13.5 PIPES",
+      "qty_written": "6 mtrs",
+      "polygon": [
+        [
+          182,
+          599
+        ],
+        [
+          682,
+          531
+        ],
+        [
+          684,
+          569
+        ],
+        [
+          183,
+          633
+        ]
+      ]
+    },
+    {
+      "sku": "CP-PIPE-SDR11-15",
+      "quantity": 25.0,
+      "unit": "length",
+      "text": "- 15mm C.P.V.C pipes SDR 11 : 75 mtrs",
+      "item_text": "15mm C.P.V.C pipes SDR 11",
+      "qty_written": "75 mtrs",
+      "polygon": [
+        [
+          183,
+          634
+        ],
+        [
+          658,
+          573
+        ],
+        [
+          660,
+          610
+        ],
+        [
+          184,
+          668
+        ]
+      ]
+    },
+    {
+      "sku": "CP-ELB45-40",
+      "quantity": 10.0,
+      "unit": "piece",
+      "text": "- 40mm CPVC elbow 45 - 10 pcs",
+      "item_text": "40mm CPVC elbow 45",
+      "qty_written": "10 pcs",
+      "polygon": [
+        [
+          187,
+          668
+        ],
+        [
+          598,
+          619
+        ],
+        [
+          600,
+          658
+        ],
+        [
+          188,
+          704
+        ]
+      ]
+    },
+    {
+      "sku": "SWR-PIPE-B-160-6M",
+      "quantity": 2.0,
+      "unit": "length",
+      "text": "- SWR PIPE 160 TYP-B 6 MTR -- 2 nos",
+      "item_text": "SWR PIPE 160 TYP-B 6 MTR",
+      "qty_written": "2 nos",
+      "polygon": [
+        [
+          186,
+          703
+        ],
+        [
+          672,
+          648
+        ],
+        [
+          674,
+          688
+        ],
+        [
+          188,
+          740
+        ]
+      ]
+    },
+    {
+      "sku": "CP-MTA-20",
+      "quantity": 40.0,
+      "unit": "piece",
+      "text": "- ¾ CPVC M.T.A - 40 no",
+      "item_text": "¾ CPVC M.T.A",
+      "qty_written": "40 no",
+      "polygon": [
+        [
+          214,
+          735
+        ],
+        [
+          514,
+          704
+        ],
+        [
+          516,
+          735
+        ],
+        [
+          215,
+          765
+        ]
+      ]
+    },
+    {
+      "sku": "CP-BMTA-20",
+      "quantity": 50.0,
+      "unit": "piece",
+      "text": "- 3/4\" CPVC brass MTA -- qty 50",
+      "item_text": "3/4\" CPVC brass MTA",
+      "qty_written": "qty 50",
+      "polygon": [
+        [
+          180,
+          774
+        ],
+        [
+          596,
+          733
+        ],
+        [
+          598,
+          775
+        ],
+        [
+          182,
+          813
+        ]
+      ]
+    }
+  ],
+  "struck_lines": [
+    {
+      "text": "3/4 Cpvc F.T.A - 10 dozen",
+      "polygon": [
+        [
+          203,
+          527
+        ],
+        [
+          515,
+          480
+        ],
+        [
+          518,
+          523
+        ],
+        [
+          204,
+          567
+        ]
+      ]
+    }
+  ],
+  "notes": ""
+}

@@ -1,0 +1,178 @@
+{
+  "id": "syn_005",
+  "image": "syn_005.jpg",
+  "source": "synthetic",
+  "difficulty": "easy",
+  "dealer_code": "DLR-018",
+  "dealer_name_written": "Sarita House",
+  "font": "ShadowsIntoLight",
+  "effects": {
+    "tilt": 0.03,
+    "rotation_deg": -1.5,
+    "quarter_turns": 0,
+    "blur_sigma": 0.04,
+    "noise": 3,
+    "jpeg_quality": 85,
+    "shadow": 0.15
+  },
+  "lines": [
+    {
+      "sku": "UP-FTA-40",
+      "quantity": 50.0,
+      "unit": "piece",
+      "text": "- 1-1/2\" UPVC FTA : 50 pcs",
+      "item_text": "1-1/2\" UPVC FTA",
+      "qty_written": "50 pcs",
+      "polygon": [
+        [
+          196,
+          400
+        ],
+        [
+          505,
+          402
+        ],
+        [
+          506,
+          441
+        ],
+        [
+          197,
+          441
+        ]
+      ]
+    },
+    {
+      "sku": "SC-SWR-1000",
+      "quantity": 5.0,
+      "unit": "piece",
+      "text": "- swr solution 1 litre  5 Nos.",
+      "item_text": "swr solution 1 litre",
+      "qty_written": "5 Nos.",
+      "polygon": [
+        [
+          200,
+          446
+        ],
+        [
+          511,
+          446
+        ],
+        [
+          512,
+          482
+        ],
+        [
+          201,
+          483
+        ]
+      ]
+    },
+    {
+      "sku": "UP-PRS-6K-160",
+      "quantity": 15.0,
+      "unit": "length",
+      "text": "- 90 meter  pressure 160mm pipe 6kgf",
+      "item_text": "pressure 160mm pipe 6kgf",
+      "qty_written": "90 meter",
+      "polygon": [
+        [
+          207,
+          491
+        ],
+        [
+          637,
+          490
+        ],
+        [
+          638,
+          537
+        ],
+        [
+          209,
+          540
+        ]
+      ]
+    },
+    {
+      "sku": "CP-CAP-32",
+      "quantity": 120.0,
+      "unit": "piece",
+      "text": "- C.P.V.C end cap 1-1/4\" : 120 no",
+      "item_text": "C.P.V.C end cap 1-1/4\"",
+      "qty_written": "120 no",
+      "polygon": [
+        [
+          196,
+          537
+        ],
+        [
+          556,
+          534
+        ],
+        [
+          557,
+          577
+        ],
+        [
+          197,
+          580
+        ]
+      ]
+    },
+    {
+      "sku": "SWR-CLIP-110",
+      "quantity": 10.0,
+      "unit": "piece",
+      "text": "- 110mm SWR clip  10 no",
+      "item_text": "110mm SWR clip",
+      "qty_written": "10 no",
+      "polygon": [
+        [
+          237,
+          581
+        ],
+        [
+          509,
+          578
+        ],
+        [
+          510,
+          622
+        ],
+        [
+          239,
+          626
+        ]
+      ]
+    },
+    {
+      "sku": "UP-PIPE-SCH80-80",
+      "quantity": 20.0,
+      "unit": "length",
+      "text": "- 3 inch U.P.V.C pipes SCH80 - 120 mtr",
+      "item_text": "3 inch U.P.V.C pipes SCH80",
+      "qty_written": "120 mtr",
+      "polygon": [
+        [
+          214,
+          626
+        ],
+        [
+          654,
+          620
+        ],
+        [
+          655,
+          662
+        ],
+        [
+          216,
+          670
+        ]
+      ]
+    }
+  ],
+  "struck_lines": [],
+  "notes": ""
+}
