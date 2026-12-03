@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* Brand palette: formal dark blue and white */
+@theme {
+  --color-brand-50: #eef3fb;
+  --color-brand-100: #d7e2f5;
+  --color-brand-500: #2552a3;
+  --color-brand-700: #163a7a;
+  --color-brand-900: #0f2a5c;
+  --color-brand-950: #0a1d40;
+  --font-sans: "Inter", "Segoe UI", system-ui, sans-serif;
+}

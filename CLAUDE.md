@@ -59,14 +59,14 @@ quotesnap/
 **Windows (cmd or PowerShell):**
 ```
 run.bat                                   :: first run sets up the venv, installs packages, builds UI, starts on http://localhost:8000
-cd backend && .venv\Scripts\activate && pytest -q
+cd backend && .venv\Scripts\python -m pytest
 python eval\run_eval.py                   :: (phase 7)
 ```
 
 **macOS / Linux:**
 ```
 ./run.sh
-cd backend && source .venv/bin/activate && pytest -q
+cd backend && .venv/bin/python -m pytest
 python eval/run_eval.py
 ```
 
@@ -94,7 +94,7 @@ terminal 2 `cd frontend && npm install && npm run dev` (http://localhost:5173, p
 ## Progress
 
 - [x] **Phase 0:** `.gitignore` (first commit), `docs/REFERENCE_NOTES.md`, `CLAUDE.md`, `.env.example`, plan
-- [ ] **Phase 1:** skeleton (backend + frontend), `run.bat`/`run.sh`, product/dealer/pricing data, README stub
+- [x] **Phase 1:** skeleton (backend + frontend), `run.bat`/`run.sh`, product/dealer/pricing data, README stub
 - [ ] **Phase 2:** synthetic order-note generator + ground truth + labelling template for real photos
 - [ ] **Phase 3:** extraction (Groq vision, Gemini fallback, local OCR baseline), Pydantic validation + retry, CLI
 - [ ] **Phase 4:** catalogue matching + pricing + GST, unit tests (fractions, inch/mm, IGST vs CGST/SGST, margin floor)
@@ -104,6 +104,15 @@ terminal 2 `cd frontend && npm install && npm run dev` (http://localhost:5173, p
 - [ ] **Phase 8:** README (screenshots, Mermaid, eval table, limitations), Dockerfile (HF Spaces), Vercel deploy, resume bullets
 
 ### Notes for the next session
+
+- Phase 1 state: 247 SKUs, 50 dealers (`scripts/generate_master_data.py`, seed fixed); `config/pricing.yaml` is
+  loaded and validated by `backend/app/pricing/rules.py` (pricing engine itself is phase 4). API: `/api/health`,
+  `/api/config`, `/api/categories`, `/api/products?q=&category=`, `/api/products/{sku}`, `/api/dealers`,
+  `/api/pricing-rules`. DB is re-seeded from the CSVs on every start; learned aliases are kept.
+- UI: tabs New quote (placeholder), Catalogue (search incl. aliases), Dealers. Tailwind v4 via `@tailwindcss/vite`;
+  brand colours are in `frontend/src/index.css` (`brand-*`).
+- `run.sh`/`run.bat` reinstall pip/npm packages only when requirements.txt / package.json change, and rebuild the UI on every start.
+- Tests use `httpx` with Starlette's TestClient, which prints a deprecation warning suggesting `httpx2`. It's harmless; swapping was not done.
 
 - `_reference/` lives only on the owner's laptop (git-ignored). Summary is in `docs/REFERENCE_NOTES.md`.
 - Groq/Gemini model IDs in `.env.example` are defaults that have **not been checked yet**. The cloud session

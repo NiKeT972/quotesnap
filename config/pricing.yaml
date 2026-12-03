@@ -1,0 +1,69 @@
+# =============================================================================
+# QuoteSnap pricing rules (Aqualine Industries, fictional).
+# Prices are calculated in code from these rules. The LLM never sets a price.
+#
+# Order of application for each line:
+#   1. Start from the product's list price (data/products.csv), or a dealer special price if one exists below.
+#   2. Discounts (tier + category + quantity slab) are ADDED together, then capped at max_total_discount_pct.
+#      Special-price lines get no further discount.
+#   3. Net rate = list price x (1 - total discount), rounded as set in `rounding`.
+#   4. Margin check: (net rate - cost price) / net rate must be >= margin_floor_pct, otherwise the
+#      line is flagged and the whole quote needs manager approval.
+# GST is worked out after pricing: CGST + SGST if the dealer's state = company state, otherwise IGST.
+# =============================================================================
+
+currency: INR
+company_state_code: "27"          # Maharashtra (fictional company location)
+
+# Discount by dealer tier (percent off list price)
+tier_discount_pct:
+  Platinum: 12
+  Gold: 9
+  Silver: 6
+  Standard: 3
+
+# Extra discount by product category (percent), added to the tier discount
+category_discount_pct:
+  CPVC pipe: 4
+  uPVC pipe: 3
+  SWR pipe: 3
+  CPVC fitting: 6
+  uPVC fitting: 6
+  SWR fitting: 5
+  Valve: 2
+  Tank: 0
+  Solvent cement: 0
+
+# Quantity slabs (per line, in the product's own unit). The highest slab reached applies.
+quantity_slabs:
+  - min_qty: 50
+    extra_discount_pct: 1
+  - min_qty: 200
+    extra_discount_pct: 2.5
+  - min_qty: 500
+    extra_discount_pct: 4
+
+# Ceiling on the combined automatic discount (tier + category + slab)
+max_total_discount_pct: 20
+
+# Fixed special prices per dealer (net rate before GST). These replace the calculated rate.
+dealer_special_prices:
+  DLR-004:
+    CP-PIPE-SDR11-20: 198.00
+    CP-ELB90-20: 14.00
+  DLR-011:
+    TNK-3L-1000: 6300.00
+
+# Approval rules
+approval:
+  # Minimum margin on every line, as % of the net rate. Lower means the quote needs manager approval.
+  margin_floor_pct: 18
+  # Manual discount a salesperson may add on top of the automatic discount without approval (percent)
+  salesperson_extra_discount_limit_pct: 3
+  # Quotes above this taxable value (INR) need manager approval regardless of margin
+  max_value_without_approval: 500000
+
+rounding:
+  rate_decimals: 2            # unit rate rounded to paise
+  line_total_decimals: 2
+  grand_total: nearest_rupee  # nearest_rupee | none
