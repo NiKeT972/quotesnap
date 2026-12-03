@@ -1,0 +1,59 @@
+# ---- Reference material (never commit) ----
+_reference/
+
+# ---- Secrets ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.deps_ok
+
+# ---- Node / frontend ----
+node_modules/
+dist/
+.vite/
+npm-debug.log*
+.vercel/
+
+# ---- Runtime data (generated, can be rebuilt) ----
+*.sqlite
+*.sqlite3
+*.db
+backend/storage/
+outputs/
+data/raw/
+data/real_notes/*
+!data/real_notes/README.md
+!data/real_notes/labels_template.json
+
+# ---- Model weights / caches ----
+models/
+*.onnx
+*.pt
+*.pth
+*.bin
+*.safetensors
+.cache/
+hf_cache/
+
+# ---- OS / editors ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
