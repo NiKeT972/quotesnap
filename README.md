@@ -4,7 +4,7 @@
 
 A dealer sends a photo of a handwritten order (or an order email / PDF). QuoteSnap:
 
-1. reads image and scanned-PDF text with local OCR, and reads text PDFs and pasted emails directly;
+1. reads photos with local OCR or optional cloud vision, uses local OCR for scanned PDFs, and reads text PDFs and pasted emails directly;
 2. ranks up to three candidates per line against the 247-SKU catalogue, with size normalization and seeded aliases;
 3. prices it with deterministic rules (dealer tier, category, quantity slabs, special prices, margin floor);
 4. works out GST (CGST + SGST within the state, IGST across states) with HSN codes;
@@ -33,7 +33,13 @@ Then open http://localhost:8000. The first run takes a few minutes to install pa
 3. Select **Price reviewed order**. Download the PDF and Excel files if the quotation is ready.
 4. To enable the **Approvals** tab, set a long random `QUOTE_MANAGER_CODE` in the server environment and restart the backend. A manager enters that code, reviews the pending quote and approves it. The salesperson can then refresh the approval status and download both files.
 
-The sample screen uses a prepared transcript alongside the synthetic image. The regression test also uploads the actual image through OCR. Compare each extracted line with the original because handwritten text, crossed-out rows and PDF reading order can require corrections. Hosted demos should use fictional orders. The app stores priced quote snapshots in SQLite and keeps source documents in memory during extraction. Provider-based vision and automatic alias learning are planned.
+The sample screen uses a prepared transcript alongside the synthetic image. The regression test also uploads the actual image through OCR. Compare each extracted line with the original because handwritten text, crossed-out rows and PDF reading order can require corrections. Hosted demos should use fictional orders. The app stores priced quote snapshots in SQLite and keeps source documents in memory during extraction. Automatic alias learning is planned.
+
+### Optional vision for photos
+
+To enable cloud vision, set `GROQ_API_KEY` or `GEMINI_API_KEY` in the backend environment and restart. In `auto` mode, a photo explicitly marked for cloud processing can go to Groq first, then Gemini if configured, then local OCR. Select `EXTRACTOR=groq` or `EXTRACTOR=gemini` to use a single cloud provider, or `EXTRACTOR=local` to disable cloud processing. Photo data leaves the app only when the checkbox is selected. PDF uploads, pasted emails, and the built-in sample use the local path.
+
+The backend validates each cloud response before catalogue matching. Prices, discounts, approval limits and GST come from the same deterministic code used by local OCR. Provider requests may consume account quota.
 
 ## Test data
 

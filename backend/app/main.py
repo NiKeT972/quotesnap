@@ -55,7 +55,8 @@ def public_config():
     return {
         "company_name": settings.company_name,
         "company_state_code": get_rules().company_state_code,
-        "extractor": "local",
+        "extractor": settings.active_extractor,
+        "vision_providers": settings.vision_providers,
         "demo_mode": settings.demo_mode,
         "groq_configured": bool(settings.groq_api_key),
         "gemini_configured": bool(settings.gemini_api_key),

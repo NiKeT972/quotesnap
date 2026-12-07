@@ -23,8 +23,9 @@ from .models import Dealer, Product, Quote
 from .pricing.quote import ReviewedOrder, price_order
 from .pricing.rules import get_rules
 from .quote_exports import write_excel, write_pdf
-from .quote_input import parse_rows, read_document
+from .quote_input import parse_rows
 from .quote_matching import review_lines
+from .quote_vision import read_upload
 
 router = APIRouter(prefix="/api")
 settings = get_settings()
@@ -77,7 +78,7 @@ def _admit_upload():
 
 
 @router.post("/orders/document")
-async def extract_document(request: Request, db: Session = Depends(get_db)):
+async def extract_document(request: Request, vision: bool = False, db: Session = Depends(get_db)):
     from PIL import Image
     from pypdfium2 import PdfiumError
 
@@ -90,12 +91,15 @@ async def extract_document(request: Request, db: Session = Depends(get_db)):
         raise HTTPException(422, "Choose an order photo or PDF.")
     _admit_upload()
     try:
-        extracted = await run_in_threadpool(read_document, bytes(payload))
+        extracted, extractor, fallback = await run_in_threadpool(
+            read_upload, bytes(payload), use_vision=vision, settings=settings,
+        )
     except ValueError as error:
         raise HTTPException(422, str(error)) from error
     except (OSError, Image.DecompressionBombError, PdfiumError) as error:
         raise HTTPException(422, "The document could not be opened. Use an unlocked PDF, JPEG, PNG or WebP.") from error
-    return await run_in_threadpool(_review, db, extracted, "document")
+    reviewed = await run_in_threadpool(_review, db, extracted, "document")
+    return reviewed | {"extractor": extractor, "vision_fallback": fallback}
 
 
 def _quote_out(quote):

@@ -6,6 +6,7 @@ from __future__ import annotations
 
 from functools import lru_cache
 from pathlib import Path
+from typing import Literal
 
 from pydantic import Field
 from pydantic_settings import BaseSettings, SettingsConfigDict
@@ -23,12 +24,12 @@ class Settings(BaseSettings):
     log_level: str = "INFO"
 
     # --- extraction
-    extractor: str = "auto"  # auto | groq | gemini | local
+    extractor: Literal["auto", "groq", "gemini", "local"] = "auto"
     groq_api_key: str = ""
-    groq_vision_model: str = "meta-llama/llama-4-scout-17b-16e-instruct"
+    groq_vision_model: str = "qwen/qwen3.8-27b"
     gemini_api_key: str = ""
-    gemini_vision_model: str = "gemini-2.5-flash"
-    llm_timeout_s: int = 45
+    gemini_vision_model: str = Field("gemini-3.8-flash", pattern=r"^[a-zA-Z0-9._-]+$")
+    llm_timeout_s: int = Field(20, gt=0, le=120)
     local_ocr_engine: str = "rapidocr"
     tesseract_cmd: str = ""
 
@@ -76,20 +77,22 @@ class Settings(BaseSettings):
         return list(dict.fromkeys(extra + self.dev_origins))
 
     @property
+    def vision_providers(self) -> list[Literal["groq", "gemini"]]:
+        providers = []
+        if self.extractor in ("auto", "groq") and self.groq_api_key.strip():
+            providers.append("groq")
+        if self.extractor in ("auto", "gemini") and self.gemini_api_key.strip():
+            providers.append("gemini")
+        return providers
+
+    @property
     def active_extractor(self) -> str:
-        """Which extractor `auto` resolves to, given the keys present."""
-        if self.extractor != "auto":
-            return self.extractor
-        if self.groq_api_key:
-            return "groq"
-        if self.gemini_api_key:
-            return "gemini"
-        return "local"
+        return next(iter(self.vision_providers), "local")
 
     @property
     def demo_mode(self) -> bool:
         """True when no LLM key is configured: the app runs on local OCR only."""
-        return not (self.groq_api_key or self.gemini_api_key)
+        return not self.vision_providers
 
 
 @lru_cache

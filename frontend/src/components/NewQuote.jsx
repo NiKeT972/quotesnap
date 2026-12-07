@@ -12,6 +12,7 @@ export default function NewQuote({ config }) {
   const { data: catalogue, error: catalogueError } = useApi('/api/products?limit=500')
   const [text, setText] = useState('')
   const [file, setFile] = useState(null)
+  const [useVision, setUseVision] = useState(false)
   const [preview, setPreview] = useState(null)
   const [source, setSource] = useState(null)
   const [rows, setRows] = useState([])
@@ -20,6 +21,9 @@ export default function NewQuote({ config }) {
   const [error, setError] = useState('')
   const [quote, setQuote] = useState(null)
   const products = new Map((catalogue?.items || []).map(item => [item.sku, item]))
+  const providerLabels = { groq: 'Groq', gemini: 'Gemini' }
+  const providerNames = (config?.vision_providers || []).map(provider => providerLabels[provider])
+  const photoSelected = file && file.type !== 'application/pdf' && !/\.pdf$/i.test(file.name)
 
   useEffect(() => {
     if (!source?.file) return
@@ -44,7 +48,7 @@ export default function NewQuote({ config }) {
     void run(async () => {
       const result = mode === 'sample' ? await api('/api/orders/sample') :
         mode === 'text' ? await api('/api/orders/text', null, json({ text })) :
-          await api('/api/orders/document', null, { method: 'POST', body: file })
+          await api('/api/orders/document', { vision: photoSelected && useVision }, { method: 'POST', body: file })
       setRows(result.lines.map(line => ({
         id: crypto.randomUUID(), raw: line.raw, sku: line.selected_sku || '',
         quantity: line.selected_sku ? line.candidates[0].quantity : '', extra: '',
@@ -53,6 +57,7 @@ export default function NewQuote({ config }) {
       setDealer(result.dealer_code || '')
       setSource({ ...result, file: mode === 'document' ? file : null, text: mode === 'text' ? text : null })
       setQuote(null)
+      setUseVision(false)
     })
   }
 
@@ -92,8 +97,17 @@ export default function NewQuote({ config }) {
           <div className="space-y-2">
             <label htmlFor="order-file" className="block text-sm font-medium">Photo or PDF</label>
             <input id="order-file" className={input} type="file" accept="image/jpeg,image/png,image/webp,application/pdf"
-              disabled={busy} onChange={event => setFile(event.target.files[0] || null)} />
+              disabled={busy} onChange={event => {
+                setFile(event.target.files[0] || null)
+                setUseVision(false)
+              }} />
             <p className="text-xs text-slate-600">JPEG, PNG, WebP or PDF · up to {config?.max_upload_mb || 8} MB</p>
+            {photoSelected && providerNames.length > 0 &&
+              <label className="flex items-center gap-2 text-sm">
+                <input type="checkbox" checked={useVision} disabled={busy}
+                  onChange={event => setUseVision(event.target.checked)} />
+                Use cloud vision. This sends the photo to {providerNames.join(' or ')}.
+              </label>}
             <button className={button} disabled={busy || !file} type="button" onClick={() => extract('document')}>Read document</button>
           </div>
           <div className="space-y-2">
@@ -114,6 +128,10 @@ export default function NewQuote({ config }) {
           <section className={panel}>
             <h2 className="mb-3 font-semibold">Source order</h2>
             {source.mode === 'sample transcript' && <p className="mb-3 text-sm text-slate-600">Synthetic photo with a prepared transcript.</p>}
+            {source.extractor && <p className="mb-3 text-sm text-slate-600">
+              {source.vision_fallback ? 'Cloud vision was unavailable. Read locally.' :
+                source.extractor === 'local' ? 'Read locally' : 'Read with ' + providerLabels[source.extractor]}
+            </p>}
             {source.source_url && <img className="w-full rounded-md" src={apiUrl(source.source_url)} alt="Synthetic handwritten order" />}
             {source.file && preview && (source.file.type === 'application/pdf' || /\.pdf$/i.test(source.file.name) ?
               <a className="text-brand-700 underline" href={preview} target="_blank" rel="noreferrer">Open original PDF</a> :

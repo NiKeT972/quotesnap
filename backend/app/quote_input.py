@@ -75,6 +75,13 @@ def _ocr(image: Image.Image) -> list[tuple[str, float]]:
     return list(zip(result.txts or (), result.scores or ()))
 
 
+def open_photo(data: bytes) -> Image.Image:
+    with Image.open(BytesIO(data), formats=["JPEG", "PNG", "WEBP"]) as image:
+        if image.width * image.height > 30_000_000:
+            raise ValueError("Images may contain up to 30 megapixels.")
+        return ImageOps.exif_transpose(image).convert("RGB")
+
+
 def read_document(data: bytes) -> list[ExtractedLine]:
     # PDFium uses a process-wide native library. Keep document processing serial.
     with _OCR_LOCK:
@@ -94,8 +101,6 @@ def read_document(data: bytes) -> list[ExtractedLine]:
                             with closing(page.render(scale=scale)) as bitmap:
                                 rows.extend(_ocr(bitmap.to_pil()))
         else:
-            with Image.open(BytesIO(data), formats=["JPEG", "PNG", "WEBP"]) as image:
-                if image.width * image.height > 30_000_000:
-                    raise ValueError("Images may contain up to 30 megapixels.")
+            with open_photo(data) as image:
                 rows = _ocr(image)
     return parse_rows(rows)
