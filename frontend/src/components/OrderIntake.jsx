@@ -31,8 +31,8 @@ export default function OrderIntake({ busy, catalogueReady, extract, file, maxUp
                 accept="image/jpeg,image/png,image/webp,application/pdf" disabled={busy}
                 onChange={event => { selectFile(event.target.files[0] || null); event.target.value = '' }} />
               <span className="upload-mark" aria-hidden="true">↑</span>
-              <strong>{file ? file.name : 'Drag your order here'}</strong>
-              <span>{file ? 'Click to choose a different file' : <><b>Browse files</b> or drop one here</>}</span>
+              <strong>{file ? file.name : 'Choose an order file'}</strong>
+              <span>{file ? 'Choose a different file' : <><b>Browse files</b> or drag one here</>}</span>
               <small>JPEG, PNG, WebP or PDF · Up to {maxUpload} MB</small>
             </label>
             {photoSelected && providerNames.length > 0 &&
@@ -46,7 +46,11 @@ export default function OrderIntake({ busy, catalogueReady, extract, file, maxUp
           </>
         ) : (
           <>
-            <label className="field-label" htmlFor="order-text">Pasted email</label>
+            <div className="email-label">
+              <label className="field-label" htmlFor="order-text">Pasted email</label>
+              {!text && <button type="button" className="text-action" disabled={busy}
+                onClick={() => setText('110mm SWR bend = 10 dozen')}>Use example</button>}
+            </div>
             <textarea id="order-text" className={input + ' email-input'} rows={6} value={text}
               maxLength={20000} disabled={busy} placeholder="Example: 110mm SWR bend = 10 dozen"
               onChange={event => setText(event.target.value)} />

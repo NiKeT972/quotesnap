@@ -31,6 +31,8 @@ export default function NewQuote({ config }) {
   const photoSelected = file && file.type !== 'application/pdf' && !/\.pdf$/i.test(file.name)
   const maxUpload = config?.max_upload_mb || 8
   const confirmed = rows.filter(row => row.confirmed).length
+  const pdfSource = source?.file && (source.file.type === 'application/pdf' || /\.pdf$/i.test(source.file.name))
+  const photoUrl = source?.source_url ? apiUrl(source.source_url) : source?.file && !pdfSource ? preview : null
 
   useEffect(() => {
     if (stage) {
@@ -117,7 +119,7 @@ export default function NewQuote({ config }) {
 
   return (
     <div className="quote-workflow">
-      <div className="workflow-heading">
+      <div className="workflow-heading" data-stage={stage}>
           <div>
             <h1 className="workspace-title" ref={heading} tabIndex={-1}>
               {stage === 0 ? 'Create a quotation' : stage === 1 ? 'Review your order' : 'Your quotation'}
@@ -130,6 +132,10 @@ export default function NewQuote({ config }) {
             disabled={busy} onClick={() => { setEditingSource(true); setError('') }}>← Change source</button>}
           {stage === 0 && source && <button type="button" className="quote-button quote-button-secondary"
             disabled={busy} onClick={() => { setEditingSource(false); setError('') }}>Resume review →</button>}
+          {stage === 0 && <button type="button" className="quote-button mobile-sample"
+            disabled={busy || !catalogue || !dealers} onClick={() => extract('sample')}>
+            Load sample order <span aria-hidden="true">↗</span>
+          </button>}
       </div>
       <ol className="workflow-steps" aria-label="Quotation progress">
         {['Source order', 'Review items', 'Export quote'].map((name, index) => (
@@ -155,10 +161,15 @@ export default function NewQuote({ config }) {
               {source.vision_fallback ? 'Cloud vision was unavailable. Read locally.' :
                 source.extractor === 'local' ? 'Read locally' : 'Read with ' + providerLabels[source.extractor]}
             </p>}
-            {source.source_url && <img className="w-full rounded-md" src={apiUrl(source.source_url)} alt="Synthetic handwritten order" />}
-            {source.file && preview && (source.file.type === 'application/pdf' || /\.pdf$/i.test(source.file.name) ?
-              <a className="text-brand-700 underline" href={preview} target="_blank" rel="noreferrer">Open original PDF</a> :
-              <img className="w-full rounded-md" src={preview} alt="Uploaded order" />)}
+            {photoUrl && (
+              <a className="source-photo" href={photoUrl} target="_blank" rel="noreferrer">
+                <img className="w-full rounded-md" src={photoUrl}
+                  alt={source.source_url ? 'Synthetic handwritten order' : 'Uploaded order'} />
+                <span>Open full-size image <span aria-hidden="true">↗</span></span>
+              </a>
+            )}
+            {pdfSource && preview && <a className="quote-button quote-button-secondary" href={preview}
+              target="_blank" rel="noreferrer">Open original PDF <span aria-hidden="true">↗</span></a>}
             {source.text && <pre className="whitespace-pre-wrap break-words text-sm">{source.text}</pre>}
           </section>
           <form className={panel + ' review-card'} onSubmit={submit}>
