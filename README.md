@@ -41,6 +41,19 @@ To enable cloud vision, set `GROQ_API_KEY` or `GEMINI_API_KEY` in the backend en
 
 The backend validates each cloud response before catalogue matching. Prices, discounts, approval limits and GST come from the same deterministic code used by local OCR. Provider requests may consume account quota.
 
+## Deployment
+
+The repository's Docker image serves both the React app and FastAPI on port `7860`. It can run the synthetic demo on its own without API keys.
+
+```bash
+docker build -t quotesnap .
+docker run --rm -p 7860:7860 quotesnap
+```
+
+For Hugging Face, create a Docker Space using CPU Basic and place the repository files at the Space root. The Space README needs YAML front matter with `title: QuoteSnap`, `sdk: docker`, and `app_port: 7860`. The Docker build includes only the labelled synthetic sample needed by the demo. Keep cloud provider keys and `QUOTE_MANAGER_CODE` in the backend host's secrets. Configure persistent storage if quotations should survive container replacement.
+
+For a separate Vercel frontend, set the root directory to `frontend`, use the Vite preset, and set `VITE_API_BASE_URL` to the backend's HTTPS origin. Set the backend's `ALLOWED_ORIGINS` to the exact Vercel origins that should call it. Verify the backend with `/api/health` before testing a sample quotation from the frontend.
+
 ## Test data
 
 - `data/synthetic_notes/`: 25 generated handwritten-order photos (7 open-licence handwriting fonts, typos,

@@ -1,0 +1,17 @@
+.git
+.github
+.env
+.env.*
+**/.env
+**/.env.*
+**/.venv
+**/node_modules
+**/dist
+**/__pycache__
+**/.pytest_cache
+backend/storage
+data/real_notes
+data/synthetic_notes/*
+!data/synthetic_notes/syn_001.jpg
+!data/synthetic_notes/syn_001.json
+_reference
