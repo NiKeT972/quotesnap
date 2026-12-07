@@ -10,11 +10,12 @@ export default function Header({ config, tab, setTab, tabs }) {
         </div>
         <StatusBadge config={config} />
       </div>
-      <nav className="mx-auto flex max-w-7xl gap-1 px-6">
+      <nav aria-label="Main navigation" className="mx-auto flex max-w-7xl flex-wrap gap-1 px-6">
         {tabs.map((t) => (
           <button
             key={t}
             onClick={() => setTab(t)}
+            aria-current={tab === t ? 'page' : undefined}
             className={`rounded-t-md px-4 py-2 text-sm font-medium transition ${
               tab === t ? 'bg-slate-50 text-brand-900' : 'text-brand-100 hover:bg-brand-700'
             }`}
@@ -29,15 +30,9 @@ export default function Header({ config, tab, setTab, tabs }) {
 
 function StatusBadge({ config }) {
   if (!config) return <span className="text-xs text-brand-100">connecting…</span>
-  const demo = config.demo_mode
   return (
-    <span
-      title={demo ? 'No API keys set: running on local OCR only' : `Extractor: ${config.extractor}`}
-      className={`rounded-full px-3 py-1 text-xs font-medium ${
-        demo ? 'bg-amber-400 text-amber-950' : 'bg-emerald-400 text-emerald-950'
-      }`}
-    >
-      {demo ? 'Demo mode · local OCR' : `Live · ${config.extractor}`}
+    <span className="rounded-full bg-amber-400 px-3 py-1 text-xs font-medium text-amber-950">
+      Sample data · local OCR
     </span>
   )
 }

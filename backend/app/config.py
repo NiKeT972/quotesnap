@@ -42,6 +42,7 @@ class Settings(BaseSettings):
     company_name: str = "Aqualine Industries"
     company_state_code: str = "27"
     quote_validity_days: int = 15
+    quote_manager_code: str = ""
 
     # --- public demo protection
     max_upload_mb: int = 8
