@@ -1,7 +1,8 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { api, apiUrl } from '../lib/api'
 import { useApi } from '../lib/useApi'
 import Quotation, { button, input, panel } from './Quotation'
+import OrderIntake from './OrderIntake'
 
 const json = (body) => ({ method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
 const emptyRow = () => ({ id: crypto.randomUUID(), raw: '', sku: '', quantity: '', extra: '',
@@ -15,15 +16,28 @@ export default function NewQuote({ config }) {
   const [useVision, setUseVision] = useState(false)
   const [preview, setPreview] = useState(null)
   const [source, setSource] = useState(null)
+  const [editingSource, setEditingSource] = useState(false)
   const [rows, setRows] = useState([])
   const [dealer, setDealer] = useState('')
-  const [busy, setBusy] = useState(false)
+  const [activity, setActivity] = useState('')
   const [error, setError] = useState('')
   const [quote, setQuote] = useState(null)
+  const heading = useRef(null)
+  const busy = Boolean(activity)
+  const stage = quote ? 2 : source && !editingSource ? 1 : 0
   const products = new Map((catalogue?.items || []).map(item => [item.sku, item]))
   const providerLabels = { groq: 'Groq', gemini: 'Gemini' }
   const providerNames = (config?.vision_providers || []).map(provider => providerLabels[provider])
   const photoSelected = file && file.type !== 'application/pdf' && !/\.pdf$/i.test(file.name)
+  const maxUpload = config?.max_upload_mb || 8
+  const confirmed = rows.filter(row => row.confirmed).length
+
+  useEffect(() => {
+    if (stage) {
+      heading.current?.focus({ preventScroll: true })
+      heading.current?.scrollIntoView({ block: 'nearest' })
+    }
+  }, [stage])
 
   useEffect(() => {
     if (!source?.file) return
@@ -32,20 +46,21 @@ export default function NewQuote({ config }) {
     return () => URL.revokeObjectURL(url)
   }, [source])
 
-  async function run(action) {
-    setBusy(true)
+  async function run(message, action) {
+    setActivity(message)
     setError('')
     try {
       await action()
     } catch (failure) {
       setError(failure.message)
     } finally {
-      setBusy(false)
+      setActivity('')
     }
   }
 
   function extract(mode) {
-    void run(async () => {
+    const message = mode === 'sample' ? 'Loading the sample order…' : 'Reading the order…'
+    void run(message, async () => {
       const result = mode === 'sample' ? await api('/api/orders/sample') :
         mode === 'text' ? await api('/api/orders/text', null, json({ text })) :
           await api('/api/orders/document', { vision: photoSelected && useVision }, { method: 'POST', body: file })
@@ -56,9 +71,26 @@ export default function NewQuote({ config }) {
       })))
       setDealer(result.dealer_code || '')
       setSource({ ...result, file: mode === 'document' ? file : null, text: mode === 'text' ? text : null })
+      setEditingSource(false)
       setQuote(null)
       setUseVision(false)
     })
+  }
+
+  function selectFile(nextFile) {
+    setError('')
+    setUseVision(false)
+    if (nextFile && !/\.(?:jpe?g|png|webp|pdf)$/i.test(nextFile.name)) {
+      setFile(null)
+      setError('Choose a JPEG, PNG, WebP or PDF file.')
+      return
+    }
+    if (nextFile?.size > maxUpload * 1024 * 1024) {
+      setFile(null)
+      setError('Choose a file under ' + maxUpload + ' MB.')
+      return
+    }
+    setFile(nextFile)
   }
 
   function changeRow(id, patch) {
@@ -72,7 +104,7 @@ export default function NewQuote({ config }) {
 
   function submit(event) {
     event.preventDefault()
-    void run(async () => {
+    void run('Calculating quotation…', async () => {
       const order = { dealer_code: dealer, items: rows.map(row =>
         ({ sku: row.sku, quantity: row.quantity, extra_discount: row.extra || '0' })) }
       setQuote(await api('/api/quotes', null, json(order)))
@@ -84,49 +116,40 @@ export default function NewQuote({ config }) {
     products.has(row.sku) && Number(row.quantity) > 0 && row.confirmed)
 
   return (
-    <div className="space-y-5">
-      <section className={panel}>
-        <div className="flex flex-wrap items-start justify-between gap-3">
+    <div className="quote-workflow">
+      <div className="workflow-heading">
           <div>
-            <h1 className="text-xl font-semibold">New quotation</h1>
-            <p className="mt-1 text-sm text-slate-600">Upload an order photo or PDF, paste an email, or open a labelled sample.</p>
+            <h1 className="workspace-title" ref={heading} tabIndex={-1}>
+              {stage === 0 ? 'Create a quotation' : stage === 1 ? 'Review your order' : 'Your quotation'}
+            </h1>
+            <p className="muted">{stage === 0 ? 'Turn order notes, PDFs and emails into itemised GST quotations.' :
+              stage === 1 ? 'Check catalogue matches and quantities against the original order.' :
+                'Review the totals and download a copy for your records.'}</p>
           </div>
-          <button className={button} type="button" disabled={busy} onClick={() => extract('sample')}>Load sample order</button>
-        </div>
-        <div className="mt-5 grid gap-5 md:grid-cols-2">
-          <div className="space-y-2">
-            <label htmlFor="order-file" className="block text-sm font-medium">Photo or PDF</label>
-            <input id="order-file" className={input} type="file" accept="image/jpeg,image/png,image/webp,application/pdf"
-              disabled={busy} onChange={event => {
-                setFile(event.target.files[0] || null)
-                setUseVision(false)
-              }} />
-            <p className="text-xs text-slate-600">JPEG, PNG, WebP or PDF · up to {config?.max_upload_mb || 8} MB</p>
-            {photoSelected && providerNames.length > 0 &&
-              <label className="flex items-center gap-2 text-sm">
-                <input type="checkbox" checked={useVision} disabled={busy}
-                  onChange={event => setUseVision(event.target.checked)} />
-                Use cloud vision. This sends the photo to {providerNames.join(' or ')}.
-              </label>}
-            <button className={button} disabled={busy || !file} type="button" onClick={() => extract('document')}>Read document</button>
-          </div>
-          <div className="space-y-2">
-            <label htmlFor="order-text" className="block text-sm font-medium">Pasted email</label>
-            <textarea id="order-text" className={input} rows={3} value={text} maxLength={20000} disabled={busy}
-              placeholder="Example: 110mm SWR bend = 10 dozen" onChange={event => setText(event.target.value)} />
-            <button className={button} type="button" disabled={busy || !text.trim()} onClick={() => extract('text')}>Read email</button>
-          </div>
-        </div>
-      </section>
-      {busy && <p role="status" className="text-sm">Processing…</p>}
+          {stage === 1 && <button type="button" className="quote-button quote-button-secondary"
+            disabled={busy} onClick={() => { setEditingSource(true); setError('') }}>← Change source</button>}
+          {stage === 0 && source && <button type="button" className="quote-button quote-button-secondary"
+            disabled={busy} onClick={() => { setEditingSource(false); setError('') }}>Resume review →</button>}
+      </div>
+      <ol className="workflow-steps" aria-label="Quotation progress">
+        {['Source order', 'Review items', 'Export quote'].map((name, index) => (
+          <li key={name} aria-current={index === stage ? 'step' : undefined} data-complete={index < stage}>
+            <span aria-hidden="true">{index < stage ? '✓' : index + 1}</span>{name}
+          </li>
+        ))}
+      </ol>
+      {activity && <p role="status" className="workspace-progress"><span aria-hidden="true" />{activity}</p>}
       {(error || dealerError || catalogueError) &&
-        <p role="alert" className="rounded-md bg-red-50 p-3 text-sm text-red-800">
+        <p role="alert" className="workspace-error">
           {error || dealerError?.message || catalogueError?.message}
         </p>}
-      {source && !quote && (
-        <div className="grid items-start gap-5 xl:grid-cols-[minmax(0,1fr)_minmax(0,2fr)]">
-          <section className={panel}>
-            <h2 className="mb-3 font-semibold">Source order</h2>
+      {stage === 0 && <OrderIntake busy={busy} catalogueReady={Boolean(catalogue && dealers)} extract={extract}
+        file={file} maxUpload={maxUpload} photoSelected={photoSelected} providerNames={providerNames}
+        selectFile={selectFile} setText={setText} setUseVision={setUseVision} text={text} useVision={useVision} />}
+      {stage === 1 && (
+        <div className="review-grid">
+          <section className={panel + ' source-card'}>
+            <h2>Source order</h2>
             {source.mode === 'sample transcript' && <p className="mb-3 text-sm text-slate-600">Synthetic photo with a prepared transcript.</p>}
             {source.extractor && <p className="mb-3 text-sm text-slate-600">
               {source.vision_fallback ? 'Cloud vision was unavailable. Read locally.' :
@@ -138,9 +161,12 @@ export default function NewQuote({ config }) {
               <img className="w-full rounded-md" src={preview} alt="Uploaded order" />)}
             {source.text && <pre className="whitespace-pre-wrap break-words text-sm">{source.text}</pre>}
           </section>
-          <form className={panel} onSubmit={submit}>
-            <h2 className="font-semibold">Review order</h2>
-            <p className="my-2 text-sm text-slate-600">{source.warning}</p>
+          <form className={panel + ' review-card'} onSubmit={submit}>
+            <div className="review-heading">
+              <h2>Order items</h2>
+              <span>{confirmed} of {rows.length} confirmed</span>
+            </div>
+            <p className="muted mt-1">{source.warning}</p>
             <div className="my-4">
               <label htmlFor="quote-dealer" className="block text-sm font-medium">Dealer</label>
               <select id="quote-dealer" className={input} value={dealer} required disabled={!editable}
@@ -155,17 +181,16 @@ export default function NewQuote({ config }) {
             {!rows.length && <p className="text-sm text-amber-900">No lines were detected. Add items from the original order.</p>}
             <div className="space-y-3">
               {rows.map((row, index) => (
-                <fieldset key={row.id} disabled={!editable} className={'rounded-md border p-3 ' +
-                  (row.confirmed ? 'border-slate-200' : 'border-amber-300 bg-amber-50')}>
+                <fieldset key={row.id} disabled={!editable} className="review-row" data-confirmed={row.confirmed}>
                   <legend className="px-1 text-sm font-medium">Line {index + 1}</legend>
                   {row.raw && <p className="mb-2 break-words text-sm">{row.raw}</p>}
                   {!row.confirmed && row.reasons.length > 0 &&
                     <p className="mb-2 text-sm text-amber-900">{row.reasons.join(' · ')}</p>}
-                  {row.candidates.length > 0 && <div className="mb-3 flex flex-wrap gap-2">
+                  {row.candidates.length > 0 && !row.confirmed && <div className="mb-3 flex flex-wrap gap-2">
                     {row.candidates.map(candidate => (
                       <button key={candidate.sku} title={candidate.description} type="button"
                         aria-pressed={row.sku === candidate.sku} onClick={() => choose(row, candidate.sku)}
-                        className="rounded border border-slate-300 bg-white px-2 py-1 text-xs aria-pressed:border-brand-700">
+                        className="candidate-option">
                         {candidate.sku} · {candidate.score}%
                       </button>
                     ))}
@@ -196,8 +221,8 @@ export default function NewQuote({ config }) {
                 </fieldset>
               ))}
             </div>
-            <div className="mt-4 flex flex-wrap justify-between gap-3">
-              <button type="button" className="rounded-md border border-slate-300 px-3 py-2 text-sm"
+            <div className="review-actions">
+              <button type="button" className="quote-button quote-button-secondary"
                 disabled={!editable || rows.length >= 100} onClick={() => setRows(current => [...current, emptyRow()])}>Add item</button>
               <button type="submit" className={button} disabled={!editable || !dealer || !valid}>Price reviewed order</button>
             </div>
@@ -209,7 +234,7 @@ export default function NewQuote({ config }) {
         <div className="flex gap-4 text-sm">
           <button type="button" className="text-brand-700 underline" onClick={() => setQuote(null)}>Return to review</button>
           {quote.status === 'pending_approval' && <button type="button" className="text-brand-700 underline"
-            disabled={busy} onClick={() => run(async () => setQuote(await api('/api/quotes/' + quote.id)))}>Refresh approval status</button>}
+            disabled={busy} onClick={() => run('Checking approval…', async () => setQuote(await api('/api/quotes/' + quote.id)))}>Refresh approval status</button>}
         </div>
       </>}
     </div>

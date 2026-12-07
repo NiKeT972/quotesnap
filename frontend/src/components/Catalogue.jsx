@@ -17,7 +17,7 @@ export default function Catalogue() {
             value={q}
             onChange={(e) => setQ(e.target.value)}
             placeholder='e.g. "pona inch", "nali", "L-bow"'
-            className="mt-1 w-80 rounded-md border border-slate-300 bg-white px-3 py-2 text-sm focus:border-brand-500 focus:outline-none"
+            className="quote-input mt-1 w-80 max-w-full"
           />
         </label>
         <label className="flex flex-col text-xs font-medium text-slate-600">

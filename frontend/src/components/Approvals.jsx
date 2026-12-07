@@ -25,7 +25,7 @@ export default function Approvals() {
   return (
     <div className="space-y-5">
       <section className={panel}>
-        <h1 className="mb-3 text-xl font-semibold">Manager approvals</h1>
+        <h1 className="workspace-title mb-4">Manager approvals</h1>
         <form className="flex flex-wrap items-end gap-3" onSubmit={event => {
           event.preventDefault()
           void perform(async () => {
