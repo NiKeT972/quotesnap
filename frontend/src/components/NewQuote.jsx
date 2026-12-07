@@ -123,13 +123,14 @@ export default function NewQuote({ config }) {
           <form className={panel} onSubmit={submit}>
             <h2 className="font-semibold">Review order</h2>
             <p className="my-2 text-sm text-slate-600">{source.warning}</p>
-            <label className="my-4 block text-sm font-medium">Dealer
-              <select className={input} value={dealer} required disabled={!editable}
+            <div className="my-4">
+              <label htmlFor="quote-dealer" className="block text-sm font-medium">Dealer</label>
+              <select id="quote-dealer" className={input} value={dealer} required disabled={!editable}
                 onChange={event => setDealer(event.target.value)}>
                 <option value="">Choose a dealer</option>
                 {(dealers || []).map(item => <option key={item.dealer_code} value={item.dealer_code}>{item.name} · {item.state}</option>)}
               </select>
-            </label>
+            </div>
             <datalist id="quote-sku-options">
               {[...products.values()].map(item => <option key={item.sku} value={item.sku}>{item.description}</option>)}
             </datalist>
