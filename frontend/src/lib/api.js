@@ -1,5 +1,5 @@
 // Thin fetch wrapper. Locally the backend serves the UI (same origin) or Vite proxies /api.
-// On Vercel, VITE_API_BASE_URL points at the Hugging Face Space.
+// In a split deployment, VITE_API_BASE_URL points at the backend's HTTPS origin.
 const BASE = (import.meta.env.VITE_API_BASE_URL || '').replace(/\/$/, '')
 
 export const apiUrl = (path) => new URL(BASE + path, window.location.origin)

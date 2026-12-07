@@ -48,7 +48,7 @@ class Settings(BaseSettings):
     # --- public demo protection
     max_upload_mb: int = 8
     rate_limit_per_hour: int = 20
-    allowed_origins: str = "https://quotesnap.vercel.app"
+    allowed_origins: str = ""
 
     # --- fixed paths (not normally overridden)
     products_csv: Path = REPO_ROOT / "data" / "products.csv"
