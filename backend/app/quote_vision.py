@@ -98,8 +98,7 @@ def read_upload(data: bytes, *, use_vision: bool, settings: Settings) -> tuple[l
     if not providers:
         return read_document(data), "local", False
 
-    with open_photo(data) as photo, BytesIO() as jpeg:
-        photo.thumbnail((2000, 2000))
+    with open_photo(data, max_side=2000) as photo, BytesIO() as jpeg:
         photo.save(jpeg, format="JPEG", quality=85)
         image = b64encode(jpeg.getvalue()).decode("ascii")
 

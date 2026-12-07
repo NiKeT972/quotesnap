@@ -28,6 +28,7 @@ _LEADING = re.compile(r"^\s*(?:\d{1,3}[.)](?:\s+|(?=\d+/\d+))|[-•]\s+)")
 _METADATA = re.compile(r"^\s*(?:(?:from|to|cc|subject|sent|date|dealer|gstin|email):"
                        r"|date\s+\d|requirement\s*$|send quotation (?:please|pls)[.!]?$)", re.I)
 _OCR_LOCK = Lock()
+_OCR_IMAGE_SIDE = 1600
 
 
 def parse_rows(rows: list[tuple[str, float]]) -> list[ExtractedLine]:
@@ -62,24 +63,35 @@ def parse_rows(rows: list[tuple[str, float]]) -> list[ExtractedLine]:
 def _ocr_engine():
     from rapidocr import RapidOCR
 
-    return RapidOCR(params={"EngineConfig.onnxruntime.intra_op_num_threads": 2,
-                            "EngineConfig.onnxruntime.inter_op_num_threads": 1})
+    # Bound detection activations and recognition batches on CPU-only demo hosts.
+    return RapidOCR(params={
+        "EngineConfig.onnxruntime.intra_op_num_threads": 1,
+        "EngineConfig.onnxruntime.inter_op_num_threads": 1,
+        "Global.max_side_len": _OCR_IMAGE_SIDE,
+        "Det.limit_type": "max",
+        "Det.limit_side_len": 1120,
+        "Rec.rec_batch_num": 2,
+        "Cls.cls_batch_num": 2,
+    })
 
 
 def _ocr(image: Image.Image) -> list[tuple[str, float]]:
     import numpy as np
 
-    image = ImageOps.exif_transpose(image).convert("RGB")
-    image.thumbnail((2200, 2200))
-    result = _ocr_engine()(np.asarray(image)[:, :, ::-1].copy())
+    image.thumbnail((_OCR_IMAGE_SIDE, _OCR_IMAGE_SIDE))
+    pixels = np.asarray(image.convert("RGB"))
+    result = _ocr_engine()(pixels[:, :, ::-1].copy())
     return list(zip(result.txts or (), result.scores or ()))
 
 
-def open_photo(data: bytes) -> Image.Image:
+def open_photo(data: bytes, *, max_side: int = _OCR_IMAGE_SIDE) -> Image.Image:
     with Image.open(BytesIO(data), formats=["JPEG", "PNG", "WEBP"]) as image:
         if image.width * image.height > 30_000_000:
             raise ValueError("Images may contain up to 30 megapixels.")
-        return ImageOps.exif_transpose(image).convert("RGB")
+        image.draft("RGB", (max_side, max_side))
+        ImageOps.exif_transpose(image, in_place=True)
+        image.thumbnail((max_side, max_side))
+        return image.convert("RGB")
 
 
 def read_document(data: bytes) -> list[ExtractedLine]:
@@ -97,7 +109,7 @@ def read_document(data: bytes) -> list[ExtractedLine]:
                         if text:
                             rows.extend((line, 1.0) for line in text.splitlines())
                         else:
-                            scale = min(3, 2200 / max(page.get_size()))
+                            scale = min(3, _OCR_IMAGE_SIDE / max(page.get_size()))
                             with closing(page.render(scale=scale)) as bitmap:
                                 rows.extend(_ocr(bitmap.to_pil()))
         else:
