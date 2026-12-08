@@ -7,6 +7,7 @@ import OrderIntake from './OrderIntake'
 const json = (body) => ({ method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
 const emptyRow = () => ({ id: crypto.randomUUID(), raw: '', sku: '', quantity: '', extra: '',
   candidates: [], reasons: ['Confirm the manually added item'], confirmed: false })
+const isPdf = (file) => Boolean(file && (file.type === 'application/pdf' || /\.pdf$/i.test(file.name)))
 
 export default function NewQuote({ config }) {
   const { data: dealers, error: dealerError } = useApi('/api/dealers')
@@ -28,10 +29,9 @@ export default function NewQuote({ config }) {
   const products = new Map((catalogue?.items || []).map(item => [item.sku, item]))
   const providerLabels = { groq: 'Groq', gemini: 'Gemini' }
   const providerNames = (config?.vision_providers || []).map(provider => providerLabels[provider])
-  const photoSelected = file && file.type !== 'application/pdf' && !/\.pdf$/i.test(file.name)
   const maxUpload = config?.max_upload_mb || 8
   const confirmed = rows.filter(row => row.confirmed).length
-  const pdfSource = source?.file && (source.file.type === 'application/pdf' || /\.pdf$/i.test(source.file.name))
+  const pdfSource = isPdf(source?.file)
   const photoUrl = source?.source_url ? apiUrl(source.source_url) : source?.file && !pdfSource ? preview : null
 
   useEffect(() => {
@@ -65,7 +65,7 @@ export default function NewQuote({ config }) {
     void run(message, async () => {
       const result = mode === 'sample' ? await api('/api/orders/sample') :
         mode === 'text' ? await api('/api/orders/text', null, json({ text })) :
-          await api('/api/orders/document', { vision: photoSelected && useVision }, { method: 'POST', body: file })
+          await api('/api/orders/document', { vision: useVision }, { method: 'POST', body: file })
       setRows(result.lines.map(line => ({
         id: crypto.randomUUID(), raw: line.raw, sku: line.selected_sku || '',
         quantity: line.selected_sku ? line.candidates[0].quantity : '', extra: '',
@@ -150,7 +150,7 @@ export default function NewQuote({ config }) {
           {error || dealerError?.message || catalogueError?.message}
         </p>}
       {stage === 0 && <OrderIntake busy={busy} catalogueReady={Boolean(catalogue && dealers)} extract={extract}
-        file={file} maxUpload={maxUpload} photoSelected={photoSelected} providerNames={providerNames}
+        file={file} maxUpload={maxUpload} pdfSelected={isPdf(file)} providerNames={providerNames}
         selectFile={selectFile} setText={setText} setUseVision={setUseVision} text={text} useVision={useVision} />}
       {stage === 1 && (
         <div className="review-grid">

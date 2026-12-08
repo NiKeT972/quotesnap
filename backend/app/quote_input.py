@@ -94,6 +94,35 @@ def open_photo(data: bytes, *, max_side: int = _OCR_IMAGE_SIDE) -> Image.Image:
         return image.convert("RGB")
 
 
+def encode_jpeg(image: Image.Image) -> bytes:
+    with BytesIO() as output:
+        image.convert("RGB").save(output, format="JPEG", quality=85)
+        return output.getvalue()
+
+
+def _page_text(page: pdfium.PdfPage) -> str:
+    with closing(page.get_textpage()) as text_page:
+        return text_page.get_text_bounded().strip()
+
+
+def scanned_pdf_images(data: bytes, *, max_pages: int) -> list[bytes]:
+    """Return page JPEGs only when a PDF fits the cloud path and lacks embedded text."""
+    with _OCR_LOCK, pdfium.PdfDocument(data) as document:
+        if not 1 <= len(document) <= max_pages:
+            return []
+        for page in document:
+            with closing(page):
+                if _page_text(page):
+                    return []
+        images = []
+        for page in document:
+            with closing(page):
+                scale = min(3, _OCR_IMAGE_SIDE / max(page.get_size()))
+                with closing(page.render(scale=scale)) as bitmap, bitmap.to_pil() as image:
+                    images.append(encode_jpeg(image))
+        return images
+
+
 def read_document(data: bytes) -> list[ExtractedLine]:
     # PDFium uses a process-wide native library. Keep document processing serial.
     with _OCR_LOCK:
@@ -104,8 +133,7 @@ def read_document(data: bytes) -> list[ExtractedLine]:
                     raise ValueError("PDF orders may contain up to eight pages.")
                 for page in document:
                     with closing(page):
-                        with closing(page.get_textpage()) as text_page:
-                            text = text_page.get_text_bounded().strip()
+                        text = _page_text(page)
                         if text:
                             rows.extend((line, 1.0) for line in text.splitlines())
                         else:

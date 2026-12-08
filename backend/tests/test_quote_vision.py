@@ -105,15 +105,76 @@ def test_local_default_and_provider_failure_with_actual_photo(client, monkeypatc
     assert len(fallback["lines"]) == 6 and fallback == local | {"vision_fallback": True}
 
 
-def test_pdf_stays_local_even_with_cloud_requested(client, monkeypatch):
+def test_searchable_pdf_stays_local_even_with_cloud_requested(client, monkeypatch):
     def unexpected_request(request):
         raise AssertionError(f"Unexpected provider request to {request.url.host}")
 
     _mock_providers(monkeypatch, unexpected_request)
     stream = BytesIO()
     page = Canvas(stream)
+    page.drawImage(str(_PHOTO), 20, 20, width=555, height=650, preserveAspectRatio=True)
+    page.showPage()
     page.drawString(20, 700, _ROW["raw"])
     page.save()
     data = client.post("/api/orders/document?vision=true", content=stream.getvalue()).json()
     assert data["extractor"] == "local"
-    assert data["lines"][0]["candidates"][0]["quantity"] == 120
+    assert data["lines"][-1]["candidates"][0]["quantity"] == 120
+
+
+def test_scanned_pdf_sends_page_images_in_order_after_opt_in(client, monkeypatch):
+    requests = []
+
+    def groq(request):
+        parts = json.loads(request.content)["messages"][0]["content"]
+        assert [part["type"] for part in parts] == ["text", "image_url", "image_url"]
+        colors = []
+        for part in parts[1:]:
+            url = part["image_url"]["url"]
+            assert url.startswith("data:image/jpeg;base64,")
+            with Image.open(BytesIO(b64decode(url.split(",")[1]))) as image:
+                colors.append(image.getpixel((image.width // 2, image.height // 2)))
+                assert max(image.size) <= 1601
+        assert colors[0][0] > 200 and colors[0][2] < 30
+        assert colors[1][2] > 200 and colors[1][0] < 30
+        requests.append(request.url.host)
+        return _groq_reply(_ROW)
+
+    _mock_providers(monkeypatch, groq)
+    stream = BytesIO()
+    page = Canvas(stream, pagesize=(200, 200))
+    for color in [(1, 0, 0), (0, 0, 1)]:
+        page.setFillColorRGB(*color)
+        page.rect(0, 0, 200, 200, stroke=0, fill=1)
+        page.showPage()
+    page.save()
+
+    default = client.post("/api/orders/document", content=stream.getvalue())
+    assert default.status_code == 200
+    assert default.json()["extractor"] == "local" and not requests
+    response = client.post("/api/orders/document?vision=true", content=stream.getvalue())
+    assert response.status_code == 200
+    assert requests == ["api.groq.com"]
+    data = response.json()
+    assert data["extractor"] == "groq" and data["vision_fallback"] is False
+    assert data["lines"][0]["selected_sku"] == "SWR-BEND-110"
+
+
+def test_scanned_pdf_falls_back_to_local_ocr_if_providers_fail(client, monkeypatch):
+    calls = []
+
+    def unavailable(request):
+        calls.append(request.url.host)
+        return httpx.Response(503)
+
+    _mock_providers(monkeypatch, unavailable)
+    stream = BytesIO()
+    page = Canvas(stream)
+    page.drawImage(str(_PHOTO), 20, 20, width=555, height=780, preserveAspectRatio=True)
+    page.save()
+    response = client.post("/api/orders/document?vision=true", content=stream.getvalue())
+    assert response.status_code == 200
+    assert calls == ["api.groq.com", "generativelanguage.googleapis.com"]
+    data = response.json()
+    assert data["extractor"] == "local" and data["vision_fallback"] is True
+    assert any(item["sku"] == "SWR-BEND-110" and item["quantity"] == 120
+               for line in data["lines"] for item in line["candidates"])

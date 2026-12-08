@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { button, input } from './Quotation'
 
-export default function OrderIntake({ busy, catalogueReady, extract, file, maxUpload, photoSelected,
+export default function OrderIntake({ busy, catalogueReady, extract, file, maxUpload, pdfSelected,
   providerNames, selectFile, setText, setUseVision, text, useVision }) {
   const [mode, setMode] = useState('document')
   const [dragging, setDragging] = useState(false)
@@ -35,11 +35,12 @@ export default function OrderIntake({ busy, catalogueReady, extract, file, maxUp
               <span>{file ? 'Choose a different file' : <><b>Browse files</b> or drag one here</>}</span>
               <small>JPEG, PNG, WebP or PDF · Up to {maxUpload} MB</small>
             </label>
-            {photoSelected && providerNames.length > 0 &&
+            {file && providerNames.length > 0 &&
               <label className="vision-option">
                 <input type="checkbox" checked={useVision} disabled={busy}
                   onChange={event => setUseVision(event.target.checked)} />
-                Use cloud vision. This sends the photo to {providerNames.join(' or ')}.
+                {pdfSelected ? 'Use cloud vision. This can send image-only PDFs of up to three pages to ' :
+                  'Use cloud vision. This sends the photo to '}{providerNames.join(' or ')}.
               </label>}
             <button className={button} disabled={busy || !file} type="button"
               onClick={() => extract('document')}>Read document <span aria-hidden="true">→</span></button>
