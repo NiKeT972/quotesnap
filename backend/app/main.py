@@ -16,6 +16,7 @@ from .config import get_settings
 from .db import SessionLocal, get_db
 from .models import Alias, Dealer, Product
 from .pricing.rules import get_rules
+from .quote_routes import router as quote_router
 from .seed import init_db
 
 settings = get_settings()
@@ -28,12 +29,12 @@ async def lifespan(app: FastAPI):
     get_rules()  # validate pricing.yaml early
     with SessionLocal() as db:
         app.state.seed_counts = init_db(db)
-    log.info("QuoteSnap %s ready (extractor=%s, demo_mode=%s)", __version__, settings.active_extractor,
-             settings.demo_mode)
+    log.info("QuoteSnap %s ready (local OCR, sample catalogue)", __version__)
     yield
 
 
 app = FastAPI(title="QuoteSnap API", version=__version__, lifespan=lifespan)
+app.include_router(quote_router)
 app.add_middleware(
     CORSMiddleware,
     allow_origins=settings.cors_origins,
@@ -53,8 +54,9 @@ def public_config():
     """Non-secret settings the UI needs (never returns keys)."""
     return {
         "company_name": settings.company_name,
-        "company_state_code": settings.company_state_code,
+        "company_state_code": get_rules().company_state_code,
         "extractor": settings.active_extractor,
+        "vision_providers": settings.vision_providers,
         "demo_mode": settings.demo_mode,
         "groq_configured": bool(settings.groq_api_key),
         "gemini_configured": bool(settings.gemini_api_key),
